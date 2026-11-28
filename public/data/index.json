@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-28T02:36:46.200180Z",
+  "generated_at": "2026-11-28T22:53:30.489878Z",
   "dates": [
+    {
+      "date": "2026-11-29",
+      "headline": "49,963 台 MCP server 实测只有 28,308 台能跑，10,000mAh 与 285B 都带单位，而日期年份与型号尾数留在门禁之外",
+      "lead": "49,963 台 MCP server 的实测拆成 28,308 可用、14,561 需登录、7,094 已失效，四项相加正好回到总数；今日能逐字锁定的读数分三类：可加总的计数、带单位的规格与金额（10,000mAh、$79.95、1,440、285B）、能进台账的版本号（9.5）。对照被挡在门禁外的 31 个高分簇，理由多为周报日期、HN 热度、型号尾数与 listicle 计数——白名单拦的是元数据，不是小数字；。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 181,
+        "sources_total": 185,
+        "total_items": 1179,
+        "clusters": 1112,
+        "selected": 40,
+        "published_items": 9,
+        "seven_element_pass": 9,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 9,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 5
+      },
+      "section_count": 7,
+      "item_count": 9,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 5
+    },
     {
       "date": "2026-11-28",
       "headline": "48 个 MCP 仓库 69% 有安全发现、0.40.19 能进兼容矩阵，而社区热度、日期年份与型号尾数都不是读数",

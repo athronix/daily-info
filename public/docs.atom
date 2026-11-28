@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T02:36:46.200180Z</ns0:updated>
+  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:73f44d865de34c8b</ns0:id>
+    <ns0:title>[文档与变更] Samsung is testing a feature that changes the angle of photos you’ve already taken</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera" />
+    <ns0:published>2026-11-28T18:54:58.333000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Samsung is testing a feature named Recompose within the One UI 9.5 beta, which allows users to alter the perspective and angle of previously taken photos. Discovered in the Photo Editor app, this tool extends the existing Move function by letting users drag to shift perspectives, adjust background o</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Samsung 在 One UI 9.5 beta 里测试 Recompose，可改动已拍摄照片的透视与角度，扩展 Photo Editor 原有的 Move 功能。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：9.5 · 相关方：Samsung / One UI 9.5 / Recompose / Photo Editor / Photo Assistant&lt;/p&gt;&lt;p&gt;Samsung is testing a feature named Recompose within the One UI 9.5 beta, which allows users to alter the perspective and angle of previously taken photos. Discovered in the Photo Editor app, this tool extends the existing Move function by letting users drag to shift perspectives, adjust background o&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;9.5 是能写进兼容性矩阵的版本号，但 beta 说明功能尚未定版，摘要没给支持机型清单、透视算法与导出分辨率。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 dev-tools 版本台账相关：Beta 版号只能作锁定键，若 skill 或 automation 依赖相册产物，缺机型与导出规格就不能写进自动升级白名单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 个机型核验 One UI 9.5 beta 是否都含 Recompose，若缺 1 个或导出分辨率未标注，则固定当前版本、不进自动升级白名单。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T18:54 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera" rel="noopener noreferrer"&gt;https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-28:80c5781889137f6e</ns0:id>
     <ns0:title>[文档与变更] v0.40.19</ns0:title>

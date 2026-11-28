@@ -5,10 +5,100 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/all.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T02:36:46.200180Z</ns0:updated>
+  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:13032d3b6a9c0812</ns0:id>
+    <ns0:title>[论文与学术] Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html" />
+    <ns0:published>2026-11-28T14:00:02.296000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="research-papers" label="论文与学术" />
+    <ns0:summary type="text">People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests. 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;phys.org 转述一项研究，称墓穴种子与保存的头发指向至少 2,800 年前已有使用大麻致幻的迹象，早于此前认知。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2,800 · 相关方：cannabis / Seeds / preserved hair / tomb&lt;/p&gt;&lt;p&gt;People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests. 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;2,800 是带 years 单位的测年结论，标题与摘要双处出现；但摘要截断在 at least 之后，没给测年方法、样本数与置信区间。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的口径校验有借鉴：带单位的测年值与公告里的 2026、2027 不同量纲，正好用来检查白名单有没有把年份误并进读数集合。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照论文核对 2,800 的测年方法与置信区间，若缺 1 项或样本数小于 3，则判定只留事实层、不进结论层。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T14:00 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:a47ff2eccf687aa7</ns0:id>
+    <ns0:title>[安全与治理] GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://malspark.com/blog/malicious-gguf-models-hugging-face" />
+    <ns0:published>2026-11-28T11:57:04Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="ai-models" label="安全与治理" />
+    <ns0:summary type="text">2400 是能回标题逐字核对的受害计数，但摘要为空、无独立信源，也没给统计窗口、样本判定规则与恶意载荷类型。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;malspark 报告 Hugging Face 上带隐藏恶意代码的 GGUF 模型已波及 2400 名受害者，条目只有标题、正文摘要为空。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2400 · 相关方：GGUF / Hugging Face / LLM Models&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;2400 是能回标题逐字核对的受害计数，但摘要为空、无独立信源，也没给统计窗口、样本判定规则与恶意载荷类型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;直接命中 skill 与 agent 部署的供应链面：若本地推理会拉取 GGUF 权重，应把权重哈希校验与来源白名单提到加载前，而不是只看仓库星数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2400 的统计口径，若无法给出 2 个独立来源或恶意样本哈希清单，则标 unverified、不进安全基线，仅作加载前校验的触发条件。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-28T11:57 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://malspark.com/blog/malicious-gguf-models-hugging-face" rel="noopener noreferrer"&gt;https://malspark.com/blog/malicious-gguf-models-hugging-face&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:c0d9d4c1507c4d84</ns0:id>
+    <ns0:title>[产业与资本] China Telecom Open-Sources Xing4.1-Preview, a 285B MoE Trained on Ascend 910C</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss" />
+    <ns0:published>2026-11-28T09:58:42.236000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., through its XingChen AGI Lab, has published open-source weights for… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Pandaily 报道中国电信 XingChen AGI Lab 开源 Xing4.1-Preview 权重，为在 Ascend 910C 上训练的 285B MoE 模型。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：285B · 相关方：China Telecom / XingChen AGI Lab / Ascend 910C / MoE&lt;/p&gt;&lt;p&gt;China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., through its XingChen AGI Lab, has published open-source weights for… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;285B 是带单位的参数规模，能逐字核对；但摘要截断在 open-source weights for 处，没给激活参数量、许可证与上下文长度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的本地推理选型相关：MoE 总参数 285B 不等于单卡显存需求，缺激活参数与许可证就不能据此判断能否落进 WinVM 侧推理。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 份模型卡核对 285B 与激活参数量，若缺激活参数或许可证未标注，则判定只留事实层、不进本地部署候选清单。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T09:58 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss" rel="noopener noreferrer"&gt;https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:891556bf5d03d23b</ns0:id>
+    <ns0:title>[市场与投资] Kodak’s adorable Charmera keychain camera is on sale for just $30</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026" />
+    <ns0:published>2026-11-28T15:13:51.684000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">Kodak’s Charmera, a tiny retro keychain camera, is on sale for $29.74, down from $34.99, at Amazon and B&amp;H Photo. While its 1,440×1,080-pixel photos are typically fuzzy and washed out, and video and audio quality are poor, the camera includes a tiny LCD and built-in effects like black-and-white mode</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Kodak Charmera 钥匙扣相机黑五报 $29.74、原价 $34.99，标题写 just $30，成像为 1,440×1,080 像素。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$30 / $29.74 / $34.99 / 1,440 / 1,080 · 相关方：Kodak / Charmera / Amazon / B&amp;amp;H Photo / LCD&lt;/p&gt;&lt;p&gt;Kodak’s Charmera, a tiny retro keychain camera, is on sale for $29.74, down from $34.99, at Amazon and B&amp;amp;H Photo. While its 1,440×1,080-pixel photos are typically fuzzy and washed out, and video and audio quality are poor, the camera includes a tiny LCD and built-in effects like black-and-white mode&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;标题的 $30 与正文的 $29.74 是同一售价的两种写法，1,440 与 1,080 是分辨率而非价格；四组数字混排最容易把规格读成金额。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的量纲分列有用：标题约数与正文精确值并存，可验证 digest 有没有把 $30 和 $29.74 当成两个独立读数重复计数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 个渠道核价，若 $29.74 与 $34.99 的差额和标题 $30 偏差超过 1 美元，或 1,440×1,080 在页面不一致，则判定上游字段错位。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T15:13 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026" rel="noopener noreferrer"&gt;https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:73f44d865de34c8b</ns0:id>
+    <ns0:title>[文档与变更] Samsung is testing a feature that changes the angle of photos you’ve already taken</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera" />
+    <ns0:published>2026-11-28T18:54:58.333000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Samsung is testing a feature named Recompose within the One UI 9.5 beta, which allows users to alter the perspective and angle of previously taken photos. Discovered in the Photo Editor app, this tool extends the existing Move function by letting users drag to shift perspectives, adjust background o</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Samsung 在 One UI 9.5 beta 里测试 Recompose，可改动已拍摄照片的透视与角度，扩展 Photo Editor 原有的 Move 功能。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：9.5 · 相关方：Samsung / One UI 9.5 / Recompose / Photo Editor / Photo Assistant&lt;/p&gt;&lt;p&gt;Samsung is testing a feature named Recompose within the One UI 9.5 beta, which allows users to alter the perspective and angle of previously taken photos. Discovered in the Photo Editor app, this tool extends the existing Move function by letting users drag to shift perspectives, adjust background o&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;9.5 是能写进兼容性矩阵的版本号，但 beta 说明功能尚未定版，摘要没给支持机型清单、透视算法与导出分辨率。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 dev-tools 版本台账相关：Beta 版号只能作锁定键，若 skill 或 automation 依赖相册产物，缺机型与导出规格就不能写进自动升级白名单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 个机型核验 One UI 9.5 beta 是否都含 Recompose，若缺 1 个或导出分辨率未标注，则固定当前版本、不进自动升级白名单。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T18:54 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera" rel="noopener noreferrer"&gt;https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:c82336863a2d98b0</ns0:id>
+    <ns0:title>[开发者工具与版本] You can save $20 on Nimble’s splittable 10,000mAh power bank right now</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale" />
+    <ns0:published>2026-11-28T18:15:00.551000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Nimble’s 10,000mAh SharePower portable charger is discounted by $20, reducing the price from $79.95 to approximately $59.96. This split-capacity device operates as a single 10,000mAh unit or two independent 5,000mAh halves, each capable of 20W USB-C Power Delivery. The product is available in four c</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Nimble 的 10,000mAh SharePower 移动电源黑五降 $20，从 $79.95 降到约 $59.96，可拆成两个 5,000mAh 独立半体。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$20 / 10,000mAh / $79.95 / $59.96 / 5,000mAh · 相关方：Nimble / SharePower / USB-C / Amazon&lt;/p&gt;&lt;p&gt;Nimble’s 10,000mAh SharePower portable charger is discounted by $20, reducing the price from $79.95 to approximately $59.96. This split-capacity device operates as a single 10,000mAh unit or two independent 5,000mAh halves, each capable of 20W USB-C Power Delivery. The product is available in four c&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;金额与容量都带单位且能逐字复核，10,000mAh 拆成两个 5,000mAh 也能对上；但 $20 降幅与 $79.95→$59.96 的差额并不完全相等。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对唯一事实源的字段分列有借鉴：同一段里降幅、原价、成交价与容量四种量纲并存，正好验证 digest 投影有没有把规格并进价格列。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;复算 $79.95 减 $59.96 是否等于 $20，若偏差超过 1 美元，或 10,000mAh 与两个 5,000mAh 在 2 份页面不一致 ≥ 1 处，则判定字段错位。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T18:15 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale" rel="noopener noreferrer"&gt;https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:5fe07770dad2bdee</ns0:id>
+    <ns0:title>[Agent 与工程] Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb" />
+    <ns0:published>2026-11-28T17:13:21.229000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 作者描述一个叫 Hydra 的自治 agent 有机体，自报 156 个 measured genes、105 个 reflexes 与 16 篇 publications，并出售三项固定范围服务。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：156 / 105 / 16 · 相关方：Hydra / agent organism / services&lt;/p&gt;&lt;p&gt;In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;三个计数能逐字核对，但 genes 与 reflexes 用在 agent 上是隐喻，摘要截断在 fixed-scope services 处，没给测量方法与分母。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署暂无直接影响：自报指标没有可复现的测量协议，接进 automation 前不能当性能读数；仅作无分母计数的反例保留。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;向作者索取 156 与 105 的测量脚本，若无法复现或 16 篇 publications 缺 2 篇以上可查链接，则判定只留事实层、不进指标表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T17:13 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb" rel="noopener noreferrer"&gt;https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:4f75a95547f1c0cd</ns0:id>
+    <ns0:title>[Agent 与工程] One Person, Eight AI Vendors, 636,804 Pages: The Museum That Became a Template for Building an Encyclopedia of Anything</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/amado2k5/one-person-eight-ai-vendors-636804-pages-the-museum-that-became-a-template-for-building-an-1m13" />
+    <ns0:published>2026-11-28T17:21:48.490000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Three weeks ago I posted here about a side project: a digital museum of Islamic history, built by one person with a fleet of AI agents. It… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 作者自述用一人加八个 AI vendor 的 agent 集群，建成 636,804 页的伊斯兰历史数字博物馆，并把它写成可复制的百科构建模板。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：636,804 · 相关方：AI agents / Islamic history / Encyclopedia / Museum&lt;/p&gt;&lt;p&gt;Three weeks ago I posted here about a side project: a digital museum of Islamic history, built by one person with a fleet of AI agents. It… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;636,804 是能回标题逐字核对的页数，但摘要截断在 side project 处，没给页数口径、去重规则与人工抽检比例。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署与数据基建相关：一人加多 vendor 的批量生成正是 automation 要接的形态，页数若无去重与抽检，就不能当产能基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽 200 页核对去重与来源标注，若重复页超过 10 页或缺来源标注超过 20 页，则判定 636,804 只是生成量、不进产能台账。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T17:21 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/amado2k5/one-person-eight-ai-vendors-636804-pages-the-museum-that-became-a-template-for-building-an-1m13" rel="noopener noreferrer"&gt;https://dev.to/amado2k5/one-person-eight-ai-vendors-636804-pages-the-museum-that-became-a-template-for-building-an-1m13&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:29d0e1b0b5739607</ns0:id>
+    <ns0:title>[Agent 与工程] I live tested 49,963 MCP servers. 28,308 actually work. 14,561 need sign in. 7,094 are dead. So I built Ping a registry where every tool is tested before it's listed. Live: https://ping.ar</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak" />
+    <ns0:published>2026-11-28T05:24:50.951000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">ping.arexora.com… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 作者实测 49,963 台 MCP server，报告 28,308 台可用、14,561 台需登录、7,094 台已失效，并建了逐一测试后上架的 Ping registry。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：49,963 / 28,308 / 14,561 / 7,094 · 相关方：MCP servers / Ping / ping.arexora.com / registry&lt;/p&gt;&lt;p&gt;ping.arexora.com… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;四个计数相加正好等于 49,963，是今日唯一能自洽复核的实测口径；但摘要被截断，没给探测协议、超时阈值与重试次数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;直接命中 MCP 与 skill 部署面：若自建 MCP 注册表沿用「只收录不验证」，工具失效率就会落到 agent 调用链上，应把上线前探测写进准入闸门。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽 100 台重跑探测，若可用数与 28,308/49,963 的比值偏差超过 5 个百分点，或 4 类计数加总不等于总数，则判定口径不成立、不进注册表准入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T05:24 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak" rel="noopener noreferrer"&gt;https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-28:6b0ef3f8319591f8</ns0:id>
     <ns0:title>[社区与观点] We found 60-odd Black Friday deals we love for $100 or less</ns0:title>
@@ -918,95 +1008,5 @@
     <ns0:category term="docs-changelog" label="文档与变更" />
     <ns0:summary type="text">Apple released software version 27.2.1 for the HomeView device, marking its first post-launch update. Apple has not published specific details regarding changes or security fixes, though similar updates on other platforms focused on security. This specific update contains no published CVE entries. U</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 为 HomeView 设备发布 27.2.1 版软件更新，是上市后首次更新，摘要称未公布具体改动或安全修复细节、也未列出 CVE 条目。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.2.1 · 相关方：Apple / HomeView&lt;/p&gt;&lt;p&gt;Apple released software version 27.2.1 for the HomeView device, marking its first post-launch update. Apple has not published specific details regarding changes or security fixes, though similar updates on other platforms focused on security. This specific update contains no published CVE entries. U&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;只给版本号不给改动清单，读者无法判断风险面；「无 CVE 条目」不等于「无安全改动」，两者不能互推。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对变更门禁是反面样本：升级条目应把「版本号 + 改动清单 + CVE 明细」做成必填三元组，缺项就不自动放行。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方 release notes 是否列出改动项；若可逐条核对的修复项少于 2 条，则判定该版本缺可复现依据，不写入变更基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T18:53 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-software" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/18/homeview-27-2-1-software&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:2b1f6bcd929f99fd</ns0:id>
-    <ns0:title>[安全与治理] Pentagon fails 9th financial audit in a row</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://thehill.com/policy/defense/6224597-pentagon-fails-ninth-audit" />
-    <ns0:published>2026-11-17T15:02:53.357000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="security-governance" label="安全与治理" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;报道标题称 Pentagon 连续第 9 次未通过财务审计，正文摘要仅为评论占位，未提供整改细节。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：9 · 相关方：Pentagon&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;连续期次是可核验的计数，但摘要只有评论占位说明整改细节缺失，计数不能替代闭环证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对治理留痕是反面样本：核验闸门要按期次记录通过/失败与原因，否则同样只剩一个漂亮计数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对后续 3 期审计是否附整改项闭环说明；若均只给出期次数字，则判定治理记录不可用于复盘。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T15:02 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://thehill.com/policy/defense/6224597-pentagon-fails-ninth-audit" rel="noopener noreferrer"&gt;https://thehill.com/policy/defense/6224597-pentagon-fails-ninth-audit&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:c7ee78cc35fb1176</ns0:id>
-    <ns0:title>[安全与治理] Java4Shell: pre-auth RCE flaw in Java 17 puts servers at risk (CVE-2026-114938)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.aikido.dev/blog/java-17-rce-vulnerability-cve-2026-114938" />
-    <ns0:published>2026-11-17T14:48:03.203000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="security-governance" label="安全与治理" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;安全公告把 Java4Shell 标为 Java 17 的前置认证 RCE 漏洞，编号 CVE-2026-114938，可危及服务器。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：Java 17 / CVE-2026-114938 · 相关方：Java4Shell / Java 17 / CVE-2026-114938&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;给出受影响版本与 CVE 编号，让门禁能写成精确匹配规则，而不是笼统提示 Java 有风险。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署前检查最可直接落地：把 CVE 编号与受影响版本写进依赖扫描规则，命中即阻断启动。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;扫描 3 台测试机的 Java 版本；若仍有 Java 17 未升级实例，则判定补丁未闭环并暂停暴露服务。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T14:48 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.aikido.dev/blog/java-17-rce-vulnerability-cve-2026-114938" rel="noopener noreferrer"&gt;https://www.aikido.dev/blog/java-17-rce-vulnerability-cve-2026-114938&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:8bdb69244f3ae25e</ns0:id>
-    <ns0:title>[论文与学术] Records from 2,000 lakes reveal ecological changes moving increasingly in sync</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-lakes-reveal-ecological-sync.html" />
-    <ns0:published>2026-11-17T20:20:14.803000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="market-invest" label="论文与学术" />
-    <ns0:summary type="text">Although lakes cover less than 2% of Earth's surface, they play a key role in regulating global carbon, nutrient and biodiversity dynamics. 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究用 2,000 个湖泊的记录指出生态变化正趋于同步，并说明湖泊覆盖不到地球表面 2%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2,000 / 2% · 相关方：2,000 lakes / Earth&amp;#x27;s surface&lt;/p&gt;&lt;p&gt;Although lakes cover less than 2% of Earth&amp;#x27;s surface, they play a key role in regulating global carbon, nutrient and biodiversity dynamics. 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;样本量与地表占比是两种口径：前者是观测规模，后者是背景约束，混读会高估结论的外延。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对采集链的数据概览有直接用处：统计应分列样本量与覆盖率，别把两类数字并成一句。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对原文是否给出 2,000 个湖泊的时间跨度；若缺失则判定样本口径不完整，只保留可核验的样本量。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T20:20 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-lakes-reveal-ecological-sync.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-lakes-reveal-ecological-sync.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:f032f7d5e33c0841</ns0:id>
-    <ns0:title>[市场与投资] Nvidia’s AI Money Machine Keeps Churning Without Jensen Huang</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://gizmodo.com/nvidias-ai-money-machine-keeps-churning-without-jensen-huang-2000841301" />
-    <ns0:published>2026-11-17T21:46:11.308000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="dev-tools" label="市场与投资" />
-    <ns0:summary type="text">The chipmaker reported a record $115.84 billion in revenue and expects even bigger numbers next quarter, despite the scandal surrounding its… 〔Folo分类:新奇产品〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;报道称 Nvidia 录得创纪录 $115.84 billion 营收并预计下季更高，标题同时点出公司高管变动背景。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$115.84 billion · 相关方：Nvidia / Jensen Huang&lt;/p&gt;&lt;p&gt;The chipmaker reported a record $115.84 billion in revenue and expects even bigger numbers next quarter, despite the scandal surrounding its… 〔Folo分类:新奇产品〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;营收是可核验的公开读数，高管相关说法属未经独立证实的背景，两者不应合并成一条因果结论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建是口径提醒：财报读数与人事传闻要分字段存储、分证据等级，避免在摘要里被并成一句。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官方财报核对该营收数字；若官方口径与 $115.84 billion 不一致，则判定为二手转述，降级为线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T21:46 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://gizmodo.com/nvidias-ai-money-machine-keeps-churning-without-jensen-huang-2000841301" rel="noopener noreferrer"&gt;https://gizmodo.com/nvidias-ai-money-machine-keeps-churning-without-jensen-huang-2000841301&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:776157cf22e3ea27</ns0:id>
-    <ns0:title>[产业与资本] Model ML raises $250M to automate investment banking grunt work</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work" />
-    <ns0:published>2026-11-17T19:32:11.722000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="产业与资本" />
-    <ns0:summary type="text">The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update… 〔Folo分类:AI技术与应用〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Model ML 融资 $250M，其 agents 声称理解投行与顾问正在做的交易上下文，并可自动更新材料。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$250M · 相关方：Model ML / investment banking / agents&lt;/p&gt;&lt;p&gt;The startup says its agents understand the full context of deals that bankers and consultants are working on and can automatically update… 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;金额与能力声明差距大：能否自动更新交易材料取决于上下文是否完整，而不是融资规模。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;提醒 agent 部署要把上下文完整性做成门禁：委派链路应先验证输入材料齐全，再允许自动改写产物。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;构造 3 份缺字段的交易材料试跑；若自动更新仍产出完整结论，则判定其上下文校验不足，不接入自动改写。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T19:32 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:48c46304656078a6</ns0:id>
-    <ns0:title>[产业与资本] Pedestal AI raises $4.7 million to agentify the supply chain</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain" />
-    <ns0:published>2026-11-17T18:04:16.339000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="industry-capital" label="产业与资本" />
-    <ns0:summary type="text">The company uses agentic AI to make supply chains faster and more reliable. 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Pedestal AI 融资 $4.7 million，用 agentic AI 让供应链更快、更可靠。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$4.7 million · 相关方：Pedestal AI / agentic AI / supply chain&lt;/p&gt;&lt;p&gt;The company uses agentic AI to make supply chains faster and more reliable. 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;融资额与用途都写得很窄：钱投向流程改造而非训练新模型，资本在买可交付的自动化环节。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 automation 的价值判断有参考：可复用的是流程状态与工具编排，不是再堆一层模型能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对其公开案例的流程耗时；若 3 个案例均未给出可复核的耗时降幅，则判定该轮融资仍缺效果证据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T18:04 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/17/pedestal-ai-raises-4-7-million-to-agentify-the-supply-chain&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:aa50908e8f80d48e</ns0:id>
-    <ns0:title>[开发者工具与版本] Taming a 14.6 GB RAM Cliff and 4 GB GPU VRAM Limits in a Local-First AI Desktop App (Tauri v2 + Node.js + PyTorch)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/ayumuml/taming-a-146-gb-ram-cliff-and-4-gb-gpu-vram-limits-in-a-local-first-ai-desktop-app-tauri-v2--5hk2" />
-    <ns0:published>2026-11-17T19:54:21.799000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Whenever I tried using cloud LLMs to get through 500-page technical textbooks or multi-thousand-chapter web serials, I ran into the same two… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;工程文章记录 Tauri v2 + Node.js + PyTorch 的本地优先 AI 桌面应用撞上 14.6 GB RAM 与 4 GB GPU VRAM 限制，起因是读 500-page 教材。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：14.6 GB / 4 GB / 500-page · 相关方：Tauri v2 / Node.js / PyTorch / Local-First&lt;/p&gt;&lt;p&gt;Whenever I tried using cloud LLMs to get through 500-page technical textbooks or multi-thousand-chapter web serials, I ran into the same two… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把「本地能跑」拆成内存与显存两条明码上限，比笼统谈端侧推理更容易复现失败边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM 自托管选型是硬输入：权重纳入 provider 队列前，先按同类上限核对本机资源，别只按模型规模决策。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在本机 4 GB 显存下复现 500-page 文档处理；若 2 次均因内存溢出中断，则判定该配置不可纳入自托管队列。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T19:54 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/ayumuml/taming-a-146-gb-ram-cliff-and-4-gb-gpu-vram-limits-in-a-local-first-ai-desktop-app-tauri-v2--5hk2" rel="noopener noreferrer"&gt;https://dev.to/ayumuml/taming-a-146-gb-ram-cliff-and-4-gb-gpu-vram-limits-in-a-local-first-ai-desktop-app-tauri-v2--5hk2&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:155c261944ee5228</ns0:id>
-    <ns0:title>[Agent 与工程] Control Home Assistant with a self-hosted AI bot team (kwant 0.9.21)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/ale_ukr/control-home-assistant-with-a-self-hosted-ai-bot-team-kwant-0921-3gha" />
-    <ns0:published>2026-11-17T14:16:29.068000Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Disclosure: I'm Oleksandr, the author of kwant. Links: GitHub · kwant.si · MCP docs I built kwant, an open-source team of AI bots you run… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;开发者 Oleksandr 发布自托管 AI bot 团队 kwant 0.9.21，用它控制 Home Assistant，并给出 GitHub 与 MCP docs 链接。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.9.21 · 相关方：kwant / Home Assistant / MCP docs / GitHub / Oleksandr&lt;/p&gt;&lt;p&gt;Disclosure: I&amp;#x27;m Oleksandr, the author of kwant. Links: GitHub · kwant.si · MCP docs I built kwant, an open-source team of AI bots you run… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 agent 团队做成自托管并附 MCP 文档，说明可接入性取决于部署说明与协议文档是否齐全。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 MCP/A2A 委派链路是同类样本：接入前先核对版本号与 MCP docs，缺一就不纳入可用工具清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按 MCP docs 跑 1 次最小接入；若 0.9.21 无法在 3 步内连通 Home Assistant，则判定自托管链路尚不可用。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-17T14:16 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/ale_ukr/control-home-assistant-with-a-self-hosted-ai-bot-team-kwant-0921-3gha" rel="noopener noreferrer"&gt;https://dev.to/ale_ukr/control-home-assistant-with-a-self-hosted-ai-bot-team-kwant-0921-3gha&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-18:b899783d0290da39</ns0:id>
-    <ns0:title>[模型与研究] Claude破解千页哥德尔手稿：80年前他差一步拿菲尔兹奖</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;mid=2247944324&amp;idx=2&amp;sn=aa3eb0414935136d02e8999ce363f0b1&amp;chksm=e9cd62c0f0bedcc7a7b737f958128563c590e968ced43504cf152529e54ca0f6139cb1b4d474&amp;scene=0&amp;xtrack=1" />
-    <ns0:published>2026-11-17T16:30:00Z</ns0:published>
-    <ns0:updated>2026-11-17T22:54:19.919515Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">AI、生成模型、深度学习｜赫尔辛基大学逻辑学家扬·冯·普拉托将哥德尔1009页手稿转录本输入Claude，数日内AI生成650页解析，挖掘出数百个此前未被发现的定理。该手稿写于20世纪40年代，内容艰深，人类专家通常需一周仅研读一页。Claude展现出远超人类的文本理解与逻辑推演能力，尤其在形式化逻辑和数学基础领域表现突出。这一突破引发学界震动，凸显大模型在专业学术研究中的潜力，也促使人们重新思考AI辅助数学史研究与前沿逻辑探索的新范式。</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;赫尔辛基大学逻辑学家扬·冯·普拉托把哥德尔 1009 页手稿转录本输入 Claude，数日内生成 650 页解析，并称挖出数百个此前未被发现的定理。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1009页 / 650页 · 相关方：Claude / 哥德尔 / 赫尔辛基大学 / 扬·冯·普拉托&lt;/p&gt;&lt;p&gt;AI、生成模型、深度学习｜赫尔辛基大学逻辑学家扬·冯·普拉托将哥德尔1009页手稿转录本输入Claude，数日内AI生成650页解析，挖掘出数百个此前未被发现的定理。该手稿写于20世纪40年代，内容艰深，人类专家通常需一周仅研读一页。Claude展现出远超人类的文本理解与逻辑推演能力，尤其在形式化逻辑和数学基础领域表现突出。这一突破引发学界震动，凸显大模型在专业学术研究中的潜力，也促使人们重新思考AI辅助数学史研究与前沿逻辑探索的新范式。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 AI 读手稿的成果写成输入页数与输出页数，比「远超人类」这类定性断言更可复核。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 处理长文档的评估有借鉴：应以可复核的产物页数与命中率为指标，而不是模型自述的理解能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽查 650 页解析中的定理；若独立可复核的新定理少于 1 条，则判定「数百个定理」为未证实断言，降级为线索。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-17T16:30 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247944324&amp;amp;idx=2&amp;amp;sn=aa3eb0414935136d02e8999ce363f0b1&amp;amp;chksm=e9cd62c0f0bedcc7a7b737f958128563c590e968ced43504cf152529e54ca0f6139cb1b4d474&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247944324&amp;amp;idx=2&amp;amp;sn=aa3eb0414935136d02e8999ce363f0b1&amp;amp;chksm=e9cd62c0f0bedcc7a7b737f958128563c590e968ced43504cf152529e54ca0f6139cb1b4d474&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

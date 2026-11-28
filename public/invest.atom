@@ -5,10 +5,30 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T02:36:46.200180Z</ns0:updated>
+  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:c0d9d4c1507c4d84</ns0:id>
+    <ns0:title>[产业与资本] China Telecom Open-Sources Xing4.1-Preview, a 285B MoE Trained on Ascend 910C</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss" />
+    <ns0:published>2026-11-28T09:58:42.236000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., through its XingChen AGI Lab, has published open-source weights for… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Pandaily 报道中国电信 XingChen AGI Lab 开源 Xing4.1-Preview 权重，为在 Ascend 910C 上训练的 285B MoE 模型。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：285B · 相关方：China Telecom / XingChen AGI Lab / Ascend 910C / MoE&lt;/p&gt;&lt;p&gt;China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., through its XingChen AGI Lab, has published open-source weights for… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;285B 是带单位的参数规模，能逐字核对；但摘要截断在 open-source weights for 处，没给激活参数量、许可证与上下文长度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的本地推理选型相关：MoE 总参数 285B 不等于单卡显存需求，缺激活参数与许可证就不能据此判断能否落进 WinVM 侧推理。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 份模型卡核对 285B 与激活参数量，若缺激活参数或许可证未标注，则判定只留事实层、不进本地部署候选清单。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T09:58 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss" rel="noopener noreferrer"&gt;https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-29:891556bf5d03d23b</ns0:id>
+    <ns0:title>[市场与投资] Kodak’s adorable Charmera keychain camera is on sale for just $30</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026" />
+    <ns0:published>2026-11-28T15:13:51.684000Z</ns0:published>
+    <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">Kodak’s Charmera, a tiny retro keychain camera, is on sale for $29.74, down from $34.99, at Amazon and B&amp;H Photo. While its 1,440×1,080-pixel photos are typically fuzzy and washed out, and video and audio quality are poor, the camera includes a tiny LCD and built-in effects like black-and-white mode</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Kodak Charmera 钥匙扣相机黑五报 $29.74、原价 $34.99，标题写 just $30，成像为 1,440×1,080 像素。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$30 / $29.74 / $34.99 / 1,440 / 1,080 · 相关方：Kodak / Charmera / Amazon / B&amp;amp;H Photo / LCD&lt;/p&gt;&lt;p&gt;Kodak’s Charmera, a tiny retro keychain camera, is on sale for $29.74, down from $34.99, at Amazon and B&amp;amp;H Photo. While its 1,440×1,080-pixel photos are typically fuzzy and washed out, and video and audio quality are poor, the camera includes a tiny LCD and built-in effects like black-and-white mode&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;标题的 $30 与正文的 $29.74 是同一售价的两种写法，1,440 与 1,080 是分辨率而非价格；四组数字混排最容易把规格读成金额。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的量纲分列有用：标题约数与正文精确值并存，可验证 digest 有没有把 $30 和 $29.74 当成两个独立读数重复计数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 2 个渠道核价，若 $29.74 与 $34.99 的差额和标题 $30 偏差超过 1 美元，或 1,440×1,080 在页面不一致，则判定上游字段错位。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T15:13 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026" rel="noopener noreferrer"&gt;https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-28:7de2bc413e1f944e</ns0:id>
     <ns0:title>[产业与资本] Anthropic破发！史上最大IPO，4个交易日跌穿83美元</ns0:title>
