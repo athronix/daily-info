@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-01",
+  "headline": "今天能逐字核验的只剩版本号与百分比：两个 98% 级降本仍是单方基准，而未分流率与泄露率反倒给出了能写进验收的硬边界",
+  "lead": "今天真正能逐字回原文的读数集中在版本号与比率：Claude Code 2.1.333、iOS 与 watchOS 27.3、GitHub 私有漏洞报告 85,520 份且为上年 8.4 倍、遗忘压测 72.8%–84.3% 的泄露率。张力在两处：98% 与 98.9% 两个降本主张都出自单方基准，缺独立复现；而 28.5% 升到 37.6% 的未分流比例、15 seconds 的端侧转录窗口，反倒是能直接写进验收条件的硬边界。",
+  "themes": [
+    {
+      "title": "98% 与 98.9% 不是同一种证据",
+      "why": "DoorDash 的 98% 只有标题、摘要为空，Gortex 的 98.9% 出自 maker 自家基准；两者都是单方降本主张，缺独立复现就不能进成本模型。",
+      "cluster_ids": [
+        "88174a0783cc8954",
+        "88d0a7acabbb38b1"
+      ]
+    },
+    {
+      "title": "版本号比功能描述更可复核",
+      "why": "Claude Code 的 2.1.333 与 iOS、watchOS 的 27.3 都能逐字回原文；相比之下「第三个测试版」「实时转录」都缺可核查边界。",
+      "cluster_ids": [
+        "c13aec133dbe66c3",
+        "3fceb352bf7cc7d0",
+        "1cc22733d6a154c5"
+      ]
+    },
+    {
+      "title": "配额用量被做成了可视化基础设施",
+      "why": "Week Progress 用 72% 对齐时间与额度，Claude Code 把 spend_limit_reached 补进 429 错误码；两者都把配额从黑盒变成可读信号。",
+      "cluster_ids": [
+        "806a7ddd101f6987",
+        "c13aec133dbe66c3"
+      ]
+    },
+    {
+      "title": "高遗忘得分挡不住对抗提示",
+      "why": "最优遗忘方法仍泄露 72.8%–84.3%，接近未遗忘模型的 87.5%；外语提问却只约 3%，说明评测口径决定结论。",
+      "cluster_ids": [
+        "b9352a732319cd1c",
+        "88d0a7acabbb38b1"
+      ]
+    },
+    {
+      "title": "上报量暴涨，未分流比例反升",
+      "why": "GitHub PVR 收到 85,520 份报告、8.4 倍于上年，未分流却从 28.5% 升到 37.6%；对照 Amazon 仓库 4,000 台机器人的分层规模，量不等于处理能力。",
+      "cluster_ids": [
+        "108c94cd988fccdb",
+        "df09b144ac84a288"
+      ]
+    },
+    {
+      "title": "规模数字要能拆到可加总的层级",
+      "why": "Amazon 把 4,000 台、46,000 个货架、18 million 件商品与 300,000 平方英尺分开列；Giving Tuesday 只给 $4 billion 与 $10 million 两档，缺少口径就不可比。",
+      "cluster_ids": [
+        "df09b144ac84a288",
+        "cfb6ff2f94d1a94e"
+      ]
+    },
+    {
+      "title": "可观测性缺口正被逐个补上",
+      "why": "Claude Code 增加 OpenTelemetry 事件与 429 错误码，Week Progress 补配额百分比，GitHub PVR 报告补未分流率；三处补的都是「先看清楚再决策」的字段。",
+      "cluster_ids": [
+        "c13aec133dbe66c3",
+        "806a7ddd101f6987",
+        "108c94cd988fccdb"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "c13aec133dbe66c3",
+          "fact_anchor": "Claude Code 发布 v2.1.333，为 /code-review 增加 REVIEW.md 支持，并在 429 响应里补上 spend_limit_reached 错误码",
+          "numbers": [
+            "2.1.333",
+            "429"
+          ],
+          "entities": [
+            "Claude Code",
+            "OpenTelemetry",
+            "REVIEW.md"
+          ],
+          "evidence_urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.333"
+          ],
+          "why_matters": "把 spend_limit 显式化进 429 错误码，让配额耗尽与普通限流可区分，是自动化链路重试判定的前提。",
+          "impact": "锚定 automation 与 agent 部署：主链路遇到 429 要按错误码分流重试，不能把所有 429 一律当作限流退避。",
+          "next_action": "构造 1 次 spend_limit_reached 响应；若重试 3 次仍返回同一错误码则判定配额耗尽并停止本轮调度。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "88d0a7acabbb38b1",
+          "fact_anchor": "Gortex 宣称在自家基准中把 AI 编码代理读取代码所需 token 最多削减 98.9%",
+          "numbers": [
+            "98.9%"
+          ],
+          "entities": [
+            "Gortex",
+            "AI Coding Agents"
+          ],
+          "evidence_urls": [
+            "https://www.geeky-gadgets.com/gortex-codebase-graph-review"
+          ],
+          "why_matters": "98.9% 出自 maker 自己的基准且无第三方复现，与同日另一条 98% 一样需先定口径再比较。",
+          "impact": "锚定 skill 与 MCP：仓库索引若要压缩上下文，先在隔离环境测 token 账单，不直接改主链路检索策略。",
+          "next_action": "在同一仓库跑 10 次对照查询；若 token 降幅低于 50% 或任务失败率上升，判定厂商基准不成立。",
+          "signal_type": "product",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "b9352a732319cd1c",
+          "fact_anchor": "一项统一框架压测评估六种主流遗忘方法，表现最优者在对抗提示下仍泄露目标信息 72.8%–84.3%",
+          "numbers": [
+            "72.8%",
+            "84.3%",
+            "87.5%",
+            "3%"
+          ],
+          "entities": [
+            "Llama-3.2-3B-Instruct",
+            "生成模型"
+          ],
+          "evidence_urls": [
+            "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn"
+          ],
+          "why_matters": "未遗忘模型泄露 87.5%，七种外语提问却只约 3%，说明测试口径比模型能力更决定结论。",
+          "impact": "锚定 skill 与 agent 部署：本地模型做知识隔离时不能只看遗忘得分，须把对抗提示回归测试加进验收。",
+          "next_action": "对目标模型跑一组权威宣称式提示；若泄露率超过 5% 则判定遗忘不合格并退回重新训练。",
+          "signal_type": "research",
+          "confidence": "fact"
+        },
+        {
+          "id": "88174a0783cc8954",
+          "fact_anchor": "DoorDash 发文称把 LLM 搜索成本降低 98% 且未损失准确率",
+          "numbers": [
+            "98%"
+          ],
+          "entities": [
+            "DoorDash",
+            "LLM"
+          ],
+          "evidence_urls": [
+            "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy"
+          ],
+          "why_matters": "该条目只有标题可用，摘要为空且无第三方复现，98% 目前是单方主张而非可复核的工程结论。",
+          "impact": "锚定数据基建与 agent 部署：检索链路降本幅度需先复现再纳入成本模型，不能据标题直接改缓存策略。",
+          "next_action": "取原文博客的成本口径；若 2 周内拿不到与 98% 对应的前后对照数据则判定该读数不可采用。",
+          "signal_type": "research",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "3fceb352bf7cc7d0",
+          "fact_anchor": "Apple 向开发者放出 iOS 27.3 与 iPadOS 27.3 的第三个测试版，距上一版两周",
+          "numbers": [
+            "27.3"
+          ],
+          "entities": [
+            "Apple",
+            "iOS",
+            "iPadOS"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3"
+          ],
+          "why_matters": "同一版本号同时覆盖两条产品线，版本读数比「第三个测试版」这类描述更便于跨设备对齐。",
+          "impact": "暂无直接影响：移动端系统测试版与 WinVM / MCP / agent 部署无接口重叠，仅作版本命名口径参考。",
+          "next_action": "比对 2 条产品线的 beta 构建号；若 27.3 对应构建号不一致则判定为分叉版本，不做同版假设。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "1cc22733d6a154c5",
+          "fact_anchor": "Apple 发布 watchOS 27.3 等第三个测试版，watchOS 版新增转录最近 15 seconds 的 Live Rewind",
+          "numbers": [
+            "27.3",
+            "15 seconds"
+          ],
+          "entities": [
+            "watchOS",
+            "Live Rewind",
+            "Siri Recap"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3"
+          ],
+          "why_matters": "15 seconds 是端侧转录窗口的硬边界，功能描述第一次给出可计量的时长而不是泛称实时。",
+          "impact": "锚定 WinVM 与 agent 部署：端侧窗口若成为交互范式，语音指令回退缓冲需按秒级窗口设计而非整段录音。",
+          "next_action": "在测试设备上触发 1 次 Live Rewind；若回放时长不足 15 seconds 则判定为实验室功能、暂不接入。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "docs-changelog",
+      "label": "文档与变更",
+      "items": [
+        {
+          "id": "806a7ddd101f6987",
+          "fact_anchor": "Week Progress 工具把 Anthropic 订阅额度按周百分比可视化，作者记录当时已用掉 72%",
+          "numbers": [
+            "72%"
+          ],
+          "entities": [
+            "Week Progress",
+            "Anthropic",
+            "Claude Code"
+          ],
+          "evidence_urls": [
+            "https://simonwillison.net/2026/Nov/30/week-progress"
+          ],
+          "why_matters": "Claude Code 只报百分比不报剩余额度，作者只能自建工具把时间进度与配额进度对齐。",
+          "impact": "锚定 automation：定时任务若依赖按周重置的配额，需把额度百分比写进调度前置检查，避免空跑。",
+          "next_action": "任务启动前读一次配额百分比；若超过 80% 则跳过非必要 AI 步骤并保留已落盘 data/ 中间产物。",
+          "signal_type": "product",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "df09b144ac84a288",
+          "fact_anchor": "Amazon 在 EWR9 履约中心用 4,000 台 Atlas Drive 机器人搬动 46,000 个货架，覆盖 300,000 平方英尺场地",
+          "numbers": [
+            "4,000",
+            "46,000",
+            "18 million",
+            "300,000"
+          ],
+          "entities": [
+            "Amazon",
+            "Atlas Drive",
+            "EWR9"
+          ],
+          "evidence_urls": [
+            "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi"
+          ],
+          "why_matters": "机器人、货架、商品、面积四层读数可逐项相除，比单说大规模自动化更可验证。",
+          "impact": "锚定数据基建：高密度设备场域的链路压测思路，可迁移到本地多 agent 并发的容量评估。",
+          "next_action": "按 4,000 台与 300,000 平方英尺算单机占地；若与公开布局图偏差超过 20% 则标注为估算值。",
+          "signal_type": "product",
+          "confidence": "fact"
+        },
+        {
+          "id": "cfb6ff2f94d1a94e",
+          "fact_anchor": "Giving Tuesday 指南给出 $4 billion 与 $10 million 两档募款规模对照，并列出 Givewell 等评估工具",
+          "numbers": [
+            "$4 billion",
+            "$10 million"
+          ],
+          "entities": [
+            "Giving Tuesday",
+            "Givewell",
+            "Charity Navigator"
+          ],
+          "evidence_urls": [
+            "https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide"
+          ],
+          "why_matters": "同一活动两档募款规模相差两个数量级，说明「规模」必须带时间与统计口径才可比。",
+          "impact": "暂无直接影响：公益募款与 WorkBuddy / MCP / 数据基建无接口重叠，仅作量级对照的读数样本。",
+          "next_action": "核对两档金额的统计口径；若 2 档中任一未标注估算或实收，则判定不可比并剔除该组对照。",
+          "signal_type": "market-data",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "security-governance",
+      "label": "安全与治理",
+      "items": [
+        {
+          "id": "108c94cd988fccdb",
+          "fact_anchor": "GitHub 私有漏洞报告收到 85,520 份、为 2025 全年的 8.4 倍，未分流比例由 28.5% 升至 37.6%",
+          "numbers": [
+            "85,520",
+            "8.4",
+            "1.9 million",
+            "28.5%",
+            "37.6%"
+          ],
+          "entities": [
+            "GitHub",
+            "PVR"
+          ],
+          "evidence_urls": [
+            "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github"
+          ],
+          "why_matters": "提交量涨到 8.4 倍的同时未分流比例反升，说明瓶颈已从有没有人报转到有没有人分。",
+          "impact": "锚定 automation 与 skill：告警类流水线必须给分流入容量设上限，否则 intake 增长直接吞掉处理质量。",
+          "next_action": "给本地告警队列设 2 级优先级；若未分流占比超过 30% 则暂停新增订阅并先清空积压。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "本期入选 40 簇，最终入报 10 条，低于 40 条目标，是严守 v1.1 白名单口径的结果，没有放宽任何阈值。被剔除的簇大致分三类：phys.org 与 InfoQ 一类空摘要原文全无阿拉伯数字；倒计时 3 天、12 月 2 日、2026 与 2027 这类日期年份；iOS 27.3 之外的 M6、GPT-4o、Series 12、★0 星数与 HN 热度。published_at 与 fetched_at 属采集元数据，不得拿其中年份冒充读数，这条口径今天仍然卡住了大量看似带数字的条目。对当前工作最有用的不是模型新闻，而是可观测性字段：Claude Code v2.1.333 把 spend_limit_reached 补进 429 错误码，意味着 automation 主链路可以把配额耗尽与限流分开处理，重试策略要按错误码分支，不能一律指数退避。Week Progress 用 72% 把周内时间进度与按周重置的额度对齐，同样的思路应落到每日任务的启动前置检查：额度不足时跳过非必要步骤，但必须保留已落盘的 data/ 中间产物，从失败步骤续跑而不是清空重来。",
+  "brief": "今日速览｜入报 10 条，全部带逐字可核验读数；两个 98% 级降本仍属单方主张，未分流率与泄露率反而给出了能写进验收的硬边界。\n\nAgent 与工程\n- Claude Code 发布 v2.1.333：/code-review 支持 REVIEW.md，429 响应补 spend_limit_reached 错误码，并新增 OpenTelemetry 插件事件。按错误码分支重试，别把所有 429 当限流退避。\n- Gortex 宣称 token 削减最高 98.9%，出自 maker 自家基准、无第三方复现；先在同仓库跑 10 次对照，降幅低于 50% 或失败率上升即判定不成立。\n\n模型与研究\n- 统一框架压测六种遗忘方法，最优者在对抗提示下仍泄露 72.8%–84.3%，接近未遗忘模型的 87.5%；七种外语提问泄露率仅约 3%。评测口径比能力更决定结论。\n- DoorDash 称 LLM 搜索成本降 98% 且准确率不变，但该条目只有标题、摘要为空。2 周内拿不到前后成本对照就不采用这个读数。\n\n开发者工具与版本\n- Apple 放出 iOS 27.3 与 iPadOS 27.3 第三个测试版；比对两条产品线构建号，若 27.3 对应构建号不一致则判为分叉版本。\n- watchOS 27.3 新增 Live Rewind 转录最近 15 seconds 与 Siri Recap。15 seconds 是端侧窗口的硬边界，实测不足即暂不接入语音回退设计。\n\n文档与变更\n- Week Progress 把 Anthropic 订阅额度按周百分比可视化，作者记录已用 72%。定时任务依赖按周配额时应把额度百分比加进启动前置检查。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- Amazon EWR9 履约中心用 4,000 台 Atlas Drive 机器人搬动 46,000 个货架、约 18 million 件商品，场地 300,000 平方英尺；四层读数可逐项相除。\n- Giving Tuesday 指南给出 $4 billion 与 $10 million 两档募款规模，未标注估算或实收口径前不可直接比较。\n\n安全与治理\n- GitHub 私有漏洞报告 85,520 份、为上年 8.4 倍，1.9 million 仓库启用 PVR，但未分流比例由 28.5% 升至 37.6%。入队速率超过分流能力时，先给队列设上限再扩容。\n\n口径说明｜按 v1.1 主动剔除空摘要、日期年份、型号尾数、★0 星数与 HN 热度；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "watch_signals": [
+    {
+      "signal": "DoorDash 98% 降本口径",
+      "threshold": "2 周内拿到前后成本对照且降幅 ≥ 90%",
+      "judgement": "达标才写入本地检索成本模型，否则仅记为单方主张"
+    },
+    {
+      "signal": "Gortex 98.9% token 削减",
+      "threshold": "同仓库 10 次查询 token 降幅 ≥ 50% 且失败率 0",
+      "judgement": "判定厂商基准可复现，才允许进入 skill 上下文压缩评估"
+    },
+    {
+      "signal": "Claude Code 429 错误码分流",
+      "threshold": "1 次 spend_limit_reached 下重试 3 次仍返回同码",
+      "judgement": "判定配额耗尽并停止本轮调度，不按限流退避"
+    },
+    {
+      "signal": "GitHub PVR 分流容量",
+      "threshold": "未分流占比超过 30%",
+      "judgement": "暂停新增订阅，先清空积压再恢复采集"
+    },
+    {
+      "signal": "模型遗忘鲁棒性",
+      "threshold": "权威宣称式对抗提示泄露率超过 5%",
+      "judgement": "判定知识隔离不合格并退回重新训练"
+    },
+    {
+      "signal": "Anthropic 周配额余量",
+      "threshold": "任务启动前配额百分比超过 80%",
+      "judgement": "跳过非必要 AI 步骤并保留已落盘 data/ 中间产物"
+    },
+    {
+      "signal": "watchOS Live Rewind 转录窗口",
+      "threshold": "实测回放时长不足 15 seconds",
+      "judgement": "判定为实验室功能，语音回退缓冲不按秒级窗口设计"
+    }
+  ]
+}

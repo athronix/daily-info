@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+  <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:806a7ddd101f6987</ns0:id>
+    <ns0:title>[文档与变更] Week Progress</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/30/week-progress" />
+    <ns0:published>2026-11-30T19:57:27Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress thr</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Week Progress 工具把 Anthropic 订阅额度按周百分比可视化，作者记录当时已用掉 72%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：72% · 相关方：Week Progress / Anthropic / Claude Code&lt;/p&gt;&lt;p&gt;Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&amp;#x27;m currently 72% of the way through my allowance and it&amp;#x27;s Monday at 2:30pm - so I built this tool to visualize my progress thr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;Claude Code 只报百分比不报剩余额度，作者只能自建工具把时间进度与配额进度对齐。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation：定时任务若依赖按周重置的配额，需把额度百分比写进调度前置检查，避免空跑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;任务启动前读一次配额百分比；若超过 80% 则跳过非必要 AI 步骤并保留已落盘 data/ 中间产物。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-30T19:57 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/30/week-progress" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/30/week-progress&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-30:e4e9826dd4629a51</ns0:id>
     <ns0:title>[产业与资本] 浙江机器人产业集团增资至13.85亿，增幅约17%</ns0:title>

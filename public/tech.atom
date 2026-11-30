@@ -5,10 +5,100 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+  <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:cfb6ff2f94d1a94e</ns0:id>
+    <ns0:title>[产业与资本] A practical guide to Giving Tuesday</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide" />
+    <ns0:published>2026-11-30T21:45:00.506000Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="产业与资本" />
+    <ns0:summary type="text">Giving Tuesday, held December 1, encourages charitable giving after the holiday shopping weekend. It raised an estimated $4 billion last year versus $10 million in 2012. Recommended principles include avoiding mega-charities because they are less transparent, giving directly through cash transfers, </ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Giving Tuesday 指南给出 $4 billion 与 $10 million 两档募款规模对照，并列出 Givewell 等评估工具&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$4 billion / $10 million · 相关方：Giving Tuesday / Givewell / Charity Navigator&lt;/p&gt;&lt;p&gt;Giving Tuesday, held December 1, encourages charitable giving after the holiday shopping weekend. It raised an estimated $4 billion last year versus $10 million in 2012. Recommended principles include avoiding mega-charities because they are less transparent, giving directly through cash transfers, &lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一活动两档募款规模相差两个数量级，说明「规模」必须带时间与统计口径才可比。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：公益募款与 WorkBuddy / MCP / 数据基建无接口重叠，仅作量级对照的读数样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对两档金额的统计口径；若 2 档中任一未标注估算或实收，则判定不可比并剔除该组对照。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:45 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide" rel="noopener noreferrer"&gt;https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:df09b144ac84a288</ns0:id>
+    <ns0:title>[产业与资本] Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi" />
+    <ns0:published>2026-11-30T14:00:00.482000Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="ai-models" label="产业与资本" />
+    <ns0:summary type="text">At Amazon's EWR9 fulfillment center in Carteret, New Jersey, 4,000 Atlas Drive robots move 46,000 yellow shelf pods holding about 18 million items across a 300,000-square-foot robotics field. The 1.3-million-square-foot facility stores everyday products such as shampoo, charging cables, diapers, and</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Amazon 在 EWR9 履约中心用 4,000 台 Atlas Drive 机器人搬动 46,000 个货架，覆盖 300,000 平方英尺场地&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4,000 / 46,000 / 18 million / 300,000 · 相关方：Amazon / Atlas Drive / EWR9&lt;/p&gt;&lt;p&gt;At Amazon&amp;#x27;s EWR9 fulfillment center in Carteret, New Jersey, 4,000 Atlas Drive robots move 46,000 yellow shelf pods holding about 18 million items across a 300,000-square-foot robotics field. The 1.3-million-square-foot facility stores everyday products such as shampoo, charging cables, diapers, and&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;机器人、货架、商品、面积四层读数可逐项相除，比单说大规模自动化更可验证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：高密度设备场域的链路压测思路，可迁移到本地多 agent 并发的容量评估。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按 4,000 台与 300,000 平方英尺算单机占地；若与公开布局图偏差超过 20% 则标注为估算值。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T14:00 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi" rel="noopener noreferrer"&gt;https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:806a7ddd101f6987</ns0:id>
+    <ns0:title>[文档与变更] Week Progress</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/30/week-progress" />
+    <ns0:published>2026-11-30T19:57:27Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I'm currently 72% of the way through my allowance and it's Monday at 2:30pm - so I built this tool to visualize my progress thr</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Week Progress 工具把 Anthropic 订阅额度按周百分比可视化，作者记录当时已用掉 72%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：72% · 相关方：Week Progress / Anthropic / Claude Code&lt;/p&gt;&lt;p&gt;Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&amp;#x27;m currently 72% of the way through my allowance and it&amp;#x27;s Monday at 2:30pm - so I built this tool to visualize my progress thr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;Claude Code 只报百分比不报剩余额度，作者只能自建工具把时间进度与配额进度对齐。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation：定时任务若依赖按周重置的配额，需把额度百分比写进调度前置检查，避免空跑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;任务启动前读一次配额百分比；若超过 80% 则跳过非必要 AI 步骤并保留已落盘 data/ 中间产物。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-30T19:57 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/30/week-progress" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/30/week-progress&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:1cc22733d6a154c5</ns0:id>
+    <ns0:title>[开发者工具与版本] Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3" />
+    <ns0:published>2026-11-30T21:35:00.572000Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Apple released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3, two weeks after the second betas. Registered developers can download them via the Settings app. watchOS 27.3 adds two Audio Intelligence features for Apple Watch Series 12 and Ultra 4: Live Rewind, which transcribes the la</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 发布 watchOS 27.3 等第三个测试版，watchOS 版新增转录最近 15 seconds 的 Live Rewind&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.3 / 15 seconds · 相关方：watchOS / Live Rewind / Siri Recap&lt;/p&gt;&lt;p&gt;Apple released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3, two weeks after the second betas. Registered developers can download them via the Settings app. watchOS 27.3 adds two Audio Intelligence features for Apple Watch Series 12 and Ultra 4: Live Rewind, which transcribes the la&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;15 seconds 是端侧转录窗口的硬边界，功能描述第一次给出可计量的时长而不是泛称实时。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与 agent 部署：端侧窗口若成为交互范式，语音指令回退缓冲需按秒级窗口设计而非整段录音。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在测试设备上触发 1 次 Live Rewind；若回放时长不足 15 seconds 则判定为实验室功能、暂不接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:35 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:3fceb352bf7cc7d0</ns0:id>
+    <ns0:title>[开发者工具与版本] Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3" />
+    <ns0:published>2026-11-30T21:36:48.246000Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Apple today seeded the third betas of upcoming iOS 27.3 and iPadOS 27.3 updates to developers, with the software coming two weeks after the… 〔Folo分类:Recommended〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 向开发者放出 iOS 27.3 与 iPadOS 27.3 的第三个测试版，距上一版两周&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.3 · 相关方：Apple / iOS / iPadOS&lt;/p&gt;&lt;p&gt;Apple today seeded the third betas of upcoming iOS 27.3 and iPadOS 27.3 updates to developers, with the software coming two weeks after the… 〔Folo分类:Recommended〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一版本号同时覆盖两条产品线，版本读数比「第三个测试版」这类描述更便于跨设备对齐。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：移动端系统测试版与 WinVM / MCP / agent 部署无接口重叠，仅作版本命名口径参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;比对 2 条产品线的 beta 构建号；若 27.3 对应构建号不一致则判定为分叉版本，不做同版假设。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:36 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:88174a0783cc8954</ns0:id>
+    <ns0:title>[模型与研究] DoorDash reduced LLM search costs by 98% without losing accuracy</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy" />
+    <ns0:published>2026-11-30T18:11:45Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">该条目只有标题可用，摘要为空且无第三方复现，98% 目前是单方主张而非可复核的工程结论。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;DoorDash 发文称把 LLM 搜索成本降低 98% 且未损失准确率&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：98% · 相关方：DoorDash / LLM&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;该条目只有标题可用，摘要为空且无第三方复现，98% 目前是单方主张而非可复核的工程结论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建与 agent 部署：检索链路降本幅度需先复现再纳入成本模型，不能据标题直接改缓存策略。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;取原文博客的成本口径；若 2 周内拿不到与 98% 对应的前后对照数据则判定该读数不可采用。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-30T18:11 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy" rel="noopener noreferrer"&gt;https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:b9352a732319cd1c</ns0:id>
+    <ns0:title>[模型与研究] Forgotten, or just hidden? Stress testing how AI models unlearn</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn" />
+    <ns0:published>2026-11-30T17:35:00Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="dev-tools" label="模型与研究" />
+    <ns0:summary type="text">强化学习、AI、生成模型｜当前AI模型“遗忘”测试多依赖简单直接提问，易被绕过。研究在统一框架下评估六种主流遗忘方法，发现表现最优者在对抗性提示下仍泄露目标信息72.8%–84.3%（Llama-3.2-3B-Instruct），接近未遗忘模型的87.5%。权威宣称、系统指令等对抗提示最有效；而七种外语提问泄露率仅约3%。结果表明：高遗忘得分不等于信息真正不可恢复，标准测试存在严重盲区。对抗压力测试应作为必要补充，以真实评估遗忘鲁棒性，对AI开发、采购与治理具有关键警示意义。（200字）</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项统一框架压测评估六种主流遗忘方法，表现最优者在对抗提示下仍泄露目标信息 72.8%–84.3%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：72.8% / 84.3% / 87.5% / 3% · 相关方：Llama-3.2-3B-Instruct / 生成模型&lt;/p&gt;&lt;p&gt;强化学习、AI、生成模型｜当前AI模型“遗忘”测试多依赖简单直接提问，易被绕过。研究在统一框架下评估六种主流遗忘方法，发现表现最优者在对抗性提示下仍泄露目标信息72.8%–84.3%（Llama-3.2-3B-Instruct），接近未遗忘模型的87.5%。权威宣称、系统指令等对抗提示最有效；而七种外语提问泄露率仅约3%。结果表明：高遗忘得分不等于信息真正不可恢复，标准测试存在严重盲区。对抗压力测试应作为必要补充，以真实评估遗忘鲁棒性，对AI开发、采购与治理具有关键警示意义。（200字）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;未遗忘模型泄露 87.5%，七种外语提问却只约 3%，说明测试口径比模型能力更决定结论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 agent 部署：本地模型做知识隔离时不能只看遗忘得分，须把对抗提示回归测试加进验收。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对目标模型跑一组权威宣称式提示；若泄露率超过 5% 则判定遗忘不合格并退回重新训练。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-30T17:35 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn" rel="noopener noreferrer"&gt;https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:88d0a7acabbb38b1</ns0:id>
+    <ns0:title>[Agent 与工程] Gortex Hands AI Coding Agents a Fast Map of Your Repository Saving Tokens</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.geeky-gadgets.com/gortex-codebase-graph-review" />
+    <ns0:published>2026-11-30T13:45:00.674000Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="ai-models" label="Agent 与工程" />
+    <ns0:summary type="text">To reduce how much code AI agents read, Gortex claims token reductions of up to 98.9% in its maker’s benchmarks. The software lets you query… 〔Folo分类:新奇产品〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Gortex 宣称在自家基准中把 AI 编码代理读取代码所需 token 最多削减 98.9%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：98.9% · 相关方：Gortex / AI Coding Agents&lt;/p&gt;&lt;p&gt;To reduce how much code AI agents read, Gortex claims token reductions of up to 98.9% in its maker’s benchmarks. The software lets you query… 〔Folo分类:新奇产品〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;98.9% 出自 maker 自己的基准且无第三方复现，与同日另一条 98% 一样需先定口径再比较。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 MCP：仓库索引若要压缩上下文，先在隔离环境测 token 账单，不直接改主链路检索策略。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在同一仓库跑 10 次对照查询；若 token 降幅低于 50% 或任务失败率上升，判定厂商基准不成立。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T13:45 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.geeky-gadgets.com/gortex-codebase-graph-review" rel="noopener noreferrer"&gt;https://www.geeky-gadgets.com/gortex-codebase-graph-review&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-01:c13aec133dbe66c3</ns0:id>
+    <ns0:title>[Agent 与工程] v2.1.333</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" />
+    <ns0:published>2026-11-30T22:30:49Z</ns0:published>
+    <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">What's changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository's default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 4</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Claude Code 发布 v2.1.333，为 /code-review 增加 REVIEW.md 支持，并在 429 响应里补上 spend_limit_reached 错误码&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.333 / 429 · 相关方：Claude Code / OpenTelemetry / REVIEW.md&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository&amp;#x27;s default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 spend_limit 显式化进 429 错误码，让配额耗尽与普通限流可区分，是自动化链路重试判定的前提。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 与 agent 部署：主链路遇到 429 要按错误码分流重试，不能把所有 429 一律当作限流退避。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;构造 1 次 spend_limit_reached 响应；若重试 3 次仍返回同一错误码则判定配额耗尽并停止本轮调度。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-30T22:30 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.333" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.333&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-30:e4e9826dd4629a51</ns0:id>
     <ns0:title>[产业与资本] 浙江机器人产业集团增资至13.85亿，增幅约17%</ns0:title>
@@ -918,95 +1008,5 @@
     <ns0:category term="docs-changelog" label="开发者工具与版本" />
     <ns0:summary type="text">Changes since langchain-groq==1.1.3 fix(groq): specify reasoning_effort in integration tests (#41886) fix(groq,mistralai,xai): bump deps (#41884) release(groq): 1.2.0 (#41856) feat(groq): route ChatGroq through LangSmith gateway (#41837) feat(partners): Remove EOL'd Python 3.10 from partner packages</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;LangChain 发布 langchain-groq 1.2.0，相对 1.1.3 在集成测试中显式指定 reasoning_effort，并把 ChatGroq 改走 LangSmith gateway。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.2.0 / 1.1.3 · 相关方：langchain-groq / LangSmith / ChatGroq&lt;/p&gt;&lt;p&gt;Changes since langchain-groq==1.1.3 fix(groq): specify reasoning_effort in integration tests (#41886) fix(groq,mistralai,xai): bump deps (#41884) release(groq): 1.2.0 (#41856) feat(groq): route ChatGroq through LangSmith gateway (#41837) feat(partners): Remove EOL&amp;#x27;d Python 3.10 from partner packages&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;与 mistralai 包同批改走 gateway，说明这是平台级路由调整而非单个 provider 的修复，跨包一致性需一起验证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 链路里经 LangChain 调用 Groq 的部分是一次隐性依赖变更，升级会影响网关鉴权与超时配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;把 groq 与 mistralai 两个包同时升级后跑统一回归；若任一包出现 reasoning_effort 被忽略或超时错误，则整批回滚到 1.1.3/1.1.6。&lt;/p&gt;&lt;p&gt;来源：LangChain Releases · 发布于 2026-11-15T21:49 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0" rel="noopener noreferrer"&gt;https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:505dd0d701f36e99</ns0:id>
-    <ns0:title>[模型与研究] langchain-mistralai==1.2.0</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.0" />
-    <ns0:published>2026-11-15T22:38:06Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">Changes since langchain-mistralai==1.1.6 fix(mistralai): fix streaming behavior for reasoning models (#41887) fix(groq,mistralai,xai): bump deps (#41884) chore(model-profiles): refresh model profile data (#41861) release(mistralai): 1.2.0 (#41859) feat(mistralai): route ChatMistralAI through LangSmi</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;LangChain 发布 langchain-mistralai 1.2.0，相对 1.1.6 修复推理模型流式行为，并把 ChatMistralAI 改走 LangSmith gateway。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.2.0 / 1.1.6 · 相关方：langchain-mistralai / LangSmith / ChatMistralAI&lt;/p&gt;&lt;p&gt;Changes since langchain-mistralai==1.1.6 fix(mistralai): fix streaming behavior for reasoning models (#41887) fix(groq,mistralai,xai): bump deps (#41884) chore(model-profiles): refresh model profile data (#41861) release(mistralai): 1.2.0 (#41859) feat(mistralai): route ChatMistralAI through LangSmi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 partner 模型统一路由到自家 gateway，是工具链收口而非功能新增，升级时需留意调用链被改写。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;我们的 MCP/A2A 链路里若有走 LangChain 的适配层，1.2.0 的 gateway 变更会影响可观测与代理配置，升级前应做回归。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在测试环境把依赖升到 1.2.0 跑一遍流式推理 smoke，若出现调用链中断或流式分片异常，则判定不兼容并锁定 1.1.6。&lt;/p&gt;&lt;p&gt;来源：LangChain Releases · 发布于 2026-11-15T22:38 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.0" rel="noopener noreferrer"&gt;https://github.com/langchain-ai/langchain/releases/tag/langchain-mistralai%3D%3D1.2.0&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:3c784896e5d8dae1</ns0:id>
-    <ns0:title>[模型与研究] 美团开源 LongCat-2.5 权重：1.6 万亿参数 MoE Agent 模型，自托管指南未提供 Nvidia GPU 路径</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/a655c45f-f32c-4e74-8be0-e69ed2489277" />
-    <ns0:published>2026-11-15T18:56:00Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">资讯｜据 The Decoder 2026 年 11 月 15 日的详细报道，美团 LongCat 团队已发布 LongCat-2.5 的开源权重，采用 MIT 许可证，允许商用、修改与再分发。这是一个总参数 1.6 万亿的 MoE（混合专家）模型，每个 token（词元）约激活 480 亿参数，原生处理多模态输入，定位是执行长程多步任务的自主 agent（智能体…</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;美团 LongCat 团队开源 LongCat-2.5 权重，采用 MIT 许可证，总参数 1.6 万亿的 MoE 模型每 token 约激活 480 亿参数，定位长程多步 agent 任务。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.5 / 1.6 万亿 / 480 亿 · 相关方：美团 / LongCat-2.5 / MoE / MIT / Nvidia&lt;/p&gt;&lt;p&gt;资讯｜据 The Decoder 2026 年 11 月 15 日的详细报道，美团 LongCat 团队已发布 LongCat-2.5 的开源权重，采用 MIT 许可证，允许商用、修改与再分发。这是一个总参数 1.6 万亿的 MoE（混合专家）模型，每个 token（词元）约激活 480 亿参数，原生处理多模态输入，定位是执行长程多步任务的自主 agent（智能体…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;万亿级总参数与 480 亿激活量的稀疏结构把推理门槛压低，但报道明确指出自托管指南未给 Nvidia GPU 路径，开放权重不等于可落地。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;影响本地模型选型与 WinVM 侧自托管评估：在拿到可复现的 GPU 部署步骤前，不把该权重列入可用 provider，只作架构参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查找官方自托管文档，若仍无 Nvidia GPU 路径或最小显存配置，则判定为权重开放、部署路径未开放，暂缓纳入自托管测试队列。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-15T18:56 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/a655c45f-f32c-4e74-8be0-e69ed2489277" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/a655c45f-f32c-4e74-8be0-e69ed2489277&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:bbd5c593a5dbb4b3</ns0:id>
-    <ns0:title>[Agent 与工程] 10xGraph 1.0: the backend your AI agent needs before it ships to customers</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/10xgraph/10xgraph-10-the-backend-your-ai-agent-needs-before-it-ships-to-customers-1loa" />
-    <ns0:published>2026-11-15T20:13:30.740000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Getting an AI agent to work is the easy part now. A model, a few tools and a loop, and you have a demo in an afternoon. Then someone asks… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;10xGraph 发布 1.0，定位为 AI agent 交付客户前所需的后端层，主张 demo 与可上线系统之间差的是后端能力而非模型。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.0 · 相关方：10xGraph / AI agent&lt;/p&gt;&lt;p&gt;Getting an AI agent to work is the easy part now. A model, a few tools and a loop, and you have a demo in an afternoon. Then someone asks… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 agent 落地缺口从模型能不能跑重新定义成持久化、权限与可观测后端，是工程侧的清醒判断。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对应我们 agent 部署与数据基建的分层：可对照其后端清单检查 WinVM/A2A 链路里是否缺持久化与审计两类能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;列出其宣称的后端能力清单并与本地 agent 栈逐项对照，若缺失项 ≥2 个且影响审计或回滚，则先把缺口补进部署清单再评估接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T20:13 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/10xgraph/10xgraph-10-the-backend-your-ai-agent-needs-before-it-ships-to-customers-1loa" rel="noopener noreferrer"&gt;https://dev.to/10xgraph/10xgraph-10-the-backend-your-ai-agent-needs-before-it-ships-to-customers-1loa&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:16b2dbffe2c452b4</ns0:id>
-    <ns0:title>[Agent 与工程] Claude Fable 5.2, Code Execution Updates, and Local Agent Workflows</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/githubopensource/claude-fable-52-code-execution-updates-and-local-agent-workflows-10o3" />
-    <ns0:published>2026-11-15T19:53:52.316000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">TL;DR Anthropic released Claude Fable 5.2 alongside a 20 percent API price cut and a 30 percent speed boost, while introducing an… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 dev.to 帖称 Anthropic 发布 Claude Fable 5.2，同时给出 API 降价 20 percent 与提速 30 percent 的说法，并附带本地 agent 工作流更新。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：5.2 / 20 / 30 · 相关方：Anthropic / Claude Fable 5.2 / API&lt;/p&gt;&lt;p&gt;TL;DR Anthropic released Claude Fable 5.2 alongside a 20 percent API price cut and a 30 percent speed boost, while introducing an… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;降价与提速同时出现，反映推理成本的竞争焦点，但单一社区源、产品命名与官方命名不一致，读数需一手 changelog 复核。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;若属实会影响模型调用成本估算与 WinVM 侧 provider 选型；在官方确认前不写进成本基线，避免把 unverified 读数当预算输入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 Anthropic 官方 changelog 核验 5.2 与 20 percent/30 percent；若 48 小时内无官方条目，则判定为未证实社区传闻并从成本模型剔除。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T19:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/githubopensource/claude-fable-52-code-execution-updates-and-local-agent-workflows-10o3" rel="noopener noreferrer"&gt;https://dev.to/githubopensource/claude-fable-52-code-execution-updates-and-local-agent-workflows-10o3&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:3781448153b0315f</ns0:id>
-    <ns0:title>[Agent 与工程] NVIDIA/SkillEvaluator</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/NVIDIA/SkillEvaluator" />
-    <ns0:published>2026-11-15T13:21:08.007000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The SkillEvaluator project is a Python-based framework for assessing AI agent capabilities. It features a multi-tier evaluation structure incorporating quality gates and semantic overlap detection to analyze agent skills. The tool generates synthetic datasets and performs live agent evaluations to m</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;NVIDIA 开源基于 Python 的 SkillEvaluator 框架，用质量闸门与语义重叠检测评估 agent skill，仓库已积累 1,308 星、154 次 fork。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1,308 / 154 · 相关方：SkillEvaluator / NVIDIA / Python / GitHub&lt;/p&gt;&lt;p&gt;The SkillEvaluator project is a Python-based framework for assessing AI agent capabilities. It features a multi-tier evaluation structure incorporating quality gates and semantic overlap detection to analyze agent skills. The tool generates synthetic datasets and performs live agent evaluations to m&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;评测从看效果转向可量化闸门，说明 skill 的准入正被当成工程依赖对待，而不是提示词草稿。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与我们的 agent 部署评测链直接相关：其语义重叠检测可迁移为 skill 去重与冲突检测的一道 gate，减少自动化链路里的隐性覆盖。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在本地 skill 集上跑一次评测，若语义重叠检出数 &amp;gt;0 且人工确认存在真冲突，则把该检测加进部署前 gate；0 检出则暂不接入以免徒增开销。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T13:21 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/NVIDIA/SkillEvaluator" rel="noopener noreferrer"&gt;https://github.com/NVIDIA/SkillEvaluator&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:c6524b3bb676a860</ns0:id>
-    <ns0:title>[Agent 与工程] elementalsouls/Claude-BugHunter</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/elementalsouls/Claude-BugHunter" />
-    <ns0:published>2026-11-15T13:21:08.010000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Claude-BugHunter is an open-source Python skill bundle designed for bug hunting and external red-team operations. The collection comprises 82 specialized skills, 15 slash commands, and 681 disclosed-report patterns covering 24 core vulnerability classes. It also includes enterprise identity and infr</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;elementalsouls 把 82 个专用 skill、15 条 slash command 与 681 条已披露报告模式打包成 Claude-BugHunter 开源 Python skill 集。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：82 / 15 / 681 / 24 / 5,895 · 相关方：Claude-BugHunter / Python&lt;/p&gt;&lt;p&gt;Claude-BugHunter is an open-source Python skill bundle designed for bug hunting and external red-team operations. The collection comprises 82 specialized skills, 15 slash commands, and 681 disclosed-report patterns covering 24 core vulnerability classes. It also includes enterprise identity and infr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把红队经验固化成可复用 skill 包，规模数字首次让 skill 资产可被清点，也给 skill 供应链的审计面立了参照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;直接对应我们的 skill 版本化与部署治理：82 个 skill 与 681 条模式的组织方式，可作为 WorkBuddy/MCP skill 包分层与准入清单的对照样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;拉取仓库逐一核对 skill 目录数与 82 是否一致；若偏差超过 10% 或缺版本锁定文件，则判定不可直接接入，先补 manifest 再评估。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T13:21 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/elementalsouls/Claude-BugHunter" rel="noopener noreferrer"&gt;https://github.com/elementalsouls/Claude-BugHunter&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:bc4bfd8f951086cc</ns0:id>
-    <ns0:title>[论文与学术] 标准经济学的局限性｜《理解混沌》读书会第 3 期</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA%3D%3D&amp;mid=2247738293&amp;idx=4&amp;sn=17fd70752888ccf2dc1b0a5d18dc9d44&amp;chksm=e984a0a0e1dfc1ad0a4119e4acc62cf083dcfbff73581514aee18c84367e324015cb46ceb712&amp;scene=0&amp;xtrack=1" />
-    <ns0:published>2026-11-14T15:40:00Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">金融、神经与进化计算、博弈论｜在数据驱动研究时代，标准经济学的界定日益显得多余，本次讨论聚焦其发展脉络与内在局限。《理解混沌》由集智俱乐部组织翻译，新书共读活动由三位译者——北师大博士生陶如意、澳科大博士生孙璐及北师大硕士生方逸雯联合发起。活动将于2026年10月31日起每周六19:30–21:30线上举行，持续约10周，形式包括主讲分享与互动讨论。</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;集智俱乐部《理解混沌》新书共读第 3 期讨论标准经济学的局限，活动自 10 月 31 日起每周六线上举行约 10 周&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：3 / 10 · 相关方：集智俱乐部 / 《理解混沌》 / 北师大 / 澳科大&lt;/p&gt;&lt;p&gt;金融、神经与进化计算、博弈论｜在数据驱动研究时代，标准经济学的界定日益显得多余，本次讨论聚焦其发展脉络与内在局限。《理解混沌》由集智俱乐部组织翻译，新书共读活动由三位译者——北师大博士生陶如意、澳科大博士生孙璐及北师大硕士生方逸雯联合发起。活动将于2026年10月31日起每周六19:30–21:30线上举行，持续约10周，形式包括主讲分享与互动讨论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把「标准经济学的界定是否多余」作为共读主题，呼应了数据驱动研究里模型边界先于模型性能的问题&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 automation 的方法论有间接影响：规则层与研判层的职责边界应先定义清楚，再谈打分调优&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照活动页核对「约 10 周」与每周六时段是否一致，若两处时段冲突则只保留可核验的期数 3&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-14T15:40 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA%3D%3D&amp;amp;mid=2247738293&amp;amp;idx=4&amp;amp;sn=17fd70752888ccf2dc1b0a5d18dc9d44&amp;amp;chksm=e984a0a0e1dfc1ad0a4119e4acc62cf083dcfbff73581514aee18c84367e324015cb46ceb712&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA%3D%3D&amp;amp;mid=2247738293&amp;amp;idx=4&amp;amp;sn=17fd70752888ccf2dc1b0a5d18dc9d44&amp;amp;chksm=e984a0a0e1dfc1ad0a4119e4acc62cf083dcfbff73581514aee18c84367e324015cb46ceb712&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:15b6fbabb889152f</ns0:id>
-    <ns0:title>[开发者工具与版本] LinkedIn, Monster take down over 1000 fake job postings after CBC investigation</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.cbc.ca/news/canada/linkedin-monster-take-down-over-1-000-fake-job-postings-after-cbc-investigation-9.7415379" />
-    <ns0:published>2026-11-14T18:56:47.413000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;LinkedIn 与 Monster 在 CBC 调查后下架超过 1000 条虚假招聘信息&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1000 · 相关方：LinkedIn / Monster / CBC&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;平台在媒体调查后才批量清理，说明内容审核是被动触发而非默认门禁，成本被外部化给了求职者&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 agent 部署有直接影响：任何自动发布通道都应把「发布前校验」做成硬闸门，而不是事后回删&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在自家发布链路跑一次发布前校验并统计被拦条数，若拦截数为 0 且人工抽检仍发现占位内容则判定门禁失效&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T18:56 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.cbc.ca/news/canada/linkedin-monster-take-down-over-1-000-fake-job-postings-after-cbc-investigation-9.7415379" rel="noopener noreferrer"&gt;https://www.cbc.ca/news/canada/linkedin-monster-take-down-over-1-000-fake-job-postings-after-cbc-investigation-9.7415379&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:73d9d5b1e9033a86</ns0:id>
-    <ns0:title>[开发者工具与版本] SpaceX Catches the Starship to end Flight 15</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://x.com/i/broadcasts/2brajgZlOKRMka" />
-    <ns0:published>2026-11-14T21:22:24.127000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;SpaceX 以「筷子」方式回收 Starship，为 Flight 15 收尾&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：15 · 相关方：SpaceX / Starship&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一事件在 Folo 基线里以极短文本出现，说明订阅池能提供事实骨架，却给不出可核验的技术细节&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建有直接影响：摘要只有 Comments 的条目应进补摘要待办清单，不能靠标题里的序号充当完整事实&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照同事件独立源的 Flight 15 表述逐字段比对，若 2 个以上来源对「哪一级被捕获」说法冲突则标记为口径不一致&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T21:22 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://x.com/i/broadcasts/2brajgZlOKRMka" rel="noopener noreferrer"&gt;https://x.com/i/broadcasts/2brajgZlOKRMka&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

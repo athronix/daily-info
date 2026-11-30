@@ -7,6 +7,196 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "tag:daily-info.local,2026-12-01:108c94cd988fccdb",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "summary": "GitHub 私有漏洞报告收到 85,520 份、为 2025 全年的 8.4 倍，未分流比例由 28.5% 升至 37.6% — 提交量涨到 8.4 倍的同时未分流比例反升，说明瓶颈已从有没有人报转到有没有人分。",
+      "content_html": "<p><strong>GitHub 私有漏洞报告收到 85,520 份、为 2025 全年的 8.4 倍，未分流比例由 28.5% 升至 37.6%</strong></p><p>关键数字：85,520 / 8.4 / 1.9 million / 28.5% / 37.6% · 相关方：GitHub / PVR</p><p>GitHub&#x27;s private vulnerability reporting (PVR) has grown sharply: 85,520 reports were submitted from January to August 2026, 8.4 times all of 2025, and 1.9 million repositories have enabled PVR. Maintainers completed record triage, but intake grew faster, raising untriaged reports from 28.5% to 37.6</p><p><strong>为什么值得看：</strong>提交量涨到 8.4 倍的同时未分流比例反升，说明瓶颈已从有没有人报转到有没有人分。</p><p><strong>对我意味着什么：</strong>锚定 automation 与 skill：告警类流水线必须给分流入容量设上限，否则 intake 增长直接吞掉处理质量。</p><p><strong>下一步：</strong>给本地告警队列设 2 级优先级；若未分流占比超过 30% 则暂停新增订阅并先清空积压。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T16:00 UTC · 归类：security-governance</p><p>→ <a href=\"https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github\" rel=\"noopener noreferrer\">https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github</a></p>",
+      "date_published": "2026-11-30T16:00:00.394000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "security-governance",
+        "安全与治理"
+      ],
+      "_daily_info": {
+        "score": 74.89,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "108c94cd988fccdb",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:cfb6ff2f94d1a94e",
+      "url": "https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide",
+      "title": "A practical guide to Giving Tuesday",
+      "summary": "Giving Tuesday 指南给出 $4 billion 与 $10 million 两档募款规模对照，并列出 Givewell 等评估工具 — 同一活动两档募款规模相差两个数量级，说明「规模」必须带时间与统计口径才可比。",
+      "content_html": "<p><strong>Giving Tuesday 指南给出 $4 billion 与 $10 million 两档募款规模对照，并列出 Givewell 等评估工具</strong></p><p>关键数字：$4 billion / $10 million · 相关方：Giving Tuesday / Givewell / Charity Navigator</p><p>Giving Tuesday, held December 1, encourages charitable giving after the holiday shopping weekend. It raised an estimated $4 billion last year versus $10 million in 2012. Recommended principles include avoiding mega-charities because they are less transparent, giving directly through cash transfers, </p><p><strong>为什么值得看：</strong>同一活动两档募款规模相差两个数量级，说明「规模」必须带时间与统计口径才可比。</p><p><strong>对我意味着什么：</strong>暂无直接影响：公益募款与 WorkBuddy / MCP / 数据基建无接口重叠，仅作量级对照的读数样本。</p><p><strong>下一步：</strong>核对两档金额的统计口径；若 2 档中任一未标注估算或实收，则判定不可比并剔除该组对照。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:45 UTC · 归类：agent-engineering</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide\" rel=\"noopener noreferrer\">https://www.vox.com/today-explained-newsletter/511791/giving-tuesday-guide</a></p>",
+      "date_published": "2026-11-30T21:45:00.506000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "agent-engineering",
+        "产业与资本"
+      ],
+      "_daily_info": {
+        "score": 77.1,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "cfb6ff2f94d1a94e",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:df09b144ac84a288",
+      "url": "https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi",
+      "title": "Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros",
+      "summary": "Amazon 在 EWR9 履约中心用 4,000 台 Atlas Drive 机器人搬动 46,000 个货架，覆盖 300,000 平方英尺场地 — 机器人、货架、商品、面积四层读数可逐项相除，比单说大规模自动化更可验证。",
+      "content_html": "<p><strong>Amazon 在 EWR9 履约中心用 4,000 台 Atlas Drive 机器人搬动 46,000 个货架，覆盖 300,000 平方英尺场地</strong></p><p>关键数字：4,000 / 46,000 / 18 million / 300,000 · 相关方：Amazon / Atlas Drive / EWR9</p><p>At Amazon&#x27;s EWR9 fulfillment center in Carteret, New Jersey, 4,000 Atlas Drive robots move 46,000 yellow shelf pods holding about 18 million items across a 300,000-square-foot robotics field. The 1.3-million-square-foot facility stores everyday products such as shampoo, charging cables, diapers, and</p><p><strong>为什么值得看：</strong>机器人、货架、商品、面积四层读数可逐项相除，比单说大规模自动化更可验证。</p><p><strong>对我意味着什么：</strong>锚定数据基建：高密度设备场域的链路压测思路，可迁移到本地多 agent 并发的容量评估。</p><p><strong>下一步：</strong>按 4,000 台与 300,000 平方英尺算单机占地；若与公开布局图偏差超过 20% 则标注为估算值。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T14:00 UTC · 归类：ai-models</p><p>→ <a href=\"https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi\" rel=\"noopener noreferrer\">https://www.theverge.com/report/1045994/eero-enterprise-amazon-warehouse-robots-wifi</a></p>",
+      "date_published": "2026-11-30T14:00:00.482000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "ai-models",
+        "产业与资本"
+      ],
+      "_daily_info": {
+        "score": 75.35,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "df09b144ac84a288",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:806a7ddd101f6987",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress",
+      "title": "Week Progress",
+      "summary": "Week Progress 工具把 Anthropic 订阅额度按周百分比可视化，作者记录当时已用掉 72% — Claude Code 只报百分比不报剩余额度，作者只能自建工具把时间进度与配额进度对齐。",
+      "content_html": "<p><strong>Week Progress 工具把 Anthropic 订阅额度按周百分比可视化，作者记录当时已用掉 72%</strong></p><p>关键数字：72% · 相关方：Week Progress / Anthropic / Claude Code</p><p>Tool: Week Progress Another extremely specific tool: my Anthropic subscription limits reset every Wednesday at 11am, but Claude Code reports quotas in terms of percentages. I&#x27;m currently 72% of the way through my allowance and it&#x27;s Monday at 2:30pm - so I built this tool to visualize my progress thr</p><p><strong>为什么值得看：</strong>Claude Code 只报百分比不报剩余额度，作者只能自建工具把时间进度与配额进度对齐。</p><p><strong>对我意味着什么：</strong>锚定 automation：定时任务若依赖按周重置的配额，需把额度百分比写进调度前置检查，避免空跑。</p><p><strong>下一步：</strong>任务启动前读一次配额百分比；若超过 80% 则跳过非必要 AI 步骤并保留已落盘 data/ 中间产物。</p><p>来源：Simon Willison&#x27;s Weblog · 发布于 2026-11-30T19:57 UTC · 归类：docs-changelog</p><p>→ <a href=\"https://simonwillison.net/2026/Nov/30/week-progress\" rel=\"noopener noreferrer\">https://simonwillison.net/2026/Nov/30/week-progress</a></p>",
+      "date_published": "2026-11-30T19:57:27Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "docs-changelog",
+        "文档与变更"
+      ],
+      "_daily_info": {
+        "score": 77.42,
+        "source": "Simon Willison's Weblog",
+        "cluster_id": "806a7ddd101f6987",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:1cc22733d6a154c5",
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3",
+      "title": "Apple Releases Third watchOS 27.3, tvOS 27.3 and visionOS 27.3 Betas",
+      "summary": "Apple 发布 watchOS 27.3 等第三个测试版，watchOS 版新增转录最近 15 seconds 的 Live Rewind — 15 seconds 是端侧转录窗口的硬边界，功能描述第一次给出可计量的时长而不是泛称实时。",
+      "content_html": "<p><strong>Apple 发布 watchOS 27.3 等第三个测试版，watchOS 版新增转录最近 15 seconds 的 Live Rewind</strong></p><p>关键数字：27.3 / 15 seconds · 相关方：watchOS / Live Rewind / Siri Recap</p><p>Apple released the third betas of watchOS 27.3, tvOS 27.3, and visionOS 27.3, two weeks after the second betas. Registered developers can download them via the Settings app. watchOS 27.3 adds two Audio Intelligence features for Apple Watch Series 12 and Ultra 4: Live Rewind, which transcribes the la</p><p><strong>为什么值得看：</strong>15 seconds 是端侧转录窗口的硬边界，功能描述第一次给出可计量的时长而不是泛称实时。</p><p><strong>对我意味着什么：</strong>锚定 WinVM 与 agent 部署：端侧窗口若成为交互范式，语音指令回退缓冲需按秒级窗口设计而非整段录音。</p><p><strong>下一步：</strong>在测试设备上触发 1 次 Live Rewind；若回放时长不足 15 seconds 则判定为实验室功能、暂不接入。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:35 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3\" rel=\"noopener noreferrer\">https://www.macrumors.com/2026/11/30/apple-releases-watchos-27-3-beta-3</a></p>",
+      "date_published": "2026-11-30T21:35:00.572000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "dev-tools",
+        "开发者工具与版本"
+      ],
+      "_daily_info": {
+        "score": 76.98,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "1cc22733d6a154c5",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:3fceb352bf7cc7d0",
+      "url": "https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3",
+      "title": "Apple Releases Third Betas of iOS 27.3 and iPadOS 27.3",
+      "summary": "Apple 向开发者放出 iOS 27.3 与 iPadOS 27.3 的第三个测试版，距上一版两周 — 同一版本号同时覆盖两条产品线，版本读数比「第三个测试版」这类描述更便于跨设备对齐。",
+      "content_html": "<p><strong>Apple 向开发者放出 iOS 27.3 与 iPadOS 27.3 的第三个测试版，距上一版两周</strong></p><p>关键数字：27.3 · 相关方：Apple / iOS / iPadOS</p><p>Apple today seeded the third betas of upcoming iOS 27.3 and iPadOS 27.3 updates to developers, with the software coming two weeks after the… 〔Folo分类:Recommended〕</p><p><strong>为什么值得看：</strong>同一版本号同时覆盖两条产品线，版本读数比「第三个测试版」这类描述更便于跨设备对齐。</p><p><strong>对我意味着什么：</strong>暂无直接影响：移动端系统测试版与 WinVM / MCP / agent 部署无接口重叠，仅作版本命名口径参考。</p><p><strong>下一步：</strong>比对 2 条产品线的 beta 构建号；若 27.3 对应构建号不一致则判定为分叉版本，不做同版假设。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T21:36 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3\" rel=\"noopener noreferrer\">https://www.macrumors.com/2026/11/30/apple-releases-ios-27-3-beta-3</a></p>",
+      "date_published": "2026-11-30T21:36:48.246000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "dev-tools",
+        "开发者工具与版本"
+      ],
+      "_daily_info": {
+        "score": 77.0,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "3fceb352bf7cc7d0",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:88174a0783cc8954",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy",
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "summary": "DoorDash 发文称把 LLM 搜索成本降低 98% 且未损失准确率 — 该条目只有标题可用，摘要为空且无第三方复现，98% 目前是单方主张而非可复核的工程结论。",
+      "content_html": "<p><strong>DoorDash 发文称把 LLM 搜索成本降低 98% 且未损失准确率</strong></p><p>关键数字：98% · 相关方：DoorDash / LLM</p><p><strong>为什么值得看：</strong>该条目只有标题可用，摘要为空且无第三方复现，98% 目前是单方主张而非可复核的工程结论。</p><p><strong>对我意味着什么：</strong>锚定数据基建与 agent 部署：检索链路降本幅度需先复现再纳入成本模型，不能据标题直接改缓存策略。</p><p><strong>下一步：</strong>取原文博客的成本口径；若 2 周内拿不到与 98% 对应的前后对照数据则判定该读数不可采用。</p><p>来源：HN Algolia front_page (points/comments) · 发布于 2026-11-30T18:11 UTC · 归类：ai-models</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy\" rel=\"noopener noreferrer\">https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy</a></p>",
+      "date_published": "2026-11-30T18:11:45Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "ai-models",
+        "模型与研究"
+      ],
+      "_daily_info": {
+        "score": 75.93,
+        "source": "HN Algolia front_page (points/comments)",
+        "cluster_id": "88174a0783cc8954",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:b9352a732319cd1c",
+      "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "一项统一框架压测评估六种主流遗忘方法，表现最优者在对抗提示下仍泄露目标信息 72.8%–84.3% — 未遗忘模型泄露 87.5%，七种外语提问却只约 3%，说明测试口径比模型能力更决定结论。",
+      "content_html": "<p><strong>一项统一框架压测评估六种主流遗忘方法，表现最优者在对抗提示下仍泄露目标信息 72.8%–84.3%</strong></p><p>关键数字：72.8% / 84.3% / 87.5% / 3% · 相关方：Llama-3.2-3B-Instruct / 生成模型</p><p>强化学习、AI、生成模型｜当前AI模型“遗忘”测试多依赖简单直接提问，易被绕过。研究在统一框架下评估六种主流遗忘方法，发现表现最优者在对抗性提示下仍泄露目标信息72.8%–84.3%（Llama-3.2-3B-Instruct），接近未遗忘模型的87.5%。权威宣称、系统指令等对抗提示最有效；而七种外语提问泄露率仅约3%。结果表明：高遗忘得分不等于信息真正不可恢复，标准测试存在严重盲区。对抗压力测试应作为必要补充，以真实评估遗忘鲁棒性，对AI开发、采购与治理具有关键警示意义。（200字）</p><p><strong>为什么值得看：</strong>未遗忘模型泄露 87.5%，七种外语提问却只约 3%，说明测试口径比模型能力更决定结论。</p><p><strong>对我意味着什么：</strong>锚定 skill 与 agent 部署：本地模型做知识隔离时不能只看遗忘得分，须把对抗提示回归测试加进验收。</p><p><strong>下一步：</strong>对目标模型跑一组权威宣称式提示；若泄露率超过 5% 则判定遗忘不合格并退回重新训练。</p><p>来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-30T17:35 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn\" rel=\"noopener noreferrer\">https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn</a></p>",
+      "date_published": "2026-11-30T17:35:00Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "dev-tools",
+        "模型与研究"
+      ],
+      "_daily_info": {
+        "score": 79.05,
+        "source": "智源社区 · 最新分享（匿名 API）",
+        "cluster_id": "b9352a732319cd1c",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:88d0a7acabbb38b1",
+      "url": "https://www.geeky-gadgets.com/gortex-codebase-graph-review",
+      "title": "Gortex Hands AI Coding Agents a Fast Map of Your Repository Saving Tokens",
+      "summary": "Gortex 宣称在自家基准中把 AI 编码代理读取代码所需 token 最多削减 98.9% — 98.9% 出自 maker 自己的基准且无第三方复现，与同日另一条 98% 一样需先定口径再比较。",
+      "content_html": "<p><strong>Gortex 宣称在自家基准中把 AI 编码代理读取代码所需 token 最多削减 98.9%</strong></p><p>关键数字：98.9% · 相关方：Gortex / AI Coding Agents</p><p>To reduce how much code AI agents read, Gortex claims token reductions of up to 98.9% in its maker’s benchmarks. The software lets you query… 〔Folo分类:新奇产品〕</p><p><strong>为什么值得看：</strong>98.9% 出自 maker 自己的基准且无第三方复现，与同日另一条 98% 一样需先定口径再比较。</p><p><strong>对我意味着什么：</strong>锚定 skill 与 MCP：仓库索引若要压缩上下文，先在隔离环境测 token 账单，不直接改主链路检索策略。</p><p><strong>下一步：</strong>在同一仓库跑 10 次对照查询；若 token 降幅低于 50% 或任务失败率上升，判定厂商基准不成立。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-30T13:45 UTC · 归类：ai-models</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://www.geeky-gadgets.com/gortex-codebase-graph-review\" rel=\"noopener noreferrer\">https://www.geeky-gadgets.com/gortex-codebase-graph-review</a></p>",
+      "date_published": "2026-11-30T13:45:00.674000Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "ai-models",
+        "Agent 与工程"
+      ],
+      "_daily_info": {
+        "score": 75.21,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "88d0a7acabbb38b1",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-01:c13aec133dbe66c3",
+      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.333",
+      "title": "v2.1.333",
+      "summary": "Claude Code 发布 v2.1.333，为 /code-review 增加 REVIEW.md 支持，并在 429 响应里补上 spend_limit_reached 错误码 — 把 spend_limit 显式化进 429 错误码，让配额耗尽与普通限流可区分，是自动化链路重试判定的前提。",
+      "content_html": "<p><strong>Claude Code 发布 v2.1.333，为 /code-review 增加 REVIEW.md 支持，并在 429 响应里补上 spend_limit_reached 错误码</strong></p><p>关键数字：2.1.333 / 429 · 相关方：Claude Code / OpenTelemetry / REVIEW.md</p><p>What&#x27;s changed Added REVIEW.md support to /code-review: local reviews now follow the root REVIEW.md on your repository&#x27;s default branch Added the ability for Claude to stop one running agent of a workflow while the others continue Gateway: Added error.details.error_code: spend_limit_reached to the 4</p><p><strong>为什么值得看：</strong>把 spend_limit 显式化进 429 错误码，让配额耗尽与普通限流可区分，是自动化链路重试判定的前提。</p><p><strong>对我意味着什么：</strong>锚定 automation 与 agent 部署：主链路遇到 429 要按错误码分流重试，不能把所有 429 一律当作限流退避。</p><p><strong>下一步：</strong>构造 1 次 spend_limit_reached 响应；若重试 3 次仍返回同一错误码则判定配额耗尽并停止本轮调度。</p><p>来源：claude-code Releases · 发布于 2026-11-30T22:30 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.333\" rel=\"noopener noreferrer\">https://github.com/anthropics/claude-code/releases/tag/v2.1.333</a></p>",
+      "date_published": "2026-11-30T22:30:49Z",
+      "date_modified": "2026-11-30T22:53:07.860102Z",
+      "tags": [
+        "agent-engineering",
+        "Agent 与工程"
+      ],
+      "_daily_info": {
+        "score": 79.27,
+        "source": "claude-code Releases",
+        "cluster_id": "c13aec133dbe66c3",
+        "ai_status": "ok"
+      }
+    },
+    {
       "id": "tag:daily-info.local,2026-11-30:857bee03566e0330",
       "url": "https://www.36kr.com/newsflashes/4091547043297925",
       "title": "两市融资余额增加85.2亿元",
@@ -1713,196 +1903,6 @@
         "score": 75.31,
         "source": "Folo 订阅池基线（人工筛选信源）",
         "cluster_id": "668d191bb3336e01",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-21:7ce40af71312dcfa",
-      "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.330",
-      "title": "v2.1.330",
-      "summary": "claude-code v2.1.330 加入企业控制台组织登录、easel 图表与自托管 runner 的 --start-dir，并为插件市场拉取失败、安装失败补上 notice 与 commandFailed 字段。 — 改动集中在自托管 runner 与插件安装的失败可观测性，说明非交互宿主下暴露失败路径比新增功能更优先；版本号可逐字匹配成扫描规则。",
-      "content_html": "<p><strong>claude-code v2.1.330 加入企业控制台组织登录、easel 图表与自托管 runner 的 --start-dir，并为插件市场拉取失败、安装失败补上 notice 与 commandFailed 字段。</strong></p><p>关键数字：2.1.330 · 相关方：Claude Code / Anthropic / MCP / hooks / Self-hosted runner</p><p>What&#x27;s changed Added sign-in to organizations managed in Anthropic&#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&#x27;s settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pr</p><p><strong>为什么值得看：</strong>改动集中在自托管 runner 与插件安装的失败可观测性，说明非交互宿主下暴露失败路径比新增功能更优先；版本号可逐字匹配成扫描规则。</p><p><strong>对我意味着什么：</strong>对 automation 与 agent 部署最直接：定时任务属非交互宿主，插件市场拉取失败现在有显式 notice，可纳入部署前 gate；commandFailed 可当工具安装失败的判定字段。</p><p><strong>下一步：</strong>在 2 个非交互宿主各触发 1 次插件市场拉取失败；若缺 notice 次数 ≥ 1，则判定该路径未覆盖，不纳入部署基线。</p><p>来源：claude-code Releases · 发布于 2026-11-20T22:32 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://github.com/anthropics/claude-code/releases/tag/v2.1.330\" rel=\"noopener noreferrer\">https://github.com/anthropics/claude-code/releases/tag/v2.1.330</a></p>",
-      "date_published": "2026-11-20T22:32:56Z",
-      "date_modified": "2026-11-21T01:46:30.047892Z",
-      "tags": [
-        "agent-engineering",
-        "Agent 与工程"
-      ],
-      "_daily_info": {
-        "score": 78.71,
-        "source": "claude-code Releases",
-        "cluster_id": "7ce40af71312dcfa",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:e1761609bd5ff5d2",
-      "url": "https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale",
-      "title": "Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June",
-      "summary": "Verge 条目称亚马逊把上一代 Kindle Paperwhite 降到 $129.99，较原价降 $70，机型配 300ppi 屏、16GB 存储与 USB-C，缺无线充电。 — 促销价、降幅、屏幕与存储规格是四类读数并列，容易被抄成一条；2024 是型号年份，按 v1.1 不算读数。",
-      "content_html": "<p><strong>Verge 条目称亚马逊把上一代 Kindle Paperwhite 降到 $129.99，较原价降 $70，机型配 300ppi 屏、16GB 存储与 USB-C，缺无线充电。</strong></p><p>关键数字：$129.99 / $70 / 300ppi / 16GB · 相关方：Amazon / Kindle Paperwhite / Best Buy / Target / Signature Edition / USB-C</p><p>Amazon is selling the last-generation Kindle Paperwhite (2024) for $129.99, marking a $70 reduction from its original price. This offer, available at Amazon, Best Buy, and Target, is near the e-reader&#x27;s all-time low. The discounted model features a 300ppi display, 16GB of storage, USB-C charging, an</p><p><strong>为什么值得看：</strong>促销价、降幅、屏幕与存储规格是四类读数并列，容易被抄成一条；2024 是型号年份，按 v1.1 不算读数。</p><p><strong>对我意味着什么：</strong>对数据基建的规格字段是样本：价格、降幅、硬件参数分列并标币种与单位，避免汇总时把 16GB 读成价格尾数。</p><p><strong>下一步：</strong>核对 3 家渠道标价是否都为 $129.99；若不一致渠道数 ≥ 1，则判定为单渠道促销价，另记渠道字段。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T17:15 UTC · 归类：research-papers</p><p>→ <a href=\"https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale\" rel=\"noopener noreferrer\">https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale</a></p>",
-      "date_published": "2026-11-19T17:15:00.107000Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "research-papers",
-        "论文与学术"
-      ],
-      "_daily_info": {
-        "score": 75.64,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "e1761609bd5ff5d2",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:dec40ab23d7d7746",
-      "url": "https://phys.org/news/2026-11-people-day.html",
-      "title": "New research explains how far people will go for a day at the park",
-      "summary": "一项研究以底特律都市区为例讨论居民愿意为去公园走多远，摘要给出两英里约合 3.2 公里的换算口径。 — 3.2 是单位换算值而非观测结论，摘要没给出实际到访距离分布，不能据此判断出行意愿阈值。",
-      "content_html": "<p><strong>一项研究以底特律都市区为例讨论居民愿意为去公园走多远，摘要给出两英里约合 3.2 公里的换算口径。</strong></p><p>关键数字：3.2 · 相关方：metropolitan Detroit</p><p>A park two miles (3.2 kilometers) from home might seem close enough for a Saturday outing. In metropolitan Detroit, though, park visits had… 〔Folo分类:重大学术科研突破〕</p><p><strong>为什么值得看：</strong>3.2 是单位换算值而非观测结论，摘要没给出实际到访距离分布，不能据此判断出行意愿阈值。</p><p><strong>对我意味着什么：</strong>暂无直接影响：属城市行为研究，与 WorkBuddy / MCP / agent 部署无交集；仅作量纲标注样本。</p><p><strong>下一步：</strong>核对原文是否给出到访距离的中位数与样本量；若缺其中 1 项，则判定 3.2 仅为换算示例，不进入统计口径。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:00 UTC · 归类：market-invest</p><p>→ <a href=\"https://phys.org/news/2026-11-people-day.html\" rel=\"noopener noreferrer\">https://phys.org/news/2026-11-people-day.html</a></p>",
-      "date_published": "2026-11-19T21:00:15.345000Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "market-invest",
-        "市场与投资"
-      ],
-      "_daily_info": {
-        "score": 76.55,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "dec40ab23d7d7746",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:89345bf95b724823",
-      "url": "https://www.bloomberg.com/news/videos/2026-11-19/anthropic-jumps-17-in-record-ipo-closing-bell-video",
-      "title": "Anthropic Jumps 17% in Record IPO as Broader Tech Market Sells Off | Closing Bell",
-      "summary": "Bloomberg 的收盘节目条目标题记录 Anthropic 创纪录 IPO 首日上涨 17%，同时提到大盘科技股走弱。 — 17% 是首日相对涨幅，$2T 是市值绝对值，两者分母不同；「大盘走弱」是背景，不能反推个股因果。",
-      "content_html": "<p><strong>Bloomberg 的收盘节目条目标题记录 Anthropic 创纪录 IPO 首日上涨 17%，同时提到大盘科技股走弱。</strong></p><p>关键数字：17% · 相关方：Anthropic / Bloomberg / Closing Bell</p><p>Comprehensive cross-platform coverage of the U.S. market close on Bloomberg Television, Bloomberg Radio, and YouTube with Romaine Bostick, Ed Ludlow, Carol Massar and Tim Stenovec. (Source: Bloomberg)</p><p><strong>为什么值得看：</strong>17% 是首日相对涨幅，$2T 是市值绝对值，两者分母不同；「大盘走弱」是背景，不能反推个股因果。</p><p><strong>对我意味着什么：</strong>对数据基建是口径提醒：相对涨幅要带基准日与基准价，绝对值与百分比不得写进同一字段。</p><p><strong>下一步：</strong>核对 17% 的基准价是否为发行价；若基准日与 $2T 估值日不一致，则判定两数字不可合并展示。</p><p>来源：Bloomberg Markets · 发布于 2026-11-19T21:24 UTC · 归类：market-invest</p><p>→ <a href=\"https://www.bloomberg.com/news/videos/2026-11-19/anthropic-jumps-17-in-record-ipo-closing-bell-video\" rel=\"noopener noreferrer\">https://www.bloomberg.com/news/videos/2026-11-19/anthropic-jumps-17-in-record-ipo-closing-bell-video</a></p>",
-      "date_published": "2026-11-19T21:24:51Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "market-invest",
-        "市场与投资"
-      ],
-      "_daily_info": {
-        "score": 75.74,
-        "source": "Bloomberg Markets",
-        "cluster_id": "89345bf95b724823",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:f0d0f469e0bfee91",
-      "url": "https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19",
-      "title": "Anthropic hits $2T in Nasdaq debut",
-      "summary": "HN 首页条目标题称 Anthropic 在 Nasdaq 上市首日市值达 $2T，条目带 748 分与 1377 条评论，正文摘要为空。 — 市值是估值口径、分数与评论是社区热度，三者都不是成交量；摘要为空时尤其不能把标题当独立信源。",
-      "content_html": "<p><strong>HN 首页条目标题称 Anthropic 在 Nasdaq 上市首日市值达 $2T，条目带 748 分与 1377 条评论，正文摘要为空。</strong></p><p>关键数字：$2T / 748 / 1377 · 相关方：Anthropic / Nasdaq</p><p><strong>为什么值得看：</strong>市值是估值口径、分数与评论是社区热度，三者都不是成交量；摘要为空时尤其不能把标题当独立信源。</p><p><strong>对我意味着什么：</strong>对数据基建是口径提醒：市值、热度、成交量要分字段，空摘要条目标 multi-source 前先补一手来源。</p><p><strong>下一步：</strong>找 2 家独立一手来源核对 $2T；若指向同一收盘口径的少于 2 家，则判定该数字不可与首日涨幅合并。</p><p>来源：HN Algolia front_page (points/comments) · 发布于 2026-11-19T17:02 UTC · 归类：market-invest</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19\" rel=\"noopener noreferrer\">https://www.reuters.com/business/finance/anthropics-historic-debut-put-ais-promise-peril-wall-st-test-2026-11-19</a></p>",
-      "date_published": "2026-11-19T17:02:40Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "market-invest",
-        "市场与投资"
-      ],
-      "_daily_info": {
-        "score": 77.24,
-        "source": "HN Algolia front_page (points/comments)",
-        "cluster_id": "f0d0f469e0bfee91",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:00ca2badf798b003",
-      "url": "https://github.com/onlook-dev/onlook",
-      "title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers",
-      "summary": "Onlook 在 HN 发布帖里称其开源设计工具已有超 25,000 名支持者、100+ 贡献者，并把产品重建为 agentic design tool，改动以 PR 落到真实代码库。 — 支持者数与贡献者数是两个分母；把 25,000 说成开发者规模会夸大可维护人力，#1 trending 属排名修辞。",
-      "content_html": "<p><strong>Onlook 在 HN 发布帖里称其开源设计工具已有超 25,000 名支持者、100+ 贡献者，并把产品重建为 agentic design tool，改动以 PR 落到真实代码库。</strong></p><p>关键数字：25,000 / 100 / 73 / 65 · 相关方：Onlook / onlook-dev / worktrees / PR / agent</p><p>Hey HN, I&#x27;m Daniel, founder of Onlook (https://github.com/onlook-dev/onlook and onlook.com).Onlook is a desktop app that puts a canvas on top of your real codebase, letting you design directly in code with the agent you already use. Over 25,000 designers and developers have supported the project, 10</p><p><strong>为什么值得看：</strong>支持者数与贡献者数是两个分母；把 25,000 说成开发者规模会夸大可维护人力，#1 trending 属排名修辞。</p><p><strong>对我意味着什么：</strong>对 skill 与 agent 部署有直接借鉴：多 worktrees 加每改动落 PR 的设计，可复用到多 agent 并行改码的隔离与回滚。</p><p><strong>下一步：</strong>核对仓库 contributors 去重数；若与 100+ 相差超过 20%，则判定支持者与贡献者口径混用，拆成两字段。</p><p>来源：HN Algolia front_page (points/comments) · 发布于 2026-11-19T16:34 UTC · 归类：community</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://github.com/onlook-dev/onlook\" rel=\"noopener noreferrer\">https://github.com/onlook-dev/onlook</a></p>",
-      "date_published": "2026-11-19T16:34:04Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "community",
-        "社区与观点"
-      ],
-      "_daily_info": {
-        "score": 76.17,
-        "source": "HN Algolia front_page (points/comments)",
-        "cluster_id": "00ca2badf798b003",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:e5c2d6b7d5cf9568",
-      "url": "https://www.wired.com/story/hatch-black-friday-deals-2026",
-      "title": "The Best Hatch Black Friday Deals (2026)",
-      "summary": "Wired 的黑五促销条目给出 Hatch Sleep Clock 售价 $188、折扣 25 percent off，并标注优惠持续到 November 30。 — $188 是折后标价、25 percent 是相对折扣、November 30 是截止日，三种量纲并列最容易被读成同一个数。",
-      "content_html": "<p><strong>Wired 的黑五促销条目给出 Hatch Sleep Clock 售价 $188、折扣 25 percent off，并标注优惠持续到 November 30。</strong></p><p>关键数字：$188 / 25 · 相关方：Hatch / Hatch Sleep Clock / Amazon</p><p>Grab the Hatch Sleep Clock for $188 (25 percent off) at Hatch or Amazon through November 30. 〔Folo分类:高新科技应用〕</p><p><strong>为什么值得看：</strong>$188 是折后标价、25 percent 是相对折扣、November 30 是截止日，三种量纲并列最容易被读成同一个数。</p><p><strong>对我意味着什么：</strong>对数据基建的金额字段是提醒：标价、折扣率、有效期要分列，促销条目不得并入长期价格序列。</p><p><strong>下一步：</strong>核对结账页实付是否等于 $188；若含税费后差额超过 5%，则判定标价为未含税口径，另记实付字段。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T20:44 UTC · 归类：community</p><p>→ <a href=\"https://www.wired.com/story/hatch-black-friday-deals-2026\" rel=\"noopener noreferrer\">https://www.wired.com/story/hatch-black-friday-deals-2026</a></p>",
-      "date_published": "2026-11-19T20:44:44.981000Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "community",
-        "社区与观点"
-      ],
-      "_daily_info": {
-        "score": 76.36,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "e5c2d6b7d5cf9568",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:c667431aafb3afc9",
-      "url": "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247514999&idx=2&sn=7edd18c7b795b9950bf87f67902f464d&chksm=fd3f440c405c4d2eacfb8748f430ac38cc15e3457b8f1252ebd73fef1b30ed821a841bf4a851&scene=0&xtrack=1",
-      "title": "Nat. Biotechnol. | AI科技巨头正在“接管”药物发现吗？",
-      "summary": "一篇中文综述称 Google DeepMind 等巨头转向药物研发全流程，其中 DeepMind 孵化的 Isomorphic Labs 正洽谈约 400 亿美元融资。 — 400 亿是洽谈中的上限口径而非已到账金额；写成落地融资会高估 AI 制药的资本进度。",
-      "content_html": "<p><strong>一篇中文综述称 Google DeepMind 等巨头转向药物研发全流程，其中 DeepMind 孵化的 Isomorphic Labs 正洽谈约 400 亿美元融资。</strong></p><p>关键数字：400亿 · 相关方：Isomorphic Labs / Google DeepMind / DeepMind / Nat. Biotechnol.</p><p>智慧医疗、生成模型、深度学习｜近年来，人工智能加速融入药物研发全流程，Google DeepMind、Anthropic、OpenAI、Microsoft和Amazon等科技巨头已从提供算法、算力与工具，转向深度参与靶点发现、分子设计、实验验证及药物开发。其中，DeepMind孵化的Isomorphic Labs于2026年10月正与投资者洽谈约400亿美元融资，凸显AI制药产业化加速与资本高度关注，标志着科技企业正成为新药研发的核心力量。</p><p><strong>为什么值得看：</strong>400 亿是洽谈中的上限口径而非已到账金额；写成落地融资会高估 AI 制药的资本进度。</p><p><strong>对我意味着什么：</strong>对数据基建的金额字段是样本：融资额要标「洽谈中/已交割」状态，别与估值、累计并购额混算。</p><p><strong>下一步：</strong>核对 30 天内是否有官方公告；若金额低于 400 亿或仍无公告，则判定为洽谈中线索，降为 unverified。</p><p>来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-19T18:30 UTC · 归类：community</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247514999&amp;idx=2&amp;sn=7edd18c7b795b9950bf87f67902f464d&amp;chksm=fd3f440c405c4d2eacfb8748f430ac38cc15e3457b8f1252ebd73fef1b30ed821a841bf4a851&amp;scene=0&amp;xtrack=1\" rel=\"noopener noreferrer\">https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247514999&amp;idx=2&amp;sn=7edd18c7b795b9950bf87f67902f464d&amp;chksm=fd3f440c405c4d2eacfb8748f430ac38cc15e3457b8f1252ebd73fef1b30ed821a841bf4a851&amp;scene=0&amp;xtrack=1</a></p>",
-      "date_published": "2026-11-19T18:30:00Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "community",
-        "社区与观点"
-      ],
-      "_daily_info": {
-        "score": 79.63,
-        "source": "智源社区 · 最新分享（匿名 API）",
-        "cluster_id": "c667431aafb3afc9",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:0095ff7f6d07a207",
-      "url": "https://phys.org/news/2026-11-bee-species-unique-islands-global.html",
-      "title": "More than 1,700 bee species are unique to islands, first global assessment finds",
-      "summary": "phys.org 报道首份全球岛屿蜜蜂清单，称超过 1,700 个蜜蜂物种仅见于岛屿，标题与摘要各给出一次该计数。 — 1,700 是 more than 的下限口径，且「仅见于岛屿」是分布限定，去掉限定就会变成全球物种总数。",
-      "content_html": "<p><strong>phys.org 报道首份全球岛屿蜜蜂清单，称超过 1,700 个蜜蜂物种仅见于岛屿，标题与摘要各给出一次该计数。</strong></p><p>关键数字：1,700 · 相关方：island bees / bee species</p><p>More than 1,700 bee species are found only on islands, the first global checklist of island bees shows. If you like bees and island… 〔Folo分类:重大学术科研突破〕</p><p><strong>为什么值得看：</strong>1,700 是 more than 的下限口径，且「仅见于岛屿」是分布限定，去掉限定就会变成全球物种总数。</p><p><strong>对我意味着什么：</strong>暂无直接影响：属生物地理清单，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作带限定词计数样本。</p><p><strong>下一步：</strong>核对清单是否公开物种级明细；若可逐项核对的条目少于 1,700，则判定该数为下限估计，不写入汇总统计。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T19:40 UTC · 归类：docs-changelog</p><p>→ <a href=\"https://phys.org/news/2026-11-bee-species-unique-islands-global.html\" rel=\"noopener noreferrer\">https://phys.org/news/2026-11-bee-species-unique-islands-global.html</a></p>",
-      "date_published": "2026-11-19T19:40:06.253000Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "docs-changelog",
-        "文档与变更"
-      ],
-      "_daily_info": {
-        "score": 75.61,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "0095ff7f6d07a207",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-20:3bf51d45c08e3b71",
-      "url": "https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html",
-      "title": "This year's humpback whale migration was missing something vital—the calves and their mothers",
-      "summary": "一篇生态报道称南半球座头鲸在数百年捕鲸后一度只剩 5,000 头，今年迁徙中幼鲸与母鲸数量缺失。 — 5,000 是历史种群低点的估计值，与今年幼鲸缺失是两个时间口径，合并读会误判为当前存量。",
-      "content_html": "<p><strong>一篇生态报道称南半球座头鲸在数百年捕鲸后一度只剩 5,000 头，今年迁徙中幼鲸与母鲸数量缺失。</strong></p><p>关键数字：5,000 · 相关方：humpback whales / Southern Hemisphere</p><p>After centuries of whaling, humpback whales of the Southern Hemisphere were close to extinction. As few as 5,000 animals were left in the… 〔Folo分类:重大学术科研突破〕</p><p><strong>为什么值得看：</strong>5,000 是历史种群低点的估计值，与今年幼鲸缺失是两个时间口径，合并读会误判为当前存量。</p><p><strong>对我意味着什么：</strong>暂无直接影响：属生态种群观察，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作计数口径分列样本。</p><p><strong>下一步：</strong>核对 5,000 是否对应具体统计年份与 1 份原始调查；若两者缺一，则判定为历史估计，只保留定性结论。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T19:20 UTC · 归类：docs-changelog</p><p>→ <a href=\"https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html\" rel=\"noopener noreferrer\">https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html</a></p>",
-      "date_published": "2026-11-19T19:20:25.106000Z",
-      "date_modified": "2026-11-19T23:02:04.805768Z",
-      "tags": [
-        "docs-changelog",
-        "文档与变更"
-      ],
-      "_daily_info": {
-        "score": 76.99,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "3bf51d45c08e3b71",
         "ai_status": "ok"
       }
     }

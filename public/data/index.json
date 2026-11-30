@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-30T02:23:08.607527Z",
+  "generated_at": "2026-11-30T22:53:07.860102Z",
   "dates": [
+    {
+      "date": "2026-12-01",
+      "headline": "今天能逐字核验的只剩版本号与百分比：两个 98% 级降本仍是单方基准，而未分流率与泄露率反倒给出了能写进验收的硬边界",
+      "lead": "今天真正能逐字回原文的读数集中在版本号与比率：Claude Code 2.1.333、iOS 与 watchOS 27.3、GitHub 私有漏洞报告 85,520 份且为上年 8.4 倍、遗忘压测 72.8%–84.3% 的泄露率。张力在两处：98% 与 98.9% 两个降本主张都出自单方基准，缺独立复现；而 28.5% 升到 37.6% 的未分流比例、15 seconds 的端侧转录窗口，反倒是能直接写进验收条件的硬边界。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 179,
+        "sources_total": 185,
+        "total_items": 2912,
+        "clusters": 2848,
+        "selected": 40,
+        "published_items": 10,
+        "seven_element_pass": 10,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 10,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 9
+      },
+      "section_count": 6,
+      "item_count": 10,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 9
+    },
     {
       "date": "2026-11-30",
       "headline": "今日只收可核验读数：版本、参数量、配额倍数与资金规模都有原文出处，而账号信任与部署许可正成为 agent 落地的显性约束",
