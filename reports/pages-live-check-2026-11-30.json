@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-30",
+  "base": "https://athronix.github.io/daily-info",
+  "commit": "dfc039f",
+  "workflow_run": "46340762607",
+  "checked_at": "2026-11-30T02:26:08.892128+00:00",
+  "urls": [
+    {
+      "path": "/",
+      "status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "bytes": 26833
+    },
+    {
+      "path": "/data/index.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 28225
+    },
+    {
+      "path": "/data/latest.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 40298
+    },
+    {
+      "path": "/data/feeds.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 1115
+    },
+    {
+      "path": "/data/2026-11-30.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 40298
+    },
+    {
+      "path": "/data/2026-11-28.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 32106
+    },
+    {
+      "path": "/data/2026-11-29.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 28370
+    },
+    {
+      "path": "/feed.json",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "bytes": 240719
+    },
+    {
+      "path": "/feed.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 250020
+    },
+    {
+      "path": "/all.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 250020
+    },
+    {
+      "path": "/high-signal.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 250128
+    },
+    {
+      "path": "/tech.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 249050
+    },
+    {
+      "path": "/invest.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 173760
+    },
+    {
+      "path": "/docs.atom",
+      "status": 200,
+      "content_type": "application/atom+xml",
+      "bytes": 76882
+    }
+  ],
+  "checks": [
+    {
+      "name": "14 个 URL 全部 200",
+      "pass": true,
+      "note": "14/14"
+    },
+    {
+      "name": "6 个 .atom = application/atom+xml",
+      "pass": true,
+      "note": "/feed.atom=application/atom+xml /all.atom=application/atom+xml /high-signal.atom=application/atom+xml /tech.atom=application/atom+xml /invest.atom=application/atom+xml /docs.atom=application/atom+xml"
+    },
+    {
+      "name": "2026-11-30.json 与本地等价",
+      "pass": true,
+      "note": "date=2026-11-30 equal=True"
+    },
+    {
+      "name": "index.json 最新为当日",
+      "pass": true,
+      "note": "2026-11-30"
+    },
+    {
+      "name": "latest.json 日期为当日",
+      "pass": true,
+      "note": "2026-11-30"
+    },
+    {
+      "name": "占位域名残留 0",
+      "pass": true,
+      "note": "https://daily-info.local hits=0"
+    },
+    {
+      "name": "无 localhost/127.0.0.1 占位",
+      "pass": true,
+      "note": "localhost+127 hits=0"
+    },
+    {
+      "name": "feed.atom 稳定 ID 本地/线上集合一致",
+      "pass": true,
+      "note": "本地=100 线上=100 交集=100 线上重复=0"
+    },
+    {
+      "name": "6 个 Atom profile 均可解析且 ID 唯一",
+      "pass": true,
+      "note": "/feed.atom:100/100 /all.atom:100/100 /high-signal.atom:100/100 /tech.atom:100/100 /invest.atom:74/74 /docs.atom:32/32"
+    },
+    {
+      "name": "订阅地址指向公开站点",
+      "pass": true,
+      "note": "feeds.json len=1073 placeholder=0"
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "violations": 0
+}
