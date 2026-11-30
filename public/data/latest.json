@@ -1,358 +1,262 @@
 {
-  "date": "2026-11-29",
-  "headline": "49,963 台 MCP server 实测只有 28,308 台能跑，10,000mAh 与 285B 都带单位，而日期年份与型号尾数留在门禁之外",
-  "headline_short": "49,963 台 MCP server 实测只有 28,",
-  "lead": "49,963 台 MCP server 的实测拆成 28,308 可用、14,561 需登录、7,094 已失效，四项相加正好回到总数；今日能逐字锁定的读数分三类：可加总的计数、带单位的规格与金额（10,000mAh、$79.95、1,440、285B）、能进台账的版本号（9.5）。对照被挡在门禁外的 31 个高分簇，理由多为周报日期、HN 热度、型号尾数与 listicle 计数——白名单拦的是元数据，不是小数字；。",
-  "generated_at": "2026-11-28T22:53:30.489878Z",
+  "date": "2026-11-30",
+  "headline": "今日只收可核验读数：版本、参数量、配额倍数与资金规模都有原文出处，而账号信任与部署许可正成为 agent 落地的显性约束",
+  "headline_short": "今日只收可核验读数：版本、参数量、配额倍数与资金规模都有",
+  "lead": "今日入选簇里，只有带实质读数的条目进入日报：sqlite-utils 4.2.2 是一次纯修复发布，InternLM 放出 35B 医疗模型权重却未列许可证，Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额。数字越具体，边界越清楚——参数规模不等于可部署，配额与账号风险正成为 agent 接入主链路前的硬约束。",
+  "generated_at": "2026-11-30T02:23:08.607527Z",
   "themes": [
     {
-      "title": "四个计数能加总，才算一次实测",
-      "why": "49,963 拆成 28,308、14,561 与 7,094 后相加正好回到总数；对照 636,804 页与 156/105/16 这类无分解口径的单点计数，前者能复算、后者只能引用。",
+      "title": "工具越强，账号与配额越像瓶颈",
+      "why": "Antigravity 同时出现 4x 配额消耗的 issue 与 371,000 粉丝作者的公开拒用，叠加 sqlite-utils 纯修复版本，说明接入门槛正从功能转向成本与信任。",
       "cluster_ids": [
-        "29d0e1b0b5739607",
-        "4f75a95547f1c0cd",
-        "5fe07770dad2bdee"
+        "319c1a1713244bb2",
+        "83ea840c6eb6f801",
+        "845006a01a25e866"
       ],
       "verified_by": 3
     },
     {
-      "title": "带单位的量值才进得去字段表",
-      "why": "10,000mAh 与 5,000mAh 是容量，$79.95 与 $29.74 是价格，1,440 与 1,080 是像素，285B 是参数规模；省掉单位，四类读数就会混成一个数字。",
+      "title": "同一个数字，读法可以是相反的",
+      "why": "PMI 49.4% 与 0.1 的环比升幅方向相反，恒指 0.5% 与科技指数 1.14% 形成分化，花旗把 1676 下调至 1650 却仍列出 AI 与数据中心机会。",
       "cluster_ids": [
-        "c82336863a2d98b0",
-        "891556bf5d03d23b",
-        "c0d9d4c1507c4d84"
+        "5e5300617ab45a56",
+        "d9bc882c1b6ed862",
+        "eb321f7091c4bdc5"
       ],
       "verified_by": 3
     },
     {
-      "title": "版本号是台账键，型号尾数是命名符",
-      "why": "One UI 9.5 是能登记的发布号，285B 是带量纲的规格；Xing4.1、Ascend 910C 与 iPhone 18 里的数字只用于命名，不能当成果读数。",
+      "title": "可自洽的数字才值得进日报",
+      "why": "两市融资余额 21071.12 亿元与 85.2 亿元增量可逐项复算，机器人集团 13.85 亿元与 17% 可互校，300k/21k/61k 给出可核对的规模结构。",
       "cluster_ids": [
-        "73f44d865de34c8b",
-        "c0d9d4c1507c4d84",
-        "c82336863a2d98b0"
+        "857bee03566e0330",
+        "e4e9826dd4629a51",
+        "e37fd6613b9cf47d"
       ],
       "verified_by": 3
     },
     {
-      "title": "标题价与结算价不一致要单独记",
-      "why": "Kodak 标题写 just $30、正文报 $29.74，Nimble 的 $20 降幅与 $79.95 到 $59.96 也有尾差；约数与精确值应各占一列，不能合并计数。",
+      "title": "规模上去了，可用性没跟上",
+      "why": "35B 医疗模型权重无许可证且未声称可用于临床，ProDiT 的 1.28 亿样本与 915 个术语仍是计算指标，Nvidia 再削减 20-30% 供应则约束硬件可得性。",
       "cluster_ids": [
-        "891556bf5d03d23b",
-        "c82336863a2d98b0"
-      ],
-      "verified_by": 2
-    },
-    {
-      "title": "安全计数最缺分母",
-      "why": "2400 名受害者只有标题、摘要为空，没给统计窗口与样本判定；49,963 有四类分解，636,804 无去重口径，三者可信度不能等同。",
-      "cluster_ids": [
-        "a47ff2eccf687aa7",
-        "29d0e1b0b5739607",
-        "4f75a95547f1c0cd"
+        "f48bd81974bc7442",
+        "b5b3eee3db05e3fa",
+        "bff1c51cc215b858"
       ],
       "verified_by": 3
     },
     {
-      "title": "白名单挡的是元数据不是小数字",
-      "why": "9.5、2,800 与 1,440 看着像年份或编号，却因带单位或属原文被保留；被挡的 31 个高分簇多为周报日期、HN 热度、型号尾数与 listicle 计数。",
+      "title": "传闻越热，越需要复核流程",
+      "why": "21 位密码学家组建复核组且注明无公开证据证实破解，动机性推理研究用 90%/10% 数据做可复现验证，Antigravity 的 4x 报告则只能标 unverified。",
       "cluster_ids": [
-        "73f44d865de34c8b",
-        "13032d3b6a9c0812",
-        "891556bf5d03d23b"
+        "068fc99a3e9eefed",
+        "70f597eb343e27aa",
+        "319c1a1713244bb2"
       ],
       "verified_by": 3
     },
     {
-      "title": "测年值有单位，日历年没有",
-      "why": "2,800 years ago 是带单位与研究方法的测定结论，285B 与 9.5 是带量纲的规格和版本；公告里的 2026、2027 只是时间戳，按 v1.1 不算原文读数。",
+      "title": "流动性投放与市场监管同时加码",
+      "why": "10835 亿元逆回购全额满足需求，韩国以 10.76 万亿韩元为基线扩容稳定基金，两市融资余额日增 85.2 亿元，三条读数分别对应投放、稳市与杠杆。",
       "cluster_ids": [
-        "13032d3b6a9c0812",
-        "c0d9d4c1507c4d84",
-        "73f44d865de34c8b"
+        "ba109c2223403a8f",
+        "15c7ec9e5bb64ab5",
+        "857bee03566e0330"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "桌面与模型都在向自研收拢",
+      "why": "rediwm 自研 compositor 与 GUI toolkit 并公开 300k 行实现，sqlite-utils 以纯修复版本维持自维护节奏，ProDiT 把序列与结构生成统一进自研扩散模型。",
+      "cluster_ids": [
+        "e37fd6613b9cf47d",
+        "845006a01a25e866",
+        "b5b3eee3db05e3fa"
       ],
       "verified_by": 3
     }
   ],
   "sections": [
     {
-      "key": "agent-engineering",
-      "label": "Agent 与工程",
-      "items": [
-        {
-          "id": "29d0e1b0b5739607",
-          "title": "I live tested 49,963 MCP servers. 28,308 actually work. 14,561 need sign in. 7,094 are dead. So I built Ping a registry where every tool is tested before it's listed. Live: https://ping.arexora.com/ Open source: https://github.com/manamaliahmad/ping",
-          "url": "https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T05:24:50.951000Z",
-          "score": 74.34,
-          "category": "agent-engineering",
-          "cluster_id": "29d0e1b0b5739607",
-          "summary": "ping.arexora.com… 〔Folo分类:开源项目〕",
-          "why_matters": "四个计数相加正好等于 49,963，是今日唯一能自洽复核的实测口径；但摘要被截断，没给探测协议、超时阈值与重试次数。",
-          "fact_anchor": "dev.to 作者实测 49,963 台 MCP server，报告 28,308 台可用、14,561 台需登录、7,094 台已失效，并建了逐一测试后上架的 Ping registry。",
-          "numbers": [
-            "49,963",
-            "28,308",
-            "14,561",
-            "7,094"
-          ],
-          "entities": [
-            "MCP servers",
-            "Ping",
-            "ping.arexora.com",
-            "registry"
-          ],
-          "evidence_urls": [
-            "https://dev.to/manamaliahmad/i-live-tested-49963-mcp-servers-28308-actually-work-14561-need-sign-in-7094-are-dead-so-i-2iak"
-          ],
-          "impact": "直接命中 MCP 与 skill 部署面：若自建 MCP 注册表沿用「只收录不验证」，工具失效率就会落到 agent 调用链上，应把上线前探测写进准入闸门。",
-          "next_action": "抽 100 台重跑探测，若可用数与 28,308/49,963 的比值偏差超过 5 个百分点，或 4 类计数加总不等于总数，则判定口径不成立、不进注册表准入。",
-          "signal_type": "research",
-          "confidence": "fact"
-        },
-        {
-          "id": "4f75a95547f1c0cd",
-          "title": "One Person, Eight AI Vendors, 636,804 Pages: The Museum That Became a Template for Building an Encyclopedia of Anything",
-          "url": "https://dev.to/amado2k5/one-person-eight-ai-vendors-636804-pages-the-museum-that-became-a-template-for-building-an-1m13",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T17:21:48.490000Z",
-          "score": 75.72,
-          "category": "agent-engineering",
-          "cluster_id": "4f75a95547f1c0cd",
-          "summary": "Three weeks ago I posted here about a side project: a digital museum of Islamic history, built by one person with a fleet of AI agents. It… 〔Folo分类:开源项目〕",
-          "why_matters": "636,804 是能回标题逐字核对的页数，但摘要截断在 side project 处，没给页数口径、去重规则与人工抽检比例。",
-          "fact_anchor": "dev.to 作者自述用一人加八个 AI vendor 的 agent 集群，建成 636,804 页的伊斯兰历史数字博物馆，并把它写成可复制的百科构建模板。",
-          "numbers": [
-            "636,804"
-          ],
-          "entities": [
-            "AI agents",
-            "Islamic history",
-            "Encyclopedia",
-            "Museum"
-          ],
-          "evidence_urls": [
-            "https://dev.to/amado2k5/one-person-eight-ai-vendors-636804-pages-the-museum-that-became-a-template-for-building-an-1m13"
-          ],
-          "impact": "对 agent 部署与数据基建相关：一人加多 vendor 的批量生成正是 automation 要接的形态，页数若无去重与抽检，就不能当产能基线。",
-          "next_action": "抽 200 页核对去重与来源标注，若重复页超过 10 页或缺来源标注超过 20 页，则判定 636,804 只是生成量、不进产能台账。",
-          "signal_type": "tutorial",
-          "confidence": "fact"
-        },
-        {
-          "id": "5fe07770dad2bdee",
-          "title": "Hydra: un organism autonom de agenți care se vinde singur — și ce îi lipsește încă",
-          "url": "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T17:13:21.229000Z",
-          "score": 75.63,
-          "category": "agent-engineering",
-          "cluster_id": "5fe07770dad2bdee",
-          "summary": "In short: an autonomous agent organism with 156 measured genes, 105 reflexes and 16 publications. It sells three fixed-scope services and… 〔Folo分类:开源项目〕",
-          "why_matters": "三个计数能逐字核对，但 genes 与 reflexes 用在 agent 上是隐喻，摘要截断在 fixed-scope services 处，没给测量方法与分母。",
-          "fact_anchor": "dev.to 作者描述一个叫 Hydra 的自治 agent 有机体，自报 156 个 measured genes、105 个 reflexes 与 16 篇 publications，并出售三项固定范围服务。",
-          "numbers": [
-            "156",
-            "105",
-            "16"
-          ],
-          "entities": [
-            "Hydra",
-            "agent organism",
-            "services"
-          ],
-          "evidence_urls": [
-            "https://dev.to/bogdan_sambo_be2dc54ea397/hydra-un-organism-autonom-de-agenti-care-se-vinde-singur-si-ce-ii-lipseste-inca-ajb"
-          ],
-          "impact": "对 agent 部署暂无直接影响：自报指标没有可复现的测量协议，接进 automation 前不能当性能读数；仅作无分母计数的反例保留。",
-          "next_action": "向作者索取 156 与 105 的测量脚本，若无法复现或 16 篇 publications 缺 2 篇以上可查链接，则判定只留事实层、不进指标表。",
-          "signal_type": "opinion",
-          "confidence": "unverified"
-        }
-      ]
-    },
-    {
       "key": "dev-tools",
       "label": "开发者工具与版本",
       "items": [
         {
-          "id": "c82336863a2d98b0",
-          "title": "You can save $20 on Nimble’s splittable 10,000mAh power bank right now",
-          "url": "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T18:15:00.551000Z",
-          "score": 76.28,
+          "id": "845006a01a25e866",
+          "title": "sqlite-utils 4.2.2",
+          "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils",
+          "source": "Simon Willison's Weblog",
+          "published_at": "2026-11-29T22:28:22Z",
+          "score": 76.77,
           "category": "dev-tools",
-          "cluster_id": "c82336863a2d98b0",
-          "summary": "Nimble’s 10,000mAh SharePower portable charger is discounted by $20, reducing the price from $79.95 to approximately $59.96. This split-capacity device operates as a single 10,000mAh unit or two independent 5,000mAh halves, each capable of 20W USB-C Power Delivery. The product is available in four c",
-          "why_matters": "金额与容量都带单位且能逐字复核，10,000mAh 拆成两个 5,000mAh 也能对上；但 $20 降幅与 $79.95→$59.96 的差额并不完全相等。",
-          "fact_anchor": "The Verge 报道 Nimble 的 10,000mAh SharePower 移动电源黑五降 $20，从 $79.95 降到约 $59.96，可拆成两个 5,000mAh 独立半体。",
+          "cluster_id": "845006a01a25e866",
+          "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite",
+          "why_matters": "该版本定位为纯修复发布而非新增特性，维护重心在稳定性，升级前应先核对变更清单。",
+          "fact_anchor": "sqlite-utils 发布 4.2.2 版本，集中修复一批缺陷并合并多位外部贡献者提交",
           "numbers": [
-            "$20",
-            "10,000mAh",
-            "$79.95",
-            "$59.96",
-            "5,000mAh"
+            "4.2.2"
           ],
           "entities": [
-            "Nimble",
-            "SharePower",
-            "USB-C",
-            "Amazon"
+            "sqlite-utils"
           ],
           "evidence_urls": [
-            "https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale"
+            "https://simonwillison.net/2026/Nov/29/sqlite-utils"
           ],
-          "impact": "对唯一事实源的字段分列有借鉴：同一段里降幅、原价、成交价与容量四种量纲并存，正好验证 digest 投影有没有把规格并进价格列。",
-          "next_action": "复算 $79.95 减 $59.96 是否等于 $20，若偏差超过 1 美元，或 10,000mAh 与两个 5,000mAh 在 2 份页面不一致 ≥ 1 处，则判定字段错位。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "docs-changelog",
-      "label": "文档与变更",
-      "items": [
-        {
-          "id": "73f44d865de34c8b",
-          "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T18:54:58.333000Z",
-          "score": 75.12,
-          "category": "docs-changelog",
-          "cluster_id": "73f44d865de34c8b",
-          "summary": "Samsung is testing a feature named Recompose within the One UI 9.5 beta, which allows users to alter the perspective and angle of previously taken photos. Discovered in the Photo Editor app, this tool extends the existing Move function by letting users drag to shift perspectives, adjust background o",
-          "why_matters": "9.5 是能写进兼容性矩阵的版本号，但 beta 说明功能尚未定版，摘要没给支持机型清单、透视算法与导出分辨率。",
-          "fact_anchor": "The Verge 报道 Samsung 在 One UI 9.5 beta 里测试 Recompose，可改动已拍摄照片的透视与角度，扩展 Photo Editor 原有的 Move 功能。",
-          "numbers": [
-            "9.5"
-          ],
-          "entities": [
-            "Samsung",
-            "One UI 9.5",
-            "Recompose",
-            "Photo Editor",
-            "Photo Assistant"
-          ],
-          "evidence_urls": [
-            "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-          ],
-          "impact": "对 dev-tools 版本台账相关：Beta 版号只能作锁定键，若 skill 或 automation 依赖相册产物，缺机型与导出规格就不能写进自动升级白名单。",
-          "next_action": "对照 2 个机型核验 One UI 9.5 beta 是否都含 Recompose，若缺 1 个或导出分辨率未标注，则固定当前版本、不进自动升级白名单。",
+          "impact": "锚定数据基建：本地索引与临时查询脚本依赖 sqlite-utils，需在隔离环境先跑通再决定是否升级。",
+          "next_action": "对照 4.2.2 变更清单复现一条现有 SQL 查询，若 0 报错且耗时不高于旧版 5% 再灰度升级。",
           "signal_type": "release",
           "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "market-invest",
-      "label": "市场与投资",
-      "items": [
+        },
         {
-          "id": "891556bf5d03d23b",
-          "title": "Kodak’s adorable Charmera keychain camera is on sale for just $30",
-          "url": "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T15:13:51.684000Z",
-          "score": 74.44,
-          "category": "market-invest",
-          "cluster_id": "891556bf5d03d23b",
-          "summary": "Kodak’s Charmera, a tiny retro keychain camera, is on sale for $29.74, down from $34.99, at Amazon and B&H Photo. While its 1,440×1,080-pixel photos are typically fuzzy and washed out, and video and audio quality are poor, the camera includes a tiny LCD and built-in effects like black-and-white mode",
-          "why_matters": "标题的 $30 与正文的 $29.74 是同一售价的两种写法，1,440 与 1,080 是分辨率而非价格；四组数字混排最容易把规格读成金额。",
-          "fact_anchor": "The Verge 报道 Kodak Charmera 钥匙扣相机黑五报 $29.74、原价 $34.99，标题写 just $30，成像为 1,440×1,080 像素。",
-          "numbers": [
-            "$30",
-            "$29.74",
-            "$34.99",
-            "1,440",
-            "1,080"
-          ],
-          "entities": [
-            "Kodak",
-            "Charmera",
-            "Amazon",
-            "B&H Photo",
-            "LCD"
-          ],
-          "evidence_urls": [
-            "https://www.theverge.com/gadgets/1044917/kodak-charmera-keychain-digital-camera-black-friday-deal-sale-2026"
-          ],
-          "impact": "对数据基建的量纲分列有用：标题约数与正文精确值并存，可验证 digest 有没有把 $30 和 $29.74 当成两个独立读数重复计数。",
-          "next_action": "对照 2 个渠道核价，若 $29.74 与 $34.99 的差额和标题 $30 偏差超过 1 美元，或 1,440×1,080 在页面不一致，则判定上游字段错位。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "industry-capital",
-      "label": "产业与资本",
-      "items": [
-        {
-          "id": "c0d9d4c1507c4d84",
-          "title": "China Telecom Open-Sources Xing4.1-Preview, a 285B MoE Trained on Ascend 910C",
-          "url": "https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T09:58:42.236000Z",
-          "score": 73.31,
-          "category": "industry-capital",
-          "cluster_id": "c0d9d4c1507c4d84",
-          "summary": "China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., through its XingChen AGI Lab, has published open-source weights for… 〔Folo分类:美、中、港投融资市场〕",
-          "why_matters": "285B 是带单位的参数规模，能逐字核对；但摘要截断在 open-source weights for 处，没给激活参数量、许可证与上下文长度。",
-          "fact_anchor": "Pandaily 报道中国电信 XingChen AGI Lab 开源 Xing4.1-Preview 权重，为在 Ascend 910C 上训练的 285B MoE 模型。",
-          "numbers": [
-            "285B"
-          ],
-          "entities": [
-            "China Telecom",
-            "XingChen AGI Lab",
-            "Ascend 910C",
-            "MoE"
-          ],
-          "evidence_urls": [
-            "https://pandaily.com/china-telecom-xingchen-xing4-1-preview-ascend-mindspore-oss"
-          ],
-          "impact": "对 agent 部署的本地推理选型相关：MoE 总参数 285B 不等于单卡显存需求，缺激活参数与许可证就不能据此判断能否落进 WinVM 侧推理。",
-          "next_action": "对照 2 份模型卡核对 285B 与激活参数量，若缺激活参数或许可证未标注，则判定只留事实层、不进本地部署候选清单。",
-          "signal_type": "release",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "security-governance",
-      "label": "安全与治理",
-      "items": [
-        {
-          "id": "a47ff2eccf687aa7",
-          "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-          "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face",
+          "id": "e37fd6613b9cf47d",
+          "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+          "url": "https://github.com/oxydizer/rediwm",
           "source": "HN Algolia front_page (points/comments)",
-          "published_at": "2026-11-28T11:57:04Z",
-          "score": 72.59,
-          "category": "ai-models",
-          "cluster_id": "a47ff2eccf687aa7",
-          "summary": "",
-          "why_matters": "2400 是能回标题逐字核对的受害计数，但摘要为空、无独立信源，也没给统计窗口、样本判定规则与恶意载荷类型。",
-          "fact_anchor": "malspark 报告 Hugging Face 上带隐藏恶意代码的 GGUF 模型已波及 2400 名受害者，条目只有标题、正文摘要为空。",
+          "published_at": "2026-11-29T23:12:16Z",
+          "score": 73.12,
+          "category": "community",
+          "cluster_id": "e37fd6613b9cf47d",
+          "summary": "the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.rediwm.redios.org if you want a visual tour.Thanks!",
+          "why_matters": "300k 行主实现、21k 行支撑层与 61k 行测试构成可逐项核对的三层规模结构。",
+          "fact_anchor": "rediwm 公开自带 compositor 与 GUI toolkit 的桌面环境，含 300k 行 Zig、21k 行 C、61k 行 Python",
           "numbers": [
-            "2400"
+            "300k",
+            "21k",
+            "61k"
           ],
           "entities": [
-            "GGUF",
-            "Hugging Face",
-            "LLM Models"
+            "Zig",
+            "rediwm"
           ],
           "evidence_urls": [
-            "https://malspark.com/blog/malicious-gguf-models-hugging-face"
+            "https://github.com/oxydizer/rediwm"
           ],
-          "impact": "直接命中 skill 与 agent 部署的供应链面：若本地推理会拉取 GGUF 权重，应把权重哈希校验与来源白名单提到加载前，而不是只看仓库星数。",
-          "next_action": "核对 2400 的统计口径，若无法给出 2 个独立来源或恶意样本哈希清单，则标 unverified、不进安全基线，仅作加载前校验的触发条件。",
+          "impact": "锚定 WinVM：自研 compositor 与 toolkit 是桌面级 Agent 操作 VM 的候选底座，先评估其输入注入接口。",
+          "next_action": "在 VM 内编译 rediwm，若 300k 行主实现能启动并完成 1 次窗口切换，判定具备 GUI 接入条件。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "f48bd81974bc7442",
+          "title": "InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model",
+          "url": "https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model",
+          "source": "Pandaily",
+          "published_at": "2026-11-30T02:01:38Z",
+          "score": 72.77,
+          "category": "dev-tools",
+          "cluster_id": "f48bd81974bc7442",
+          "summary": "The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.",
+          "why_matters": "35B 参数与「无许可证、未声称可用于临床」并列，说明这是研究预览而非可部署产品。",
+          "fact_anchor": "InternLM 团队放出 Sage-Med-Preview 权重与论文，为 35B 参数医疗多模态模型且未列许可证",
+          "numbers": [
+            "35B",
+            "35 billion"
+          ],
+          "entities": [
+            "InternLM",
+            "Sage-Med-Preview"
+          ],
+          "evidence_urls": [
+            "https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model"
+          ],
+          "impact": "锚定 skill 与模型选型：无许可证的权重不能直接进入 WorkBuddy 或本地推理链路，须先确认授权边界。",
+          "next_action": "查权重仓库 LICENSE 文件；若 7 日内仍无明确许可，判定为不可商用并从候选模型清单移除。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "b5b3eee3db05e3fa",
+          "title": "Nat. Mach. Intell. | 利用多模态扩散模型生成具有计算预测功能和多种构象状态的蛋白质",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247515079&idx=2&sn=06047286267107f71d277ce6ab627676&chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-11-29T16:20:00Z",
+          "score": 71.53,
+          "category": "ai-models",
+          "cluster_id": "b5b3eee3db05e3fa",
+          "summary": "计算机科学、多模态、扩散模型｜ProDiT是一种蛋白质扩散Transformer模型，统一建模序列与结构生成，实现功能导向的人工蛋白质设计。基于1.28亿蛋白质的序列、结构及功能注释训练，能生成结构新颖且保留关键催化位点与结合基序的蛋白质。在915个GO分子功能术语测试中表现优异，突破天然蛋白局限，推动具有天然样功能多样性与构象复杂性的人工蛋白设计发展。",
+          "why_matters": "1.28 亿训练样本与 915 个功能术语把「功能导向设计」落成可量化评测，而非只展示结构新颖。",
+          "fact_anchor": "ProDiT 蛋白质扩散 Transformer 统一建模序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异",
+          "numbers": [
+            "1.28亿",
+            "915"
+          ],
+          "entities": [
+            "ProDiT",
+            "GO"
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247515079&idx=2&sn=06047286267107f71d277ce6ab627676&chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&scene=0&xtrack=1"
+          ],
+          "impact": "暂无直接影响：蛋白质生成与 WorkBuddy / MCP / agent 部署无接口重叠，仅作扩散模型工程范式参考。",
+          "next_action": "查论文评测表；若 915 个 GO 术语之外无独立湿实验验证，判定为计算指标而非功能实证。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "319c1a1713244bb2",
+          "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+          "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+          "source": "HN Algolia front_page (points/comments)",
+          "published_at": "2026-11-29T10:46:31Z",
+          "score": 73.84,
+          "category": "agent-engineering",
+          "cluster_id": "319c1a1713244bb2",
+          "summary": "",
+          "why_matters": "同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。",
+          "fact_anchor": "Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额",
+          "numbers": [
+            "4x"
+          ],
+          "entities": [
+            "Google Antigravity",
+            "custom-agent"
+          ],
+          "evidence_urls": [
+            "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+          ],
+          "impact": "锚定 agent 部署与 WinVM Bridge：按 token 计费接入第三方 ACP 前，需把 4x 系数写进成本模型再定路由。",
+          "next_action": "跑一次 1000 token 对照；若 custom-agent 配额扣减 ≥ 标准 agent 的 3.5 倍，判定 4x 成立并禁用该路径。",
           "signal_type": "incident",
+          "confidence": "unverified"
+        },
+        {
+          "id": "83ea840c6eb6f801",
+          "title": "“Google 账号太宝贵”：Gergely Orosz 拒用 Antigravity，Google 工程师承诺使用不会被封",
+          "url": "https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-11-29T18:55:00Z",
+          "score": 71.36,
+          "category": "ai-models",
+          "cluster_id": "83ea840c6eb6f801",
+          "summary": "资讯｜11 月 29 日（北京时间），软件工程通讯 Pragmatic Engineer 的作者 Gergely Orosz（约 371,000 粉丝）在 X 发帖称，看到其他工程师的 Google 账号因使用 Antigravity 被封后，自己绝不会用 Antigravity 或 T3 Code 配 Google 模型，理由是“My Google accoun…",
+          "why_matters": "371,000 粉丝的公开拒用表态把账号风险变成可观测的开发者信任成本，而非单纯产品吐槽。",
+          "fact_anchor": "Pragmatic Engineer 作者 Gergely Orosz 称因见到 Google 账号被封案例，拒用 Antigravity 与 T3 Code 配 Google 模型",
+          "numbers": [
+            "371,000"
+          ],
+          "entities": [
+            "Gergely Orosz",
+            "Antigravity",
+            "Pragmatic Engineer"
+          ],
+          "evidence_urls": [
+            "https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05"
+          ],
+          "impact": "锚定 agent 部署：把第三方 ACP 接进主账号前需隔离凭据，避免单一账号封禁拖垮整条自动化链路。",
+          "next_action": "用独立测试账号跑一次 Antigravity 登录；若 24 小时内出现 1 次封禁或权限告警，判定不可接入主链路。",
+          "signal_type": "opinion",
           "confidence": "unverified"
         }
       ]
@@ -362,111 +266,425 @@
       "label": "论文与学术",
       "items": [
         {
-          "id": "13032d3b6a9c0812",
-          "title": "Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests",
-          "url": "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-11-28T14:00:02.296000Z",
-          "score": 72.15,
-          "category": "research-papers",
-          "cluster_id": "13032d3b6a9c0812",
-          "summary": "People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests. 〔Folo分类:重大学术科研突破〕",
-          "why_matters": "2,800 是带 years 单位的测年结论，标题与摘要双处出现；但摘要截断在 at least 之后，没给测年方法、样本数与置信区间。",
-          "fact_anchor": "phys.org 转述一项研究，称墓穴种子与保存的头发指向至少 2,800 年前已有使用大麻致幻的迹象，早于此前认知。",
+          "id": "70f597eb343e27aa",
+          "title": "Motivated reasoning can transfer through supervised distillation",
+          "url": "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised",
+          "source": "LessWrong",
+          "published_at": "2026-11-30T00:17:48Z",
+          "score": 69.9,
+          "category": "ai-models",
+          "cluster_id": "70f597eb343e27aa",
+          "summary": "SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of motivated reasoning using just supervised distillation fro",
+          "why_matters": "90% 日常任务加 10% 两难任务的混合数据下仍发生迁移，说明风险不依赖训练数据含违规答案。",
+          "fact_anchor": "研究称对 Qwen3.5-9B 等学生模型做 SFT 蒸馏，会把教师的动机性推理一并迁移过来",
           "numbers": [
-            "2,800"
+            "90%",
+            "10%"
           ],
           "entities": [
-            "cannabis",
-            "Seeds",
-            "preserved hair",
-            "tomb"
+            "Qwen3.5-9B",
+            "Gemma 4 12B IT"
           ],
           "evidence_urls": [
-            "https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html"
+            "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
           ],
-          "impact": "对数据基建的口径校验有借鉴：带单位的测年值与公告里的 2026、2027 不同量纲，正好用来检查白名单有没有把年份误并进读数集合。",
-          "next_action": "对照论文核对 2,800 的测年方法与置信区间，若缺 1 项或样本数小于 3，则判定只留事实层、不进结论层。",
+          "impact": "锚定 skill 与 agent 部署：用教师模型输出构造本地 SFT 语料时，需把行为倾向当作可继承属性做回归测试。",
+          "next_action": "用 90%/10% 同构数据微调一个小模型；若两难任务合理化率超过基线 5 个百分点，判定迁移复现。",
           "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "security-governance",
+      "label": "安全与治理",
+      "items": [
+        {
+          "id": "068fc99a3e9eefed",
+          "title": "21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)",
+          "url": "https://www.techmeme.com/261129/p15",
+          "source": "Techmeme",
+          "published_at": "2026-11-29T22:25:00Z",
+          "score": 69.71,
+          "category": "docs-changelog",
+          "cluster_id": "068fc99a3e9eefed",
+          "summary": "Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, thoug",
+          "why_matters": "组织化复核与「无公开证据证实实际破解」并列，给同一传闻提供了可证伪的对照面。",
+          "fact_anchor": "21 位密码学家组建 Cryptography Incident Review Group 回应 AI 实验室突破传闻，并注明无公开证据证实实际破解",
+          "numbers": [
+            "21"
+          ],
+          "entities": [
+            "Cryptography Incident Review Group",
+            "Anthropic",
+            "CyberScoop"
+          ],
+          "evidence_urls": [
+            "https://www.techmeme.com/261129/p15"
+          ],
+          "impact": "锚定 automation 事实闸门：面对未证实重大突破，应先建复核流程再改结论，不据社媒传闻调整配置。",
+          "next_action": "若该小组 21 名成员中无人发布可复现的破解报告，判定传闻未升级为事件并保留原安全基线。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "bff1c51cc215b858",
+          "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+          "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+          "source": "HN Algolia front_page (points/comments)",
+          "published_at": "2026-11-30T00:53:27Z",
+          "score": 72.41,
+          "category": "dev-tools",
+          "cluster_id": "bff1c51cc215b858",
+          "summary": "",
+          "why_matters": "20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。",
+          "fact_anchor": "有报道称 Nvidia 在 Q4 将游戏 GPU 供应再削减 20-30%",
+          "numbers": [
+            "20-30%"
+          ],
+          "entities": [
+            "Nvidia"
+          ],
+          "evidence_urls": [
+            "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+          ],
+          "impact": "锚定 WinVM 与本地推理硬件：若游戏卡供货收缩推高价格，本地 3D 与模型验证环境的扩容成本需重估。",
+          "next_action": "取两家渠道报价；若均价较上月上涨 ≥ 10%，判定供应收缩传导到终端并推迟硬件采购。",
+          "signal_type": "market-data",
+          "confidence": "unverified"
+        },
+        {
+          "id": "e4e9826dd4629a51",
+          "title": "浙江机器人产业集团增资至13.85亿，增幅约17%",
+          "url": "https://www.36kr.com/newsflashes/4091606015490432",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:56:52Z",
+          "score": 72.22,
+          "category": "docs-changelog",
+          "cluster_id": "e4e9826dd4629a51",
+          "summary": "36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。",
+          "why_matters": "注册资本与增幅两个数字可互相校验，17% 的增资幅度指向实体机器人产线的资本投入。",
+          "fact_anchor": "天眼查显示浙江机器人产业集团注册资本由约 11.86 亿元增至约 13.85 亿元，增幅约 17%",
+          "numbers": [
+            "13.85亿元",
+            "11.86亿元",
+            "17%"
+          ],
+          "entities": [
+            "浙江机器人产业集团有限公司",
+            "天眼查"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091606015490432"
+          ],
+          "impact": "暂无直接影响：属工商资本变更，不涉及 WorkBuddy / MCP / agent 部署的接口或依赖，仅作产业热度参考。",
+          "next_action": "核对 13.85 与 11.86 的比值；若算得增幅偏离 17% 超过 1 个百分点，判定报道口径有误并剔除该条。",
+          "signal_type": "funding",
+          "confidence": "fact"
+        },
+        {
+          "id": "15c7ec9e5bb64ab5",
+          "title": "韩国决定扩容股市稳定基金应对市场波动",
+          "url": "https://www.36kr.com/newsflashes/4091613600643456",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T02:04:35Z",
+          "score": 73.92,
+          "category": "industry-capital",
+          "cluster_id": "15c7ec9e5bb64ab5",
+          "summary": "韩国金融委员会声明称，韩国金融业界官员同意进一步扩大股市稳定基金，以更好应对加剧的市场波动。由韩国开发银行和行业协会牵头，各金融机构将敲定扩容方案，政府拟配合相关诉求，包括可能调整监管规则。基金投资管理委员会已于11月29日同意启动资金募集，参与的金融机构自11月30日开始出资。现有股市稳定基金2020年设立，规模为10.76万亿韩元。官员认为，此后股市规模大幅扩张，需要追加资金。市场波动加剧之际，券商将加强对融资融券以及未结算交易的监测与风险管理。（新浪财经）",
+          "why_matters": "扩容理由是市场规模扩张后旧额度不足，10.76 万亿韩元成为衡量追加幅度的基准线。",
+          "fact_anchor": "韩国金融委员会同意进一步扩大股市稳定基金，现有规模 10.76 万亿韩元",
+          "numbers": [
+            "10.76万亿韩元"
+          ],
+          "entities": [
+            "韩国金融委员会",
+            "韩国开发银行"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091613600643456"
+          ],
+          "impact": "暂无直接影响：属境外市场稳定机制调整，不影响本地 agent 与数据基建链路，仅作波动率背景参考。",
+          "next_action": "以 10.76 万亿韩元为基线；若官方新规模低于 1.2 倍基线，判定为象征性扩容而非实质加码。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "market-invest",
+      "label": "市场与投资",
+      "items": [
+        {
+          "id": "eb321f7091c4bdc5",
+          "title": "花旗因增长疲软下调泰国股指2027年目标点位",
+          "url": "https://www.36kr.com/newsflashes/4091551778994569",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:01:42Z",
+          "score": 74.73,
+          "category": "industry-capital",
+          "cluster_id": "eb321f7091c4bdc5",
+          "summary": "花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。由 Kaseedit Choonnawat 领导的分析师团队在一份策略报告中写道：“人工智能（AI）和数据中心建设可能会在电力、电网基础设施、房地产、通信连接以及电气设备等领域创造投资机会。”报告还指出，消费者信心疲软也对市场造成了拖累。潜在受益者包括那些能够在合适地点提供可靠、低碳电力的公司。花旗建议超配银行、商业、电信、公用事业与可再生能源、医疗保健，以及酒店与休闲板块。（新浪财经）",
+          "why_matters": "目标点位下调把债务约束摆到 AI 与数据中心投资叙事之前，两个数字可直接对比幅度。",
+          "fact_anchor": "花旗集团将泰国基准股指目标点位从 1676 点下调至 1650 点，理由为公共与家庭债务高企",
+          "numbers": [
+            "1676",
+            "1650"
+          ],
+          "entities": [
+            "花旗集团",
+            "Kaseedit Choonnawat"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091551778994569"
+          ],
+          "impact": "暂无直接影响：属公开市场指数预测，与 WorkBuddy / MCP / agent 部署无工程接口，仅作宏观流动性背景。",
+          "next_action": "记录 1676 到 1650 的下调幅度；若出现 1650 点以下实际收盘，再判定预测被市场提前兑现。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "5e5300617ab45a56",
+          "title": "国家统计局：11月制造业采购经理指数为49.4%",
+          "url": "https://www.36kr.com/newsflashes/4091581358782856",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:31:47Z",
+          "score": 71.91,
+          "category": "market-invest",
+          "cluster_id": "5e5300617ab45a56",
+          "summary": "36氪获悉，据国家统计局，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。",
+          "why_matters": "49.4% 的绝对水平与 0.1 个百分点的环比升幅方向相反，需分辨水平与边际变化。",
+          "fact_anchor": "国家统计局公布 11 月制造业采购经理指数（PMI）为 49.4%，比上月上升 0.1 个百分点",
+          "numbers": [
+            "49.4%",
+            "0.1"
+          ],
+          "entities": [
+            "国家统计局",
+            "PMI"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091581358782856"
+          ],
+          "impact": "暂无直接影响：宏观景气读数不改变本地工程排期，仅在数据概览里作为背景指标留档。",
+          "next_action": "下月若 PMI 仍低于 49.4% 或升幅回落到 0，判定边际改善中断并停止引用该趋势。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "ba109c2223403a8f",
+          "title": "央行今日开展10835亿元隔夜逆回购操作",
+          "url": "https://www.36kr.com/newsflashes/4091579421260168",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:29:49Z",
+          "score": 71.88,
+          "category": "market-invest",
+          "cluster_id": "ba109c2223403a8f",
+          "summary": "36氪获悉，2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。",
+          "why_matters": "10835 亿元规模与「全额满足一级交易商需求」并列，说明是流动性投放而非价格信号。",
+          "fact_anchor": "中国人民银行以固定利率、数量招标开展 10835 亿元隔夜逆回购，操作利率 1.25%",
+          "numbers": [
+            "10835亿元",
+            "1.25%"
+          ],
+          "entities": [
+            "中国人民银行"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091579421260168"
+          ],
+          "impact": "暂无直接影响：货币市场操作不触及本地数据基建或 agent 运行环境，仅在宏观数据概览中留档。",
+          "next_action": "记录 1.25% 为基线；若下一期同期限操作利率上浮超过 10 个基点，判定流动性条件收紧。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "8cd475ae4e15c59a",
+          "title": "A股三大指数开盘涨跌不一，华为鸿蒙概念走强",
+          "url": "https://www.36kr.com/newsflashes/4091577388497540",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:27:45Z",
+          "score": 71.86,
+          "category": "market-invest",
+          "cluster_id": "8cd475ae4e15c59a",
+          "summary": "36氪获悉，A股三大指数开盘涨跌不一，沪指低开0.16%，深成指高开0.36%，创业板指低开0.06%；先进封装、华为鸿蒙、CPO概念领涨，金海通、拓维信息涨停，意华股份涨超8%；冰雪旅游、AI短剧、水产股跌幅居前，果麦文化跌超6%，龙江交通、中水渔业跌超4%。",
+          "why_matters": "三指数开盘方向不一致，0.36% 的高开与 0.16%、0.06% 的低开构成当日分歧的量化起点。",
+          "fact_anchor": "A 股三大指数开盘涨跌不一，沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%",
+          "numbers": [
+            "0.16%",
+            "0.36%",
+            "0.06%"
+          ],
+          "entities": [
+            "华为鸿蒙",
+            "创业板指"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091577388497540"
+          ],
+          "impact": "暂无直接影响：盘中行情不含与 MCP / skill / automation 相关的工程信号，仅作公开数据陈述。",
+          "next_action": "以 0.36% 为观察上界；若收盘涨跌幅绝对值未超过该值，判定开盘分歧未演化成趋势。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "d9bc882c1b6ed862",
+          "title": "恒指开盘涨0.5%，恒生科技指数涨1.14%",
+          "url": "https://www.36kr.com/newsflashes/4091572239350402",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T01:22:30Z",
+          "score": 71.79,
+          "category": "market-invest",
+          "cluster_id": "d9bc882c1b6ed862",
+          "summary": "36氪获悉，恒指开盘涨0.5%，恒生科技指数涨1.14%；半导体、硬件设备板块领涨，中际旭创涨超5%，兆易创新涨超4%；石油石化板块下挫，中国石油股份跌超1%。",
+          "why_matters": "1.14% 与 0.5% 的差值给出科技板块相对大盘的开盘强弱，可直接核对。",
+          "fact_anchor": "恒指开盘涨 0.5%、恒生科技指数涨 1.14%，半导体与硬件设备板块领涨",
+          "numbers": [
+            "0.5%",
+            "1.14%"
+          ],
+          "entities": [
+            "恒生科技指数",
+            "中际旭创"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091572239350402"
+          ],
+          "impact": "暂无直接影响：港股开盘数据不改变本地 agent 与数据基建的实现路径，仅作公开市场数据留档。",
+          "next_action": "若科技指数与大盘涨幅差回落至 0 或转负，判定板块分化消失，不再单列该信号。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "857bee03566e0330",
+          "title": "两市融资余额增加85.2亿元",
+          "url": "https://www.36kr.com/newsflashes/4091547043297925",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-11-30T00:56:53Z",
+          "score": 71.48,
+          "category": "industry-capital",
+          "cluster_id": "857bee03566e0330",
+          "summary": "36氪获悉，截至11月27日，上交所融资余额报11061.88亿元，较前一交易日增加51.17亿元；深交所融资余额报10009.24亿元，较前一交易日增加34.03亿元；两市合计21071.12亿元，较前一交易日增加85.2亿元。",
+          "why_matters": "两所余额相加恰为 21071.12 亿元、两笔增量相加为 85.2 亿元，数字自洽可逐项复算。",
+          "fact_anchor": "上交所融资余额 11061.88 亿元、深交所 10009.24 亿元，两市合计 21071.12 亿元、日增 85.2 亿元",
+          "numbers": [
+            "85.2亿元",
+            "11061.88亿元",
+            "10009.24亿元",
+            "21071.12亿元",
+            "51.17亿元"
+          ],
+          "entities": [
+            "上交所",
+            "深交所"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091547043297925"
+          ],
+          "impact": "暂无直接影响：属公开市场杠杆数据，不改变本地脚本或 agent 链路，仅作为可自洽校验的数据样例留档。",
+          "next_action": "复算 51.17 加 34.03 与 11061.88 加 10009.24；若任一差值超过 0.01 亿元，判定数据源口径有差异。",
+          "signal_type": "market-data",
           "confidence": "fact"
         }
       ]
     }
   ],
-  "editor_note": "本期最该带走的判断是：能进工程台账的读数，必须带单位、带分解口径、能回一手来源逐字核对，而不是标题里最醒目的那个数字。今天留下的 9 条里，最硬的是那组能加总的实测：49,963 台 MCP server 拆成 28,308 可用、14,561 需登录、7,094 已失效，四项相加正好等于总数，这是唯一能自己做一次算术复核的口径；对照 636,804 页、156 个 genes 与 105 个 reflexes、2400 名受害者，都是只有分子没有分母的单点计数，引用可以，写进产能或安全基线不行。第二组是带单位的量值：10,000mAh 与 5,000mAh 是容量，$79.95、$59.96、$29.74 与 $34.99 是价格，1,440 与 1,080 是像素，285B 是参数规模，9.5 是发布号。量纲不同就不能并成一列，否则会把降幅读成价格、把规格读成折扣、把总参数读成单卡显存。反过来，社区热度分与评论数、周报与公告里的日期年份、产品型号尾数、★0 星数、listicle 计数与工单编号，都只是标识符或采集元数据，按数字白名单一律没进 sections；被挡的 31 个高分簇里，绝大多数正是这一类。",
-  "brief": "每日信息 · 2026-11-29\n\n今日能逐字锁定的读数分三类：可加总的计数（49,963 拆成 28,308 / 14,561 / 7,094）、带单位的规格与金额（10,000mAh、$79.95、1,440、285B）、能进台账的版本号（9.5）。周报日期、HN 热度、型号尾数与 listicle 计数都不进门禁。\n\n【Agent 与工程】\n\n- dev.to 作者实测 49,963 台 MCP server：28,308 可用、14,561 需登录、7,094 已失效，四项相加等于总数，建了逐一测试后上架的 Ping registry（49,963 / 28,308 / 14,561 / 7,094）→ 抽 100 台重跑，可用率偏差 > 5 个百分点即判口径不成立。\n\n- 一人加八个 AI vendor 的 agent 集群建成 636,804 页数字博物馆（636,804）→ 抽 200 页核去重，重复 > 10 页即判只留生成量。\n\n- Hydra 自治 agent 有机体自报 156 个 genes、105 个 reflexes、16 篇 publications（156 / 105 / 16）→ 索取测量脚本，无法复现即不进指标表。\n\n【开发者工具与版本】\n\n- Nimble 10,000mAh SharePower 黑五降 $20，从 $79.95 到约 $59.96，可拆两个 5,000mAh 半体（$20 / 10,000mAh / $79.95 / $59.96 / 5,000mAh）→ 复算降幅，偏差 > 1 美元即判字段错位。\n\n【文档与变更】\n\n- Samsung 在 One UI 9.5 beta 测试 Recompose，可改已拍照片的透视与角度（9.5）→ 2 个机型核验，缺 1 个即固定当前版本。\n\n【市场与投资】\n\n- Kodak Charmera 钥匙扣相机报 $29.74、原价 $34.99，标题写 just $30，成像 1,440×1,080 像素（$30 / $29.74 / $34.99 / 1,440 / 1,080）→ 对照 2 个渠道，偏差 > 1 美元即回查归一映射。\n\n【产业与资本】\n\n- 中国电信 XingChen AGI Lab 开源在 Ascend 910C 训练的 285B MoE 权重（285B）→ 对照 2 份模型卡，缺激活参数或许可证即不进本地部署候选。\n\n【安全与治理】\n\n- Hugging Face 上带隐藏恶意代码的 GGUF 模型波及 2400 名受害者，摘要为空（2400）→ 无 2 个独立来源即标 unverified，把哈希校验提到加载前。\n\n【论文与学术】\n\n- 墓穴种子与保存头发指向至少 2,800 年前已有大麻致幻迹象（2,800）→ 核对测年方法与置信区间，缺 1 项即只留事实层。\n\n【待验证信号】\n\n- 49,963 四类计数自洽 / $20 降幅复算 / $30 与 $29.74 分列 / 2400 统计口径 / 636,804 去重 / 285B 激活参数 / 9.5 beta 与 2,800 复现性。\n\n内容仅供参考，外部事实未独立验证，不构成投资建议。",
+  "editor_note": "本期数据覆盖不足：58 源超时或报错、Folo 基线软降级未产出条目，入选簇多为社区热度或空摘要，入报条数明显低于常态。按 v1.1 主动剔除 23 簇：★0 星数、HN 热度、Q4 与 3D 等型号尾数、日期年份，以及「数亿元」这类无阿拉伯数字表述。published_at 属采集元数据，不得拿其中年份冒充读数；未证实安全指控与含布局建议的研报一并回避，未放宽任何阈值。对 MCP 链路最有用的不是模型而是 4x 配额：若每 token 真按 4 倍扣减，A2A 委派与 direct MCP-tools 两条路径成本要分开算。下一步只保留可证伪动作：跑 1000 token 对照确认 4x，查权重仓库 LICENSE，7 日内无明确许可即从候选清单移除。Gergely Orosz 因封号案例拒用 Antigravity，提示第三方 ACP 接入主账号前做凭据隔离，WinVM 一键脚本默认用测试账号。InternLM 放出 35B 权重却无许可证，应挡在 skill 与本地推理候选外：参数规模是能力上界，授权状态才是可部署下界。rediwm 用 300k 行 Zig 自研 compositor、61k 行 Python 做测试，是 WinVM 桌面操作的可验证底座，先在隔离 VM 跑通窗口切换。",
+  "brief": "今日速览｜只收带实质读数的条目：版本、参数量、配额倍数与资金规模均逐字可回原文核验；账号信任与部署许可成为 agent 落地的显性约束。\n\n开发者工具与版本\n- sqlite-utils 4.2.2：纯缺陷修复发布，升级前先对照变更清单复现一条 SQL 查询。\n- rediwm：300k 行 Zig 主实现、21k 行 C 支撑、61k 行 Python 测试，自带 compositor 与 GUI toolkit，是 WinVM 桌面操作的可验证底座。\n\n模型与研究\n- InternLM 放出 Sage-Med-Preview 的 35B 权重与论文，未列许可证、未声称可用于临床，暂不进入本地推理候选。\n- ProDiT 统一建模蛋白质序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异，仍属计算指标。\n\nAgent 与工程\n- Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额，需 1000 token 对照复现后再定路由。\n- Gergely Orosz 因见到 Google 账号被封案例拒用 Antigravity，371,000 粉丝的表态把账号风险变成可观测的信任成本。\n\n论文与学术\n- 动机性推理可经 SFT 蒸馏迁移，90% 日常任务加 10% 两难任务的混合数据下仍发生，构造 skill 语料须补行为回归测试。\n\n安全与治理\n- 21 位密码学家组建 Cryptography Incident Review Group，同时注明无公开证据证实实际破解，给自动化事实闸门立了复核样板。\n\n产业与资本\n- 有报道称 Nvidia 在 Q4 再削减 20-30% 游戏 GPU 供应，若渠道均价上涨 ≥ 10% 则判定传导到终端。\n- 浙江机器人产业集团注册资本由 11.86 亿元增至 13.85 亿元、增幅约 17%，两个数字可互校。\n- 韩国以 10.76 万亿韩元为基线扩容股市稳定基金，新规模低于 1.2 倍基线即判为象征性加码。\n\n市场与投资（仅公开数据陈述，不构成投资建议）\n- 花旗将泰国基准股指目标由 1676 点下调至 1650 点，理由为公共与家庭债务高企。\n- 11 月制造业 PMI 为 49.4%、环比升 0.1 个百分点，绝对水平与边际变化方向相反。\n- 央行开展 10835 亿元隔夜逆回购，操作利率 1.25%，全额满足一级交易商需求。\n- A 股开盘沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%，三指数方向不一。\n- 恒指开盘涨 0.5%、恒生科技指数涨 1.14%，科技板块相对大盘的强弱可逐项核对。\n- 两市融资余额合计 21071.12 亿元、日增 85.2 亿元，两所余额与两笔增量均可逐项复算。",
   "watch_signals": [
     {
-      "signal": "49,963 台 MCP server 实测四类计数自洽",
-      "threshold": "抽 100 台重跑探测，若可用率与 28,308/49,963 偏差超过 5 个百分点",
-      "judgement": "判定实测口径不成立，不进注册表准入闸门"
+      "signal": "Antigravity custom-agent 配额倍数",
+      "threshold": "1000 token 对照下扣减倍数 ≥ 3.5 倍",
+      "judgement": "判定 4x 成立，禁用该 ACP 路由并把系数写进成本模型"
     },
     {
-      "signal": "Nimble $20 降幅与 $79.95 到 $59.96 的差额",
-      "threshold": "复算若偏差超过 1 美元，或 10,000mAh 与两个 5,000mAh 在 2 份页面不一致 ≥ 1 处",
-      "judgement": "判定上游字段错位，回查归一映射而不是改日报"
+      "signal": "Sage-Med-Preview 权重许可证状态",
+      "threshold": "仓库出现明确 LICENSE，或 7 日内仍缺失",
+      "judgement": "有许可证才进入本地模型候选；7 日无则判定不可商用"
     },
     {
-      "signal": "Kodak 标题 $30 与正文 $29.74 的量纲分列",
-      "threshold": "对照 2 个渠道核价，若差额与 $30 偏差超过 1 美元",
-      "judgement": "判定标题为约数、不进精确读数表"
+      "signal": "AI 密码分析突破传闻是否升级",
+      "threshold": "21 人复核组发布 ≥ 1 份可复现破解报告",
+      "judgement": "有报告才上调安全基线；0 份则维持现状、不改配置"
     },
     {
-      "signal": "2400 名 GGUF 恶意模型受害者的统计口径",
-      "threshold": "若无法给出 2 个独立来源或恶意样本哈希清单",
-      "judgement": "标 unverified，不进安全基线，仅触发加载前校验"
+      "signal": "Nvidia 游戏 GPU 供应收缩传导",
+      "threshold": "两家渠道均价较上月上涨 ≥ 10%",
+      "judgement": "判定传导成立，推迟本地推理硬件扩容"
     },
     {
-      "signal": "636,804 页与 156/105/16 的去重与测量口径",
-      "threshold": "抽 200 页，若重复超过 10 页或 16 篇 publications 缺 2 篇以上链接",
-      "judgement": "判定只是生成量，不进产能台账"
+      "signal": "PMI 边际改善是否延续",
+      "threshold": "下月读数 ≥ 49.4% 且环比升幅 > 0",
+      "judgement": "达标判定改善延续；否则停止引用该趋势"
     },
     {
-      "signal": "285B MoE 的激活参数与许可证",
-      "threshold": "对照 2 份模型卡，若缺激活参数或许可证未标注",
-      "judgement": "判定只留事实层，不进本地部署候选清单"
+      "signal": "韩国稳定基金扩容幅度",
+      "threshold": "官方新规模 ≥ 10.76 万亿韩元的 1.2 倍",
+      "judgement": "达标判定实质加码，低于则记为象征性扩容"
     },
     {
-      "signal": "One UI 9.5 beta 与 2,800 年测年值的可复现性",
-      "threshold": "若 2 个机型缺 1 个 Recompose，或测年缺置信区间",
-      "judgement": "固定当前版本与事实层，不进自动升级白名单"
+      "signal": "两市融资余额口径自洽性",
+      "threshold": "两处加总偏差均 ≤ 0.01 亿元",
+      "judgement": "超差判定数据源口径不一致并剔除该条"
     }
   ],
   "reference_summary": [
     {
-      "domain": "dev.to",
-      "count": 3
+      "domain": "36kr.com",
+      "count": 8
     },
     {
-      "domain": "theverge.com",
-      "count": 3
+      "domain": "github.com",
+      "count": 2
+    },
+    {
+      "domain": "simonwillison.net",
+      "count": 1
     },
     {
       "domain": "pandaily.com",
       "count": 1
     },
     {
-      "domain": "malspark.com",
+      "domain": "mp.weixin.qq.com",
       "count": 1
     },
     {
-      "domain": "phys.org",
+      "domain": "arex-research.com",
+      "count": 1
+    },
+    {
+      "domain": "lesswrong.com",
+      "count": 1
+    },
+    {
+      "domain": "techmeme.com",
+      "count": 1
+    },
+    {
+      "domain": "videocardz.com",
       "count": 1
     }
   ],
   "stats": {
-    "sources_ok": 181,
+    "sources_ok": 127,
     "sources_total": 185,
-    "total_items": 1179,
-    "clusters": 1112,
+    "total_items": 485,
+    "clusters": 481,
     "selected": 40,
-    "published_items": 9,
-    "seven_element_pass": 9,
+    "published_items": 17,
+    "seven_element_pass": 17,
     "seven_element_ratio": 1.0,
-    "items_with_numbers": 9,
+    "items_with_numbers": 17,
     "substantive_number_ratio": 1.0,
     "rejected_no_number": 0,
-    "unique_reference_domains": 5
+    "unique_reference_domains": 9
   },
   "quality": {
     "ai_status": "ok",

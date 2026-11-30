@@ -5,10 +5,30 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:e4e9826dd4629a51</ns0:id>
+    <ns0:title>[产业与资本] 浙江机器人产业集团增资至13.85亿，增幅约17%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091606015490432" />
+    <ns0:published>2026-11-30T01:56:52Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="产业与资本" />
+    <ns0:summary type="text">36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;天眼查显示浙江机器人产业集团注册资本由约 11.86 亿元增至约 13.85 亿元，增幅约 17%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：13.85亿元 / 11.86亿元 / 17% · 相关方：浙江机器人产业集团有限公司 / 天眼查&lt;/p&gt;&lt;p&gt;36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;注册资本与增幅两个数字可互相校验，17% 的增资幅度指向实体机器人产线的资本投入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属工商资本变更，不涉及 WorkBuddy / MCP / agent 部署的接口或依赖，仅作产业热度参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 13.85 与 11.86 的比值；若算得增幅偏离 17% 超过 1 个百分点，判定报道口径有误并剔除该条。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:56 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091606015490432" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091606015490432&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:068fc99a3e9eefed</ns0:id>
+    <ns0:title>[安全与治理] 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.techmeme.com/261129/p15" />
+    <ns0:published>2026-11-29T22:25:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="安全与治理" />
+    <ns0:summary type="text">Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, thoug</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;21 位密码学家组建 Cryptography Incident Review Group 回应 AI 实验室突破传闻，并注明无公开证据证实实际破解&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：21 · 相关方：Cryptography Incident Review Group / Anthropic / CyberScoop&lt;/p&gt;&lt;p&gt;Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&amp;#x27;s Steve Weis was among the first to share the news — Cryptography Incident Review Group&amp;#x27;s launch follows online speculation about possible AI advances in encryption, thoug&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;组织化复核与「无公开证据证实实际破解」并列，给同一传闻提供了可证伪的对照面。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 事实闸门：面对未证实重大突破，应先建复核流程再改结论，不据社媒传闻调整配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若该小组 21 名成员中无人发布可复现的破解报告，判定传闻未升级为事件并保留原安全基线。&lt;/p&gt;&lt;p&gt;来源：Techmeme · 发布于 2026-11-29T22:25 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.techmeme.com/261129/p15" rel="noopener noreferrer"&gt;https://www.techmeme.com/261129/p15&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-29:73f44d865de34c8b</ns0:id>
     <ns0:title>[文档与变更] Samsung is testing a feature that changes the angle of photos you’ve already taken</ns0:title>

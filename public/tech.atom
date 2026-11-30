@@ -5,10 +5,100 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:e4e9826dd4629a51</ns0:id>
+    <ns0:title>[产业与资本] 浙江机器人产业集团增资至13.85亿，增幅约17%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091606015490432" />
+    <ns0:published>2026-11-30T01:56:52Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="产业与资本" />
+    <ns0:summary type="text">36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;天眼查显示浙江机器人产业集团注册资本由约 11.86 亿元增至约 13.85 亿元，增幅约 17%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：13.85亿元 / 11.86亿元 / 17% · 相关方：浙江机器人产业集团有限公司 / 天眼查&lt;/p&gt;&lt;p&gt;36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;注册资本与增幅两个数字可互相校验，17% 的增资幅度指向实体机器人产线的资本投入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属工商资本变更，不涉及 WorkBuddy / MCP / agent 部署的接口或依赖，仅作产业热度参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 13.85 与 11.86 的比值；若算得增幅偏离 17% 超过 1 个百分点，判定报道口径有误并剔除该条。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:56 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091606015490432" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091606015490432&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:bff1c51cc215b858</ns0:id>
+    <ns0:title>[产业与资本] Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" />
+    <ns0:published>2026-11-30T00:53:27Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="产业与资本" />
+    <ns0:summary type="text">20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;有报道称 Nvidia 在 Q4 将游戏 GPU 供应再削减 20-30%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：20-30% · 相关方：Nvidia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与本地推理硬件：若游戏卡供货收缩推高价格，本地 3D 与模型验证环境的扩容成本需重估。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;取两家渠道报价；若均价较上月上涨 ≥ 10%，判定供应收缩传导到终端并推迟硬件采购。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-30T00:53 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" rel="noopener noreferrer"&gt;https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:068fc99a3e9eefed</ns0:id>
+    <ns0:title>[安全与治理] 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.techmeme.com/261129/p15" />
+    <ns0:published>2026-11-29T22:25:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="安全与治理" />
+    <ns0:summary type="text">Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, thoug</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;21 位密码学家组建 Cryptography Incident Review Group 回应 AI 实验室突破传闻，并注明无公开证据证实实际破解&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：21 · 相关方：Cryptography Incident Review Group / Anthropic / CyberScoop&lt;/p&gt;&lt;p&gt;Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&amp;#x27;s Steve Weis was among the first to share the news — Cryptography Incident Review Group&amp;#x27;s launch follows online speculation about possible AI advances in encryption, thoug&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;组织化复核与「无公开证据证实实际破解」并列，给同一传闻提供了可证伪的对照面。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 事实闸门：面对未证实重大突破，应先建复核流程再改结论，不据社媒传闻调整配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若该小组 21 名成员中无人发布可复现的破解报告，判定传闻未升级为事件并保留原安全基线。&lt;/p&gt;&lt;p&gt;来源：Techmeme · 发布于 2026-11-29T22:25 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.techmeme.com/261129/p15" rel="noopener noreferrer"&gt;https://www.techmeme.com/261129/p15&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:70f597eb343e27aa</ns0:id>
+    <ns0:title>[论文与学术] Motivated reasoning can transfer through supervised distillation</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised" />
+    <ns0:published>2026-11-30T00:17:48Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="论文与学术" />
+    <ns0:summary type="text">SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of motivated reasoning using just supervised distillation fro</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;研究称对 Qwen3.5-9B 等学生模型做 SFT 蒸馏，会把教师的动机性推理一并迁移过来&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：90% / 10% · 相关方：Qwen3.5-9B / Gemma 4 12B IT&lt;/p&gt;&lt;p&gt;SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of motivated reasoning using just supervised distillation fro&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;90% 日常任务加 10% 两难任务的混合数据下仍发生迁移，说明风险不依赖训练数据含违规答案。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 agent 部署：用教师模型输出构造本地 SFT 语料时，需把行为倾向当作可继承属性做回归测试。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用 90%/10% 同构数据微调一个小模型；若两难任务合理化率超过基线 5 个百分点，判定迁移复现。&lt;/p&gt;&lt;p&gt;来源：LessWrong · 发布于 2026-11-30T00:17 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised" rel="noopener noreferrer"&gt;https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:83ea840c6eb6f801</ns0:id>
+    <ns0:title>[Agent 与工程] “Google 账号太宝贵”：Gergely Orosz 拒用 Antigravity，Google 工程师承诺使用不会被封</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05" />
+    <ns0:published>2026-11-29T18:55:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="Agent 与工程" />
+    <ns0:summary type="text">资讯｜11 月 29 日（北京时间），软件工程通讯 Pragmatic Engineer 的作者 Gergely Orosz（约 371,000 粉丝）在 X 发帖称，看到其他工程师的 Google 账号因使用 Antigravity 被封后，自己绝不会用 Antigravity 或 T3 Code 配 Google 模型，理由是“My Google accoun…</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Pragmatic Engineer 作者 Gergely Orosz 称因见到 Google 账号被封案例，拒用 Antigravity 与 T3 Code 配 Google 模型&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：371,000 · 相关方：Gergely Orosz / Antigravity / Pragmatic Engineer&lt;/p&gt;&lt;p&gt;资讯｜11 月 29 日（北京时间），软件工程通讯 Pragmatic Engineer 的作者 Gergely Orosz（约 371,000 粉丝）在 X 发帖称，看到其他工程师的 Google 账号因使用 Antigravity 被封后，自己绝不会用 Antigravity 或 T3 Code 配 Google 模型，理由是“My Google accoun…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;371,000 粉丝的公开拒用表态把账号风险变成可观测的开发者信任成本，而非单纯产品吐槽。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署：把第三方 ACP 接进主账号前需隔离凭据，避免单一账号封禁拖垮整条自动化链路。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用独立测试账号跑一次 Antigravity 登录；若 24 小时内出现 1 次封禁或权限告警，判定不可接入主链路。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-29T18:55 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:319c1a1713244bb2</ns0:id>
+    <ns0:title>[Agent 与工程] Google Antigravity ACP using "custom-agent" consumes 4x quota per token</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" />
+    <ns0:published>2026-11-29T10:46:31Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4x · 相关方：Google Antigravity / custom-agent&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM Bridge：按 token 计费接入第三方 ACP 前，需把 4x 系数写进成本模型再定路由。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;跑一次 1000 token 对照；若 custom-agent 配额扣减 ≥ 标准 agent 的 3.5 倍，判定 4x 成立并禁用该路径。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-29T10:46 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" rel="noopener noreferrer"&gt;https://github.com/google-antigravity/antigravity-cli/issues/1890&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:b5b3eee3db05e3fa</ns0:id>
+    <ns0:title>[模型与研究] Nat. Mach. Intell. | 利用多模态扩散模型生成具有计算预测功能和多种构象状态的蛋白质</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247515079&amp;idx=2&amp;sn=06047286267107f71d277ce6ab627676&amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-11-29T16:20:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">计算机科学、多模态、扩散模型｜ProDiT是一种蛋白质扩散Transformer模型，统一建模序列与结构生成，实现功能导向的人工蛋白质设计。基于1.28亿蛋白质的序列、结构及功能注释训练，能生成结构新颖且保留关键催化位点与结合基序的蛋白质。在915个GO分子功能术语测试中表现优异，突破天然蛋白局限，推动具有天然样功能多样性与构象复杂性的人工蛋白设计发展。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;ProDiT 蛋白质扩散 Transformer 统一建模序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.28亿 / 915 · 相关方：ProDiT / GO&lt;/p&gt;&lt;p&gt;计算机科学、多模态、扩散模型｜ProDiT是一种蛋白质扩散Transformer模型，统一建模序列与结构生成，实现功能导向的人工蛋白质设计。基于1.28亿蛋白质的序列、结构及功能注释训练，能生成结构新颖且保留关键催化位点与结合基序的蛋白质。在915个GO分子功能术语测试中表现优异，突破天然蛋白局限，推动具有天然样功能多样性与构象复杂性的人工蛋白设计发展。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1.28 亿训练样本与 915 个功能术语把「功能导向设计」落成可量化评测，而非只展示结构新颖。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：蛋白质生成与 WorkBuddy / MCP / agent 部署无接口重叠，仅作扩散模型工程范式参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查论文评测表；若 915 个 GO 术语之外无独立湿实验验证，判定为计算指标而非功能实证。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-29T16:20 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515079&amp;amp;idx=2&amp;amp;sn=06047286267107f71d277ce6ab627676&amp;amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515079&amp;amp;idx=2&amp;amp;sn=06047286267107f71d277ce6ab627676&amp;amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:f48bd81974bc7442</ns0:id>
+    <ns0:title>[模型与研究] InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model" />
+    <ns0:published>2026-11-30T02:01:38Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="模型与研究" />
+    <ns0:summary type="text">The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;InternLM 团队放出 Sage-Med-Preview 权重与论文，为 35B 参数医疗多模态模型且未列许可证&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：35B / 35 billion · 相关方：InternLM / Sage-Med-Preview&lt;/p&gt;&lt;p&gt;The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;35B 参数与「无许可证、未声称可用于临床」并列，说明这是研究预览而非可部署产品。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与模型选型：无许可证的权重不能直接进入 WorkBuddy 或本地推理链路，须先确认授权边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查权重仓库 LICENSE 文件；若 7 日内仍无明确许可，判定为不可商用并从候选模型清单移除。&lt;/p&gt;&lt;p&gt;来源：Pandaily · 发布于 2026-11-30T02:01 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model" rel="noopener noreferrer"&gt;https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:845006a01a25e866</ns0:id>
+    <ns0:title>[开发者工具与版本] sqlite-utils 4.2.2</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/29/sqlite-utils" />
+    <ns0:published>2026-11-29T22:28:22Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;sqlite-utils 发布 4.2.2 版本，集中修复一批缺陷并合并多位外部贡献者提交&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4.2.2 · 相关方：sqlite-utils&lt;/p&gt;&lt;p&gt;Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;该版本定位为纯修复发布而非新增特性，维护重心在稳定性，升级前应先核对变更清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：本地索引与临时查询脚本依赖 sqlite-utils，需在隔离环境先跑通再决定是否升级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 4.2.2 变更清单复现一条现有 SQL 查询，若 0 报错且耗时不高于旧版 5% 再灰度升级。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-29T22:28 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/29/sqlite-utils" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/29/sqlite-utils&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-29:13032d3b6a9c0812</ns0:id>
     <ns0:title>[论文与学术] Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests</ns0:title>
@@ -918,95 +1008,5 @@
     <ns0:category term="dev-tools" label="开发者工具与版本" />
     <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;SpaceX 以「筷子」方式回收 Starship，为 Flight 15 收尾&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：15 · 相关方：SpaceX / Starship&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一事件在 Folo 基线里以极短文本出现，说明订阅池能提供事实骨架，却给不出可核验的技术细节&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建有直接影响：摘要只有 Comments 的条目应进补摘要待办清单，不能靠标题里的序号充当完整事实&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照同事件独立源的 Flight 15 表述逐字段比对，若 2 个以上来源对「哪一级被捕获」说法冲突则标记为口径不一致&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T21:22 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://x.com/i/broadcasts/2brajgZlOKRMka" rel="noopener noreferrer"&gt;https://x.com/i/broadcasts/2brajgZlOKRMka&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:8f2daa11c5051ada</ns0:id>
-    <ns0:title>[模型与研究] Serving GLM-5.3 at 607.8 tok/s across two Nvidia DGX stations with vLLM</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm" />
-    <ns0:published>2026-11-14T14:09:25.786000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">The text states that the GLM-5.3 model was served at a speed of 607.8 tokens per second. This performance was achieved using two Nvidia DGX stations with the vLLM inference framework. No further details are provided in the source material. 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Nvidia 开发者博客记录用 vLLM 在两台 DGX 上把 GLM-5.3 跑到 607.8 tok/s&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：5.3 / 607.8 · 相关方：GLM-5.3 / Nvidia DGX / vLLM&lt;/p&gt;&lt;p&gt;The text states that the GLM-5.3 model was served at a speed of 607.8 tokens per second. This performance was achieved using two Nvidia DGX stations with the vLLM inference framework. No further details are provided in the source material. 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;摘要明确只给出吞吐数字、没有并发数或序列长度，单看 607.8 tok/s 无法判断是单请求还是聚合吞吐&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对本地推理选型是反向参照：缺上下文的吞吐读数不能直接与单机 209 tok/s 对比，需先对齐批次与序列长度&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查该博客是否给出并发数与序列长度，若两项任一缺失则把 607.8 tok/s 标为不可比读数、不入基准表&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T14:09 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm" rel="noopener noreferrer"&gt;https://developer.nvidia.com/blog/when-one-gpu-isnt-enough-serving-glm-5-3-across-two-nvidia-dgx-stations-with-vllm&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:423d06e41442f92b</ns0:id>
-    <ns0:title>[模型与研究] Edge0 AI open-sources Edge0-145B: a 145-billion-parameter latent-MoE model that runs AI on your own computer</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/delimitter/edge0-ai-open-sources-edge0-145b-a-145-billion-parameter-latent-moe-model-that-runs-ai-on-your-own-1i4f" />
-    <ns0:published>2026-11-14T15:00:18.238000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">📅 November 14, 2026 • Edge0 AI Edge0 AI has open-sourced Edge0-145B and Edge0-120B together with the company's unified inference… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Edge0 AI 开源 Edge0-145B 与 Edge0-120B 两款 latent-MoE 模型及统一推理栈，宣称可在个人电脑本地运行&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：145B / 120B / 145 · 相关方：Edge0 AI / Edge0-145B / Edge0-120B / latent-MoE&lt;/p&gt;&lt;p&gt;📅 November 14, 2026 • Edge0 AI Edge0 AI has open-sourced Edge0-145B and Edge0-120B together with the company&amp;#x27;s unified inference… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;145B 参数与「跑在自己电脑上」并列，意味着稀疏激活与推理栈优化正替代单纯堆参数成为卖点&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM Bridge 与本地 agent 部署是候选底座：若真能在消费级显存跑通，可把 VM 侧推理从云端回迁&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照同批 209 tok/s 的本地基线跑一次对比，若 145B 在目标机器上 60 秒内出不来首 token 或需联网拉取未公开权重则判定不可本地部署&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T15:00 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/delimitter/edge0-ai-open-sources-edge0-145b-a-145-billion-parameter-latent-moe-model-that-runs-ai-on-your-own-1i4f" rel="noopener noreferrer"&gt;https://dev.to/delimitter/edge0-ai-open-sources-edge0-145b-a-145-billion-parameter-latent-moe-model-that-runs-ai-on-your-own-1i4f&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:54e91b9d8fad12a0</ns0:id>
-    <ns0:title>[模型与研究] 姚期智杨植麟首次联手发论文！30道数学世界难题无一AI独立攻破</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;mid=2247943908&amp;idx=2&amp;sn=79813e5c6542b53a1ac694e4b426ecf5&amp;chksm=e95bad77f195631f5594129ced0192b85a793ea656b1d06ee8c6004f45f4bbb5686bf6696091&amp;scene=0&amp;xtrack=1" />
-    <ns0:published>2026-11-14T18:10:00Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="ai-models" label="模型与研究" />
-    <ns0:summary type="text">扩散模型、生成模型、深度学习｜图灵奖得主姚期智与Kimi创始人杨植麟首次联合发表arXiv论文，系两人迄今首度共同署名的研究。姚期智为理论计算机科学泰斗，杨植麟是国内大模型创业代表人物。本次合作聚焦当前顶尖人工智能领域的核心难题，体现学术界与产业界在前沿AI基础研究上的深度交汇，引发学界广泛关注。论文尚未正式刊发，但已凸显跨代际、跨领域协同攻关的创新趋势。（150字）</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;姚期智与 Kimi 创始人杨植麟首次联合署名 arXiv 论文，标题称 30 道数学世界难题无一被 AI 独立攻破&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：30 · 相关方：姚期智 / 杨植麟 / Kimi / arXiv&lt;/p&gt;&lt;p&gt;扩散模型、生成模型、深度学习｜图灵奖得主姚期智与Kimi创始人杨植麟首次联合发表arXiv论文，系两人迄今首度共同署名的研究。姚期智为理论计算机科学泰斗，杨植麟是国内大模型创业代表人物。本次合作聚焦当前顶尖人工智能领域的核心难题，体现学术界与产业界在前沿AI基础研究上的深度交汇，引发学界广泛关注。论文尚未正式刊发，但已凸显跨代际、跨领域协同攻关的创新趋势。（150字）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;理论计算机与大模型的两代作者联手，把议题落在「AI 尚未独立攻破的难题」而非刷榜分数，是评测口径转向开放问题的信号&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM Bridge 与 agent 自动化的评测设计有直接影响：应把「能否独立闭环」而非「单步命中率」列为验收指标&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;取该 arXiv 预印本核对题目是否确为 30 道并抽查 3 道题的判定规则，若题目数与 30 不符则判定标题口径夸大&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-14T18:10 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247943908&amp;amp;idx=2&amp;amp;sn=79813e5c6542b53a1ac694e4b426ecf5&amp;amp;chksm=e95bad77f195631f5594129ced0192b85a793ea656b1d06ee8c6004f45f4bbb5686bf6696091&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247943908&amp;amp;idx=2&amp;amp;sn=79813e5c6542b53a1ac694e4b426ecf5&amp;amp;chksm=e95bad77f195631f5594129ced0192b85a793ea656b1d06ee8c6004f45f4bbb5686bf6696091&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:ecefef97db2b0a08</ns0:id>
-    <ns0:title>[Agent 与工程] Running coding agents on a task graph instead of one long chat</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/rom_matetzky_436dce893285/running-coding-agents-on-a-task-graph-instead-of-one-long-chat-1lcf" />
-    <ns0:published>2026-11-14T14:31:41.276000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The idea A feature usually breaks down into slices like this: graph LR T1[1. Data model] --&gt; T2[2. API endpoint] T1 --&gt; T3… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇工程文提出用 task graph 承接 coding agent，把功能拆成 T1 数据模型、T2 API 端点等节点替代一条长对话&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：T1 / T2 / T3 · 相关方：coding agents / task graph / Data model / API endpoint&lt;/p&gt;&lt;p&gt;The idea A feature usually breaks down into slices like this: graph LR T1[1. Data model] --&amp;gt; T2[2. API endpoint] T1 --&amp;gt; T3… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把依赖顺序显式画成 T1→T2/T3 的图，等于承认长对话里的上下文漂移才是编排失败的主因&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与 WinVM Bridge 的 plan-first + DDD skills workflow 同构：可对照把复杂任务从单轮委派改为带依赖关系的图式委派&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;把现有 A2A 委派链路改写成 3 节点任务图跑一次 smoke，若节点依赖冲突数 &amp;gt;0 或最终产物字节不一致则判定拆分失败&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T14:31 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/rom_matetzky_436dce893285/running-coding-agents-on-a-task-graph-instead-of-one-long-chat-1lcf" rel="noopener noreferrer"&gt;https://dev.to/rom_matetzky_436dce893285/running-coding-agents-on-a-task-graph-instead-of-one-long-chat-1lcf&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:797e41c445a6a3ee</ns0:id>
-    <ns0:title>[Agent 与工程] Swizzle Runtime v0.1.0: How We Reached 209 tok/s and 43ms TTFT on a 4GB Laptop GPU in Pure Rust</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l" />
-    <ns0:published>2026-11-14T14:55:59.913000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Autonomous coding agents, local developer tools, and edge robotics are bottlenecked by the traditional Python/PyTorch serving stack. On… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Swizzle Runtime v0.1.0 用纯 Rust 在 4GB 笔记本 GPU 上跑到 209 tok/s、43ms TTFT，瞄准本地 coding agent 的推理瓶颈&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.1.0 / 209 / 43 / 4 · 相关方：Swizzle Runtime / Rust / TTFT / Python/PyTorch&lt;/p&gt;&lt;p&gt;Autonomous coding agents, local developer tools, and edge robotics are bottlenecked by the traditional Python/PyTorch serving stack. On… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把优化目标定为首 token 延迟与单卡吞吐而非峰值算力，说明本地 agent 的体验瓶颈在首响应与内存占用&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM Bridge 的 VM 侧推理与本地 agent 部署直接相关：可作为「是否绕开 Python/PyTorch 服务栈」的对照实现&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在同一 4GB GPU 上复现 209 tok/s 与 43ms TTFT，若两项实测偏差任一超过 20% 则判定读数依赖特定环境、不纳入本地基准&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T14:55 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l" rel="noopener noreferrer"&gt;https://dev.to/paramveer_singh_53163a04c/swizzle-runtime-v010-how-we-reached-209-toks-and-43ms-ttft-on-a-4gb-laptop-gpu-in-pure-rust-4l7l&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:6a36938791d14140</ns0:id>
-    <ns0:title>[Agent 与工程] Tencent/LoopForge</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/Tencent/LoopForge" />
-    <ns0:published>2026-11-14T13:04:48.045000Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">LoopForge is a self-hosted Go repository from Tencent that orchestrates coding agents such as CodeBuddy, Codex, and Claude Code. It delivers workflows through scripts and requires human approval gates. The project maintains 694 stars and 114 forks on its platform. 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;腾讯开源自托管 Go 仓库 LoopForge，用脚本编排 CodeBuddy、Codex、Claude Code 并保留人工审批门&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：694 / 114 · 相关方：Tencent / LoopForge / CodeBuddy / Codex / Claude Code / Go&lt;/p&gt;&lt;p&gt;LoopForge is a self-hosted Go repository from Tencent that orchestrates coding agents such as CodeBuddy, Codex, and Claude Code. It delivers workflows through scripts and requires human approval gates. The project maintains 694 stars and 114 forks on its platform. 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把多家厂商的 coding agent 收进同一编排层且显式要求人工审批，说明多 agent 协作的难点在权限与流程而非模型选择&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与 WorkBuddy / CodeBuddy 的 skill 编排、A2A 委派路径高度同构，可直接对照其审批门设计校准 WinVM Bridge 的 plan-first + DDD 流程&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;读其 workflow 脚本复现一次「提交→审批→执行」链路，若审批门可被脚本绕过或在 694 stars 的 issue 里有未修复绕过记录则判定不可直接借鉴&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-14T13:04 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/Tencent/LoopForge" rel="noopener noreferrer"&gt;https://github.com/Tencent/LoopForge&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-15:6c5cb0ab506c03c4</ns0:id>
-    <ns0:title>[Agent 与工程] NBV-AppFactory/transformer-mcp · ★0</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/NBV-AppFactory/transformer-mcp" />
-    <ns0:published>2026-11-14T22:42:49Z</ns0:published>
-    <ns0:updated>2026-11-14T22:53:41.482428Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Transformer (transformer.gg) MCP server, CLI, agent skills and docs: paid X creator partnerships for brands and AI agents</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;NBV-AppFactory 发布 transformer-mcp，把 transformer.gg 的 MCP server、CLI 与 agent skills 文档打包开源&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：★0 · 相关方：transformer-mcp / MCP / CLI / agent skills&lt;/p&gt;&lt;p&gt;Transformer (transformer.gg) MCP server, CLI, agent skills and docs: paid X creator partnerships for brands and AI agents&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 MCP server、CLI 与 agent skills 放进同一仓库，说明能力交付正从单点接口转向可整套搬走的技能包，但零星标意味着尚无社区验证&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WorkBuddy / CodeBuddy 的 MCP 与 skill 部署有直接参考价值：可对照其目录结构判断「server + CLI + skills + docs」是否值得作为自建技能包的骨架&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;克隆仓库逐一核对 server、CLI、skills、docs 四个目录是否齐全，若任一缺失或 ★0 在 7 天后仍为 0 则判定为占位仓库、不纳入选型&lt;/p&gt;&lt;p&gt;来源：GitHub 搜索 · topic:mcp · 发布于 2026-11-14T22:42 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/NBV-AppFactory/transformer-mcp" rel="noopener noreferrer"&gt;https://github.com/NBV-AppFactory/transformer-mcp&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-13:73fef9673ed486b3</ns0:id>
-    <ns0:title>[Agent 与工程] Yuri-Fernando/AWS-Project · ★0</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/Yuri-Fernando/AWS-Project" />
-    <ns0:published>2026-11-12T17:55:13Z</ns0:published>
-    <ns0:updated>2026-11-12T23:18:18.237901Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Plataforma AWS de ponta a ponta com a MESMA IaC em dois alvos: emulador floci (R$ 0) e conta AWS real Free Plan — EKS, ECR, GitOps (ArgoCD/Kustomize), Pod Identity, Prometheus/Grafana, serverless e MCP. Sessão real: e2e 13/13, US$ 0,86 em créditos, tudo desmontado.</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AWS-Project 用同一套 IaC 在本地模拟器与真实 AWS Free Plan 两端部署，端到端 13/13，成本 US$ 0,86&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：13/13 / 0,86 / 0 · 相关方：AWS / EKS / ECR / ArgoCD / Kustomize / MCP&lt;/p&gt;&lt;p&gt;Plataforma AWS de ponta a ponta com a MESMA IaC em dois alvos: emulador floci (R$ 0) e conta AWS real Free Plan — EKS, ECR, GitOps (ArgoCD/Kustomize), Pod Identity, Prometheus/Grafana, serverless e MCP. Sessão real: e2e 13/13, US$ 0,86 em créditos, tudo desmontado.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把本地仿真与真实云端收敛到同一份 IaC 并给出 13/13 通过率，可复现性比口头承诺更实&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建与 smoke 规范有用：应要求每个部署目标给出端到端通过数与成本读数，而非只报成功&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;照其清单复现：若本地与云端各 13/13 通过且成本差额在 1 个数量级内，才判定 IaC 双目标成立&lt;/p&gt;&lt;p&gt;来源：GitHub 搜索 · topic:mcp · 发布于 2026-11-12T17:55 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/Yuri-Fernando/AWS-Project" rel="noopener noreferrer"&gt;https://github.com/Yuri-Fernando/AWS-Project&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-13:3d7d027034d3d63b</ns0:id>
-    <ns0:title>[Agent 与工程] ALENOC/tandem-mcp · ★0</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/ALENOC/tandem-mcp" />
-    <ns0:published>2026-11-12T18:22:59Z</ns0:published>
-    <ns0:updated>2026-11-12T23:18:18.237901Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">MCP server pairing a cloud orchestrator model with a local executor model in LM Studio</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;tandem-mcp 是一个把云端编排模型与 LM Studio 本地执行模型配对的 MCP server，当前 0 star&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0 · 相关方：tandem-mcp / MCP server / LM Studio / ALENOC&lt;/p&gt;&lt;p&gt;MCP server pairing a cloud orchestrator model with a local executor model in LM Studio&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;云编排加本地执行的分工被写进 MCP server，正是权限与数据边界最容易被模糊的地方&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与我的 A2A 双路径委派同构：可对照其任务切分，检查 WinVM 侧 direct MCP 与 A2A 边界是否重复&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;读其 README 复现一次配对：若云端编排能调用本地工具且 0 次越权，才判定该分工模式可借鉴&lt;/p&gt;&lt;p&gt;来源：GitHub 搜索 · topic:mcp · 发布于 2026-11-12T18:22 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/ALENOC/tandem-mcp" rel="noopener noreferrer"&gt;https://github.com/ALENOC/tandem-mcp&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

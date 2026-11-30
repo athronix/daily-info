@@ -5,10 +5,80 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:857bee03566e0330</ns0:id>
+    <ns0:title>[市场与投资] 两市融资余额增加85.2亿元</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091547043297925" />
+    <ns0:published>2026-11-30T00:56:53Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，截至11月27日，上交所融资余额报11061.88亿元，较前一交易日增加51.17亿元；深交所融资余额报10009.24亿元，较前一交易日增加34.03亿元；两市合计21071.12亿元，较前一交易日增加85.2亿元。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;上交所融资余额 11061.88 亿元、深交所 10009.24 亿元，两市合计 21071.12 亿元、日增 85.2 亿元&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：85.2亿元 / 11061.88亿元 / 10009.24亿元 / 21071.12亿元 / 51.17亿元 · 相关方：上交所 / 深交所&lt;/p&gt;&lt;p&gt;36氪获悉，截至11月27日，上交所融资余额报11061.88亿元，较前一交易日增加51.17亿元；深交所融资余额报10009.24亿元，较前一交易日增加34.03亿元；两市合计21071.12亿元，较前一交易日增加85.2亿元。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两所余额相加恰为 21071.12 亿元、两笔增量相加为 85.2 亿元，数字自洽可逐项复算。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属公开市场杠杆数据，不改变本地脚本或 agent 链路，仅作为可自洽校验的数据样例留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;复算 51.17 加 34.03 与 11061.88 加 10009.24；若任一差值超过 0.01 亿元，判定数据源口径有差异。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T00:56 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091547043297925" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091547043297925&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:d9bc882c1b6ed862</ns0:id>
+    <ns0:title>[市场与投资] 恒指开盘涨0.5%，恒生科技指数涨1.14%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091572239350402" />
+    <ns0:published>2026-11-30T01:22:30Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，恒指开盘涨0.5%，恒生科技指数涨1.14%；半导体、硬件设备板块领涨，中际旭创涨超5%，兆易创新涨超4%；石油石化板块下挫，中国石油股份跌超1%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;恒指开盘涨 0.5%、恒生科技指数涨 1.14%，半导体与硬件设备板块领涨&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.5% / 1.14% · 相关方：恒生科技指数 / 中际旭创&lt;/p&gt;&lt;p&gt;36氪获悉，恒指开盘涨0.5%，恒生科技指数涨1.14%；半导体、硬件设备板块领涨，中际旭创涨超5%，兆易创新涨超4%；石油石化板块下挫，中国石油股份跌超1%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1.14% 与 0.5% 的差值给出科技板块相对大盘的开盘强弱，可直接核对。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：港股开盘数据不改变本地 agent 与数据基建的实现路径，仅作公开市场数据留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若科技指数与大盘涨幅差回落至 0 或转负，判定板块分化消失，不再单列该信号。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:22 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091572239350402" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091572239350402&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:8cd475ae4e15c59a</ns0:id>
+    <ns0:title>[市场与投资] A股三大指数开盘涨跌不一，华为鸿蒙概念走强</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091577388497540" />
+    <ns0:published>2026-11-30T01:27:45Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，A股三大指数开盘涨跌不一，沪指低开0.16%，深成指高开0.36%，创业板指低开0.06%；先进封装、华为鸿蒙、CPO概念领涨，金海通、拓维信息涨停，意华股份涨超8%；冰雪旅游、AI短剧、水产股跌幅居前，果麦文化跌超6%，龙江交通、中水渔业跌超4%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;A 股三大指数开盘涨跌不一，沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.16% / 0.36% / 0.06% · 相关方：华为鸿蒙 / 创业板指&lt;/p&gt;&lt;p&gt;36氪获悉，A股三大指数开盘涨跌不一，沪指低开0.16%，深成指高开0.36%，创业板指低开0.06%；先进封装、华为鸿蒙、CPO概念领涨，金海通、拓维信息涨停，意华股份涨超8%；冰雪旅游、AI短剧、水产股跌幅居前，果麦文化跌超6%，龙江交通、中水渔业跌超4%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;三指数开盘方向不一致，0.36% 的高开与 0.16%、0.06% 的低开构成当日分歧的量化起点。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：盘中行情不含与 MCP / skill / automation 相关的工程信号，仅作公开数据陈述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;以 0.36% 为观察上界；若收盘涨跌幅绝对值未超过该值，判定开盘分歧未演化成趋势。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:27 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091577388497540" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091577388497540&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:ba109c2223403a8f</ns0:id>
+    <ns0:title>[市场与投资] 央行今日开展10835亿元隔夜逆回购操作</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091579421260168" />
+    <ns0:published>2026-11-30T01:29:49Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;中国人民银行以固定利率、数量招标开展 10835 亿元隔夜逆回购，操作利率 1.25%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：10835亿元 / 1.25% · 相关方：中国人民银行&lt;/p&gt;&lt;p&gt;36氪获悉，2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;10835 亿元规模与「全额满足一级交易商需求」并列，说明是流动性投放而非价格信号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：货币市场操作不触及本地数据基建或 agent 运行环境，仅在宏观数据概览中留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;记录 1.25% 为基线；若下一期同期限操作利率上浮超过 10 个基点，判定流动性条件收紧。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:29 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091579421260168" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091579421260168&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:5e5300617ab45a56</ns0:id>
+    <ns0:title>[市场与投资] 国家统计局：11月制造业采购经理指数为49.4%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091581358782856" />
+    <ns0:published>2026-11-30T01:31:47Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，据国家统计局，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;国家统计局公布 11 月制造业采购经理指数（PMI）为 49.4%，比上月上升 0.1 个百分点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：49.4% / 0.1 · 相关方：国家统计局 / PMI&lt;/p&gt;&lt;p&gt;36氪获悉，据国家统计局，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;49.4% 的绝对水平与 0.1 个百分点的环比升幅方向相反，需分辨水平与边际变化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：宏观景气读数不改变本地工程排期，仅在数据概览里作为背景指标留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;下月若 PMI 仍低于 49.4% 或升幅回落到 0，判定边际改善中断并停止引用该趋势。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:31 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091581358782856" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091581358782856&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:eb321f7091c4bdc5</ns0:id>
+    <ns0:title>[市场与投资] 花旗因增长疲软下调泰国股指2027年目标点位</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091551778994569" />
+    <ns0:published>2026-11-30T01:01:42Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="市场与投资" />
+    <ns0:summary type="text">花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。由 Kaseedit Choonnawat 领导的分析师团队在一份策略报告中写道：“人工智能（AI）和数据中心建设可能会在电力、电网基础设施、房地产、通信连接以及电气设备等领域创造投资机会。”报告还指出，消费者信心疲软也对市场造成了拖累。潜在受益者包括那些能够在合适地点提供可靠、低碳电力的公司。花旗建议超配银行、商业、电信、公用事业与可再生能源、医疗保健，以及酒店与休闲板块。（新浪财经）</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;花旗集团将泰国基准股指目标点位从 1676 点下调至 1650 点，理由为公共与家庭债务高企&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1676 / 1650 · 相关方：花旗集团 / Kaseedit Choonnawat&lt;/p&gt;&lt;p&gt;花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。由 Kaseedit Choonnawat 领导的分析师团队在一份策略报告中写道：“人工智能（AI）和数据中心建设可能会在电力、电网基础设施、房地产、通信连接以及电气设备等领域创造投资机会。”报告还指出，消费者信心疲软也对市场造成了拖累。潜在受益者包括那些能够在合适地点提供可靠、低碳电力的公司。花旗建议超配银行、商业、电信、公用事业与可再生能源、医疗保健，以及酒店与休闲板块。（新浪财经）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;目标点位下调把债务约束摆到 AI 与数据中心投资叙事之前，两个数字可直接对比幅度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属公开市场指数预测，与 WorkBuddy / MCP / agent 部署无工程接口，仅作宏观流动性背景。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;记录 1676 到 1650 的下调幅度；若出现 1650 点以下实际收盘，再判定预测被市场提前兑现。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:01 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091551778994569" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091551778994569&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:15c7ec9e5bb64ab5</ns0:id>
+    <ns0:title>[产业与资本] 韩国决定扩容股市稳定基金应对市场波动</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091613600643456" />
+    <ns0:published>2026-11-30T02:04:35Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">韩国金融委员会声明称，韩国金融业界官员同意进一步扩大股市稳定基金，以更好应对加剧的市场波动。由韩国开发银行和行业协会牵头，各金融机构将敲定扩容方案，政府拟配合相关诉求，包括可能调整监管规则。基金投资管理委员会已于11月29日同意启动资金募集，参与的金融机构自11月30日开始出资。现有股市稳定基金2020年设立，规模为10.76万亿韩元。官员认为，此后股市规模大幅扩张，需要追加资金。市场波动加剧之际，券商将加强对融资融券以及未结算交易的监测与风险管理。（新浪财经）</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;韩国金融委员会同意进一步扩大股市稳定基金，现有规模 10.76 万亿韩元&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：10.76万亿韩元 · 相关方：韩国金融委员会 / 韩国开发银行&lt;/p&gt;&lt;p&gt;韩国金融委员会声明称，韩国金融业界官员同意进一步扩大股市稳定基金，以更好应对加剧的市场波动。由韩国开发银行和行业协会牵头，各金融机构将敲定扩容方案，政府拟配合相关诉求，包括可能调整监管规则。基金投资管理委员会已于11月29日同意启动资金募集，参与的金融机构自11月30日开始出资。现有股市稳定基金2020年设立，规模为10.76万亿韩元。官员认为，此后股市规模大幅扩张，需要追加资金。市场波动加剧之际，券商将加强对融资融券以及未结算交易的监测与风险管理。（新浪财经）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;扩容理由是市场规模扩张后旧额度不足，10.76 万亿韩元成为衡量追加幅度的基准线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属境外市场稳定机制调整，不影响本地 agent 与数据基建链路，仅作波动率背景参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;以 10.76 万亿韩元为基线；若官方新规模低于 1.2 倍基线，判定为象征性扩容而非实质加码。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T02:04 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091613600643456" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091613600643456&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-29:c0d9d4c1507c4d84</ns0:id>
     <ns0:title>[产业与资本] China Telecom Open-Sources Xing4.1-Preview, a 285B MoE Trained on Ascend 910C</ns0:title>

@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-28T22:53:30.489878Z",
+  "generated_at": "2026-11-30T02:23:08.607527Z",
   "dates": [
+    {
+      "date": "2026-11-30",
+      "headline": "今日只收可核验读数：版本、参数量、配额倍数与资金规模都有原文出处，而账号信任与部署许可正成为 agent 落地的显性约束",
+      "lead": "今日入选簇里，只有带实质读数的条目进入日报：sqlite-utils 4.2.2 是一次纯修复发布，InternLM 放出 35B 医疗模型权重却未列许可证，Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额。数字越具体，边界越清楚——参数规模不等于可部署，配额与账号风险正成为 agent 接入主链路前的硬约束。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 127,
+        "sources_total": 185,
+        "total_items": 485,
+        "clusters": 481,
+        "selected": 40,
+        "published_items": 17,
+        "seven_element_pass": 17,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 17,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 9
+      },
+      "section_count": 7,
+      "item_count": 17,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 9
+    },
     {
       "date": "2026-11-29",
       "headline": "49,963 台 MCP server 实测只有 28,308 台能跑，10,000mAh 与 285B 都带单位，而日期年份与型号尾数留在门禁之外",

@@ -1,0 +1,492 @@
+{
+  "date": "2026-11-30",
+  "headline": "今日只收可核验读数：版本、参数量、配额倍数与资金规模都有原文出处，而账号信任与部署许可正成为 agent 落地的显性约束",
+  "lead": "今日入选簇里，只有带实质读数的条目进入日报：sqlite-utils 4.2.2 是一次纯修复发布，InternLM 放出 35B 医疗模型权重却未列许可证，Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额。数字越具体，边界越清楚——参数规模不等于可部署，配额与账号风险正成为 agent 接入主链路前的硬约束。",
+  "themes": [
+    {
+      "title": "工具越强，账号与配额越像瓶颈",
+      "why": "Antigravity 同时出现 4x 配额消耗的 issue 与 371,000 粉丝作者的公开拒用，叠加 sqlite-utils 纯修复版本，说明接入门槛正从功能转向成本与信任。",
+      "cluster_ids": [
+        "319c1a1713244bb2",
+        "83ea840c6eb6f801",
+        "845006a01a25e866"
+      ]
+    },
+    {
+      "title": "同一个数字，读法可以是相反的",
+      "why": "PMI 49.4% 与 0.1 的环比升幅方向相反，恒指 0.5% 与科技指数 1.14% 形成分化，花旗把 1676 下调至 1650 却仍列出 AI 与数据中心机会。",
+      "cluster_ids": [
+        "5e5300617ab45a56",
+        "d9bc882c1b6ed862",
+        "eb321f7091c4bdc5"
+      ]
+    },
+    {
+      "title": "可自洽的数字才值得进日报",
+      "why": "两市融资余额 21071.12 亿元与 85.2 亿元增量可逐项复算，机器人集团 13.85 亿元与 17% 可互校，300k/21k/61k 给出可核对的规模结构。",
+      "cluster_ids": [
+        "857bee03566e0330",
+        "e4e9826dd4629a51",
+        "e37fd6613b9cf47d"
+      ]
+    },
+    {
+      "title": "规模上去了，可用性没跟上",
+      "why": "35B 医疗模型权重无许可证且未声称可用于临床，ProDiT 的 1.28 亿样本与 915 个术语仍是计算指标，Nvidia 再削减 20-30% 供应则约束硬件可得性。",
+      "cluster_ids": [
+        "f48bd81974bc7442",
+        "b5b3eee3db05e3fa",
+        "bff1c51cc215b858"
+      ]
+    },
+    {
+      "title": "传闻越热，越需要复核流程",
+      "why": "21 位密码学家组建复核组且注明无公开证据证实破解，动机性推理研究用 90%/10% 数据做可复现验证，Antigravity 的 4x 报告则只能标 unverified。",
+      "cluster_ids": [
+        "068fc99a3e9eefed",
+        "70f597eb343e27aa",
+        "319c1a1713244bb2"
+      ]
+    },
+    {
+      "title": "流动性投放与市场监管同时加码",
+      "why": "10835 亿元逆回购全额满足需求，韩国以 10.76 万亿韩元为基线扩容稳定基金，两市融资余额日增 85.2 亿元，三条读数分别对应投放、稳市与杠杆。",
+      "cluster_ids": [
+        "ba109c2223403a8f",
+        "15c7ec9e5bb64ab5",
+        "857bee03566e0330"
+      ]
+    },
+    {
+      "title": "桌面与模型都在向自研收拢",
+      "why": "rediwm 自研 compositor 与 GUI toolkit 并公开 300k 行实现，sqlite-utils 以纯修复版本维持自维护节奏，ProDiT 把序列与结构生成统一进自研扩散模型。",
+      "cluster_ids": [
+        "e37fd6613b9cf47d",
+        "845006a01a25e866",
+        "b5b3eee3db05e3fa"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "845006a01a25e866",
+          "fact_anchor": "sqlite-utils 发布 4.2.2 版本，集中修复一批缺陷并合并多位外部贡献者提交",
+          "numbers": [
+            "4.2.2"
+          ],
+          "entities": [
+            "sqlite-utils"
+          ],
+          "evidence_urls": [
+            "https://simonwillison.net/2026/Nov/29/sqlite-utils"
+          ],
+          "why_matters": "该版本定位为纯修复发布而非新增特性，维护重心在稳定性，升级前应先核对变更清单。",
+          "impact": "锚定数据基建：本地索引与临时查询脚本依赖 sqlite-utils，需在隔离环境先跑通再决定是否升级。",
+          "next_action": "对照 4.2.2 变更清单复现一条现有 SQL 查询，若 0 报错且耗时不高于旧版 5% 再灰度升级。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "e37fd6613b9cf47d",
+          "fact_anchor": "rediwm 公开自带 compositor 与 GUI toolkit 的桌面环境，含 300k 行 Zig、21k 行 C、61k 行 Python",
+          "numbers": [
+            "300k",
+            "21k",
+            "61k"
+          ],
+          "entities": [
+            "Zig",
+            "rediwm"
+          ],
+          "evidence_urls": [
+            "https://github.com/oxydizer/rediwm"
+          ],
+          "why_matters": "300k 行主实现、21k 行支撑层与 61k 行测试构成可逐项核对的三层规模结构。",
+          "impact": "锚定 WinVM：自研 compositor 与 toolkit 是桌面级 Agent 操作 VM 的候选底座，先评估其输入注入接口。",
+          "next_action": "在 VM 内编译 rediwm，若 300k 行主实现能启动并完成 1 次窗口切换，判定具备 GUI 接入条件。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "f48bd81974bc7442",
+          "fact_anchor": "InternLM 团队放出 Sage-Med-Preview 权重与论文，为 35B 参数医疗多模态模型且未列许可证",
+          "numbers": [
+            "35B",
+            "35 billion"
+          ],
+          "entities": [
+            "InternLM",
+            "Sage-Med-Preview"
+          ],
+          "evidence_urls": [
+            "https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model"
+          ],
+          "why_matters": "35B 参数与「无许可证、未声称可用于临床」并列，说明这是研究预览而非可部署产品。",
+          "impact": "锚定 skill 与模型选型：无许可证的权重不能直接进入 WorkBuddy 或本地推理链路，须先确认授权边界。",
+          "next_action": "查权重仓库 LICENSE 文件；若 7 日内仍无明确许可，判定为不可商用并从候选模型清单移除。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "b5b3eee3db05e3fa",
+          "fact_anchor": "ProDiT 蛋白质扩散 Transformer 统一建模序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异",
+          "numbers": [
+            "1.28亿",
+            "915"
+          ],
+          "entities": [
+            "ProDiT",
+            "GO"
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247515079&idx=2&sn=06047286267107f71d277ce6ab627676&chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&scene=0&xtrack=1"
+          ],
+          "why_matters": "1.28 亿训练样本与 915 个功能术语把「功能导向设计」落成可量化评测，而非只展示结构新颖。",
+          "impact": "暂无直接影响：蛋白质生成与 WorkBuddy / MCP / agent 部署无接口重叠，仅作扩散模型工程范式参考。",
+          "next_action": "查论文评测表；若 915 个 GO 术语之外无独立湿实验验证，判定为计算指标而非功能实证。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "319c1a1713244bb2",
+          "fact_anchor": "Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额",
+          "numbers": [
+            "4x"
+          ],
+          "entities": [
+            "Google Antigravity",
+            "custom-agent"
+          ],
+          "evidence_urls": [
+            "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+          ],
+          "why_matters": "同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。",
+          "impact": "锚定 agent 部署与 WinVM Bridge：按 token 计费接入第三方 ACP 前，需把 4x 系数写进成本模型再定路由。",
+          "next_action": "跑一次 1000 token 对照；若 custom-agent 配额扣减 ≥ 标准 agent 的 3.5 倍，判定 4x 成立并禁用该路径。",
+          "signal_type": "incident",
+          "confidence": "unverified"
+        },
+        {
+          "id": "83ea840c6eb6f801",
+          "fact_anchor": "Pragmatic Engineer 作者 Gergely Orosz 称因见到 Google 账号被封案例，拒用 Antigravity 与 T3 Code 配 Google 模型",
+          "numbers": [
+            "371,000"
+          ],
+          "entities": [
+            "Gergely Orosz",
+            "Antigravity",
+            "Pragmatic Engineer"
+          ],
+          "evidence_urls": [
+            "https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05"
+          ],
+          "why_matters": "371,000 粉丝的公开拒用表态把账号风险变成可观测的开发者信任成本，而非单纯产品吐槽。",
+          "impact": "锚定 agent 部署：把第三方 ACP 接进主账号前需隔离凭据，避免单一账号封禁拖垮整条自动化链路。",
+          "next_action": "用独立测试账号跑一次 Antigravity 登录；若 24 小时内出现 1 次封禁或权限告警，判定不可接入主链路。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "70f597eb343e27aa",
+          "fact_anchor": "研究称对 Qwen3.5-9B 等学生模型做 SFT 蒸馏，会把教师的动机性推理一并迁移过来",
+          "numbers": [
+            "90%",
+            "10%"
+          ],
+          "entities": [
+            "Qwen3.5-9B",
+            "Gemma 4 12B IT"
+          ],
+          "evidence_urls": [
+            "https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised"
+          ],
+          "why_matters": "90% 日常任务加 10% 两难任务的混合数据下仍发生迁移，说明风险不依赖训练数据含违规答案。",
+          "impact": "锚定 skill 与 agent 部署：用教师模型输出构造本地 SFT 语料时，需把行为倾向当作可继承属性做回归测试。",
+          "next_action": "用 90%/10% 同构数据微调一个小模型；若两难任务合理化率超过基线 5 个百分点，判定迁移复现。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "security-governance",
+      "label": "安全与治理",
+      "items": [
+        {
+          "id": "068fc99a3e9eefed",
+          "fact_anchor": "21 位密码学家组建 Cryptography Incident Review Group 回应 AI 实验室突破传闻，并注明无公开证据证实实际破解",
+          "numbers": [
+            "21"
+          ],
+          "entities": [
+            "Cryptography Incident Review Group",
+            "Anthropic",
+            "CyberScoop"
+          ],
+          "evidence_urls": [
+            "https://www.techmeme.com/261129/p15"
+          ],
+          "why_matters": "组织化复核与「无公开证据证实实际破解」并列，给同一传闻提供了可证伪的对照面。",
+          "impact": "锚定 automation 事实闸门：面对未证实重大突破，应先建复核流程再改结论，不据社媒传闻调整配置。",
+          "next_action": "若该小组 21 名成员中无人发布可复现的破解报告，判定传闻未升级为事件并保留原安全基线。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "bff1c51cc215b858",
+          "fact_anchor": "有报道称 Nvidia 在 Q4 将游戏 GPU 供应再削减 20-30%",
+          "numbers": [
+            "20-30%"
+          ],
+          "entities": [
+            "Nvidia"
+          ],
+          "evidence_urls": [
+            "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4"
+          ],
+          "why_matters": "20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。",
+          "impact": "锚定 WinVM 与本地推理硬件：若游戏卡供货收缩推高价格，本地 3D 与模型验证环境的扩容成本需重估。",
+          "next_action": "取两家渠道报价；若均价较上月上涨 ≥ 10%，判定供应收缩传导到终端并推迟硬件采购。",
+          "signal_type": "market-data",
+          "confidence": "unverified"
+        },
+        {
+          "id": "e4e9826dd4629a51",
+          "fact_anchor": "天眼查显示浙江机器人产业集团注册资本由约 11.86 亿元增至约 13.85 亿元，增幅约 17%",
+          "numbers": [
+            "13.85亿元",
+            "11.86亿元",
+            "17%"
+          ],
+          "entities": [
+            "浙江机器人产业集团有限公司",
+            "天眼查"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091606015490432"
+          ],
+          "why_matters": "注册资本与增幅两个数字可互相校验，17% 的增资幅度指向实体机器人产线的资本投入。",
+          "impact": "暂无直接影响：属工商资本变更，不涉及 WorkBuddy / MCP / agent 部署的接口或依赖，仅作产业热度参考。",
+          "next_action": "核对 13.85 与 11.86 的比值；若算得增幅偏离 17% 超过 1 个百分点，判定报道口径有误并剔除该条。",
+          "signal_type": "funding",
+          "confidence": "fact"
+        },
+        {
+          "id": "15c7ec9e5bb64ab5",
+          "fact_anchor": "韩国金融委员会同意进一步扩大股市稳定基金，现有规模 10.76 万亿韩元",
+          "numbers": [
+            "10.76万亿韩元"
+          ],
+          "entities": [
+            "韩国金融委员会",
+            "韩国开发银行"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091613600643456"
+          ],
+          "why_matters": "扩容理由是市场规模扩张后旧额度不足，10.76 万亿韩元成为衡量追加幅度的基准线。",
+          "impact": "暂无直接影响：属境外市场稳定机制调整，不影响本地 agent 与数据基建链路，仅作波动率背景参考。",
+          "next_action": "以 10.76 万亿韩元为基线；若官方新规模低于 1.2 倍基线，判定为象征性扩容而非实质加码。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "market-invest",
+      "label": "市场与投资",
+      "items": [
+        {
+          "id": "eb321f7091c4bdc5",
+          "fact_anchor": "花旗集团将泰国基准股指目标点位从 1676 点下调至 1650 点，理由为公共与家庭债务高企",
+          "numbers": [
+            "1676",
+            "1650"
+          ],
+          "entities": [
+            "花旗集团",
+            "Kaseedit Choonnawat"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091551778994569"
+          ],
+          "why_matters": "目标点位下调把债务约束摆到 AI 与数据中心投资叙事之前，两个数字可直接对比幅度。",
+          "impact": "暂无直接影响：属公开市场指数预测，与 WorkBuddy / MCP / agent 部署无工程接口，仅作宏观流动性背景。",
+          "next_action": "记录 1676 到 1650 的下调幅度；若出现 1650 点以下实际收盘，再判定预测被市场提前兑现。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "5e5300617ab45a56",
+          "fact_anchor": "国家统计局公布 11 月制造业采购经理指数（PMI）为 49.4%，比上月上升 0.1 个百分点",
+          "numbers": [
+            "49.4%",
+            "0.1"
+          ],
+          "entities": [
+            "国家统计局",
+            "PMI"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091581358782856"
+          ],
+          "why_matters": "49.4% 的绝对水平与 0.1 个百分点的环比升幅方向相反，需分辨水平与边际变化。",
+          "impact": "暂无直接影响：宏观景气读数不改变本地工程排期，仅在数据概览里作为背景指标留档。",
+          "next_action": "下月若 PMI 仍低于 49.4% 或升幅回落到 0，判定边际改善中断并停止引用该趋势。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "ba109c2223403a8f",
+          "fact_anchor": "中国人民银行以固定利率、数量招标开展 10835 亿元隔夜逆回购，操作利率 1.25%",
+          "numbers": [
+            "10835亿元",
+            "1.25%"
+          ],
+          "entities": [
+            "中国人民银行"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091579421260168"
+          ],
+          "why_matters": "10835 亿元规模与「全额满足一级交易商需求」并列，说明是流动性投放而非价格信号。",
+          "impact": "暂无直接影响：货币市场操作不触及本地数据基建或 agent 运行环境，仅在宏观数据概览中留档。",
+          "next_action": "记录 1.25% 为基线；若下一期同期限操作利率上浮超过 10 个基点，判定流动性条件收紧。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "8cd475ae4e15c59a",
+          "fact_anchor": "A 股三大指数开盘涨跌不一，沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%",
+          "numbers": [
+            "0.16%",
+            "0.36%",
+            "0.06%"
+          ],
+          "entities": [
+            "华为鸿蒙",
+            "创业板指"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091577388497540"
+          ],
+          "why_matters": "三指数开盘方向不一致，0.36% 的高开与 0.16%、0.06% 的低开构成当日分歧的量化起点。",
+          "impact": "暂无直接影响：盘中行情不含与 MCP / skill / automation 相关的工程信号，仅作公开数据陈述。",
+          "next_action": "以 0.36% 为观察上界；若收盘涨跌幅绝对值未超过该值，判定开盘分歧未演化成趋势。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "d9bc882c1b6ed862",
+          "fact_anchor": "恒指开盘涨 0.5%、恒生科技指数涨 1.14%，半导体与硬件设备板块领涨",
+          "numbers": [
+            "0.5%",
+            "1.14%"
+          ],
+          "entities": [
+            "恒生科技指数",
+            "中际旭创"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091572239350402"
+          ],
+          "why_matters": "1.14% 与 0.5% 的差值给出科技板块相对大盘的开盘强弱，可直接核对。",
+          "impact": "暂无直接影响：港股开盘数据不改变本地 agent 与数据基建的实现路径，仅作公开市场数据留档。",
+          "next_action": "若科技指数与大盘涨幅差回落至 0 或转负，判定板块分化消失，不再单列该信号。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "857bee03566e0330",
+          "fact_anchor": "上交所融资余额 11061.88 亿元、深交所 10009.24 亿元，两市合计 21071.12 亿元、日增 85.2 亿元",
+          "numbers": [
+            "85.2亿元",
+            "11061.88亿元",
+            "10009.24亿元",
+            "21071.12亿元",
+            "51.17亿元"
+          ],
+          "entities": [
+            "上交所",
+            "深交所"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4091547043297925"
+          ],
+          "why_matters": "两所余额相加恰为 21071.12 亿元、两笔增量相加为 85.2 亿元，数字自洽可逐项复算。",
+          "impact": "暂无直接影响：属公开市场杠杆数据，不改变本地脚本或 agent 链路，仅作为可自洽校验的数据样例留档。",
+          "next_action": "复算 51.17 加 34.03 与 11061.88 加 10009.24；若任一差值超过 0.01 亿元，判定数据源口径有差异。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "本期数据覆盖不足：58 源超时或报错、Folo 基线软降级未产出条目，入选簇多为社区热度或空摘要，入报条数明显低于常态。按 v1.1 主动剔除 23 簇：★0 星数、HN 热度、Q4 与 3D 等型号尾数、日期年份，以及「数亿元」这类无阿拉伯数字表述。published_at 属采集元数据，不得拿其中年份冒充读数；未证实安全指控与含布局建议的研报一并回避，未放宽任何阈值。对 MCP 链路最有用的不是模型而是 4x 配额：若每 token 真按 4 倍扣减，A2A 委派与 direct MCP-tools 两条路径成本要分开算。下一步只保留可证伪动作：跑 1000 token 对照确认 4x，查权重仓库 LICENSE，7 日内无明确许可即从候选清单移除。Gergely Orosz 因封号案例拒用 Antigravity，提示第三方 ACP 接入主账号前做凭据隔离，WinVM 一键脚本默认用测试账号。InternLM 放出 35B 权重却无许可证，应挡在 skill 与本地推理候选外：参数规模是能力上界，授权状态才是可部署下界。rediwm 用 300k 行 Zig 自研 compositor、61k 行 Python 做测试，是 WinVM 桌面操作的可验证底座，先在隔离 VM 跑通窗口切换。",
+  "brief": "今日速览｜只收带实质读数的条目：版本、参数量、配额倍数与资金规模均逐字可回原文核验；账号信任与部署许可成为 agent 落地的显性约束。\n\n开发者工具与版本\n- sqlite-utils 4.2.2：纯缺陷修复发布，升级前先对照变更清单复现一条 SQL 查询。\n- rediwm：300k 行 Zig 主实现、21k 行 C 支撑、61k 行 Python 测试，自带 compositor 与 GUI toolkit，是 WinVM 桌面操作的可验证底座。\n\n模型与研究\n- InternLM 放出 Sage-Med-Preview 的 35B 权重与论文，未列许可证、未声称可用于临床，暂不进入本地推理候选。\n- ProDiT 统一建模蛋白质序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异，仍属计算指标。\n\nAgent 与工程\n- Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额，需 1000 token 对照复现后再定路由。\n- Gergely Orosz 因见到 Google 账号被封案例拒用 Antigravity，371,000 粉丝的表态把账号风险变成可观测的信任成本。\n\n论文与学术\n- 动机性推理可经 SFT 蒸馏迁移，90% 日常任务加 10% 两难任务的混合数据下仍发生，构造 skill 语料须补行为回归测试。\n\n安全与治理\n- 21 位密码学家组建 Cryptography Incident Review Group，同时注明无公开证据证实实际破解，给自动化事实闸门立了复核样板。\n\n产业与资本\n- 有报道称 Nvidia 在 Q4 再削减 20-30% 游戏 GPU 供应，若渠道均价上涨 ≥ 10% 则判定传导到终端。\n- 浙江机器人产业集团注册资本由 11.86 亿元增至 13.85 亿元、增幅约 17%，两个数字可互校。\n- 韩国以 10.76 万亿韩元为基线扩容股市稳定基金，新规模低于 1.2 倍基线即判为象征性加码。\n\n市场与投资（仅公开数据陈述，不构成投资建议）\n- 花旗将泰国基准股指目标由 1676 点下调至 1650 点，理由为公共与家庭债务高企。\n- 11 月制造业 PMI 为 49.4%、环比升 0.1 个百分点，绝对水平与边际变化方向相反。\n- 央行开展 10835 亿元隔夜逆回购，操作利率 1.25%，全额满足一级交易商需求。\n- A 股开盘沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%，三指数方向不一。\n- 恒指开盘涨 0.5%、恒生科技指数涨 1.14%，科技板块相对大盘的强弱可逐项核对。\n- 两市融资余额合计 21071.12 亿元、日增 85.2 亿元，两所余额与两笔增量均可逐项复算。",
+  "watch_signals": [
+    {
+      "signal": "Antigravity custom-agent 配额倍数",
+      "threshold": "1000 token 对照下扣减倍数 ≥ 3.5 倍",
+      "judgement": "判定 4x 成立，禁用该 ACP 路由并把系数写进成本模型"
+    },
+    {
+      "signal": "Sage-Med-Preview 权重许可证状态",
+      "threshold": "仓库出现明确 LICENSE，或 7 日内仍缺失",
+      "judgement": "有许可证才进入本地模型候选；7 日无则判定不可商用"
+    },
+    {
+      "signal": "AI 密码分析突破传闻是否升级",
+      "threshold": "21 人复核组发布 ≥ 1 份可复现破解报告",
+      "judgement": "有报告才上调安全基线；0 份则维持现状、不改配置"
+    },
+    {
+      "signal": "Nvidia 游戏 GPU 供应收缩传导",
+      "threshold": "两家渠道均价较上月上涨 ≥ 10%",
+      "judgement": "判定传导成立，推迟本地推理硬件扩容"
+    },
+    {
+      "signal": "PMI 边际改善是否延续",
+      "threshold": "下月读数 ≥ 49.4% 且环比升幅 > 0",
+      "judgement": "达标判定改善延续；否则停止引用该趋势"
+    },
+    {
+      "signal": "韩国稳定基金扩容幅度",
+      "threshold": "官方新规模 ≥ 10.76 万亿韩元的 1.2 倍",
+      "judgement": "达标判定实质加码，低于则记为象征性扩容"
+    },
+    {
+      "signal": "两市融资余额口径自洽性",
+      "threshold": "两处加总偏差均 ≤ 0.01 亿元",
+      "judgement": "超差判定数据源口径不一致并剔除该条"
+    }
+  ]
+}

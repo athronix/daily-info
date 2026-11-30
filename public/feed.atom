@@ -5,10 +5,180 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/all.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-28T22:53:30.489878Z</ns0:updated>
+  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:857bee03566e0330</ns0:id>
+    <ns0:title>[市场与投资] 两市融资余额增加85.2亿元</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091547043297925" />
+    <ns0:published>2026-11-30T00:56:53Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，截至11月27日，上交所融资余额报11061.88亿元，较前一交易日增加51.17亿元；深交所融资余额报10009.24亿元，较前一交易日增加34.03亿元；两市合计21071.12亿元，较前一交易日增加85.2亿元。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;上交所融资余额 11061.88 亿元、深交所 10009.24 亿元，两市合计 21071.12 亿元、日增 85.2 亿元&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：85.2亿元 / 11061.88亿元 / 10009.24亿元 / 21071.12亿元 / 51.17亿元 · 相关方：上交所 / 深交所&lt;/p&gt;&lt;p&gt;36氪获悉，截至11月27日，上交所融资余额报11061.88亿元，较前一交易日增加51.17亿元；深交所融资余额报10009.24亿元，较前一交易日增加34.03亿元；两市合计21071.12亿元，较前一交易日增加85.2亿元。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两所余额相加恰为 21071.12 亿元、两笔增量相加为 85.2 亿元，数字自洽可逐项复算。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属公开市场杠杆数据，不改变本地脚本或 agent 链路，仅作为可自洽校验的数据样例留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;复算 51.17 加 34.03 与 11061.88 加 10009.24；若任一差值超过 0.01 亿元，判定数据源口径有差异。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T00:56 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091547043297925" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091547043297925&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:d9bc882c1b6ed862</ns0:id>
+    <ns0:title>[市场与投资] 恒指开盘涨0.5%，恒生科技指数涨1.14%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091572239350402" />
+    <ns0:published>2026-11-30T01:22:30Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，恒指开盘涨0.5%，恒生科技指数涨1.14%；半导体、硬件设备板块领涨，中际旭创涨超5%，兆易创新涨超4%；石油石化板块下挫，中国石油股份跌超1%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;恒指开盘涨 0.5%、恒生科技指数涨 1.14%，半导体与硬件设备板块领涨&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.5% / 1.14% · 相关方：恒生科技指数 / 中际旭创&lt;/p&gt;&lt;p&gt;36氪获悉，恒指开盘涨0.5%，恒生科技指数涨1.14%；半导体、硬件设备板块领涨，中际旭创涨超5%，兆易创新涨超4%；石油石化板块下挫，中国石油股份跌超1%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1.14% 与 0.5% 的差值给出科技板块相对大盘的开盘强弱，可直接核对。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：港股开盘数据不改变本地 agent 与数据基建的实现路径，仅作公开市场数据留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若科技指数与大盘涨幅差回落至 0 或转负，判定板块分化消失，不再单列该信号。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:22 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091572239350402" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091572239350402&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:8cd475ae4e15c59a</ns0:id>
+    <ns0:title>[市场与投资] A股三大指数开盘涨跌不一，华为鸿蒙概念走强</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091577388497540" />
+    <ns0:published>2026-11-30T01:27:45Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，A股三大指数开盘涨跌不一，沪指低开0.16%，深成指高开0.36%，创业板指低开0.06%；先进封装、华为鸿蒙、CPO概念领涨，金海通、拓维信息涨停，意华股份涨超8%；冰雪旅游、AI短剧、水产股跌幅居前，果麦文化跌超6%，龙江交通、中水渔业跌超4%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;A 股三大指数开盘涨跌不一，沪指低开 0.16%、深成指高开 0.36%、创业板指低开 0.06%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.16% / 0.36% / 0.06% · 相关方：华为鸿蒙 / 创业板指&lt;/p&gt;&lt;p&gt;36氪获悉，A股三大指数开盘涨跌不一，沪指低开0.16%，深成指高开0.36%，创业板指低开0.06%；先进封装、华为鸿蒙、CPO概念领涨，金海通、拓维信息涨停，意华股份涨超8%；冰雪旅游、AI短剧、水产股跌幅居前，果麦文化跌超6%，龙江交通、中水渔业跌超4%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;三指数开盘方向不一致，0.36% 的高开与 0.16%、0.06% 的低开构成当日分歧的量化起点。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：盘中行情不含与 MCP / skill / automation 相关的工程信号，仅作公开数据陈述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;以 0.36% 为观察上界；若收盘涨跌幅绝对值未超过该值，判定开盘分歧未演化成趋势。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:27 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091577388497540" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091577388497540&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:ba109c2223403a8f</ns0:id>
+    <ns0:title>[市场与投资] 央行今日开展10835亿元隔夜逆回购操作</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091579421260168" />
+    <ns0:published>2026-11-30T01:29:49Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;中国人民银行以固定利率、数量招标开展 10835 亿元隔夜逆回购，操作利率 1.25%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：10835亿元 / 1.25% · 相关方：中国人民银行&lt;/p&gt;&lt;p&gt;36氪获悉，2026年11月30日中国人民银行以固定利率、数量招标方式开展了10835亿元隔夜逆回购操作，全额满足了一级交易商需求。操作利率为1.25%。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;10835 亿元规模与「全额满足一级交易商需求」并列，说明是流动性投放而非价格信号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：货币市场操作不触及本地数据基建或 agent 运行环境，仅在宏观数据概览中留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;记录 1.25% 为基线；若下一期同期限操作利率上浮超过 10 个基点，判定流动性条件收紧。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:29 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091579421260168" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091579421260168&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:5e5300617ab45a56</ns0:id>
+    <ns0:title>[市场与投资] 国家统计局：11月制造业采购经理指数为49.4%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091581358782856" />
+    <ns0:published>2026-11-30T01:31:47Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="market-invest" label="市场与投资" />
+    <ns0:summary type="text">36氪获悉，据国家统计局，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;国家统计局公布 11 月制造业采购经理指数（PMI）为 49.4%，比上月上升 0.1 个百分点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：49.4% / 0.1 · 相关方：国家统计局 / PMI&lt;/p&gt;&lt;p&gt;36氪获悉，据国家统计局，11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;49.4% 的绝对水平与 0.1 个百分点的环比升幅方向相反，需分辨水平与边际变化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：宏观景气读数不改变本地工程排期，仅在数据概览里作为背景指标留档。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;下月若 PMI 仍低于 49.4% 或升幅回落到 0，判定边际改善中断并停止引用该趋势。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:31 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091581358782856" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091581358782856&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:eb321f7091c4bdc5</ns0:id>
+    <ns0:title>[市场与投资] 花旗因增长疲软下调泰国股指2027年目标点位</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091551778994569" />
+    <ns0:published>2026-11-30T01:01:42Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="市场与投资" />
+    <ns0:summary type="text">花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。由 Kaseedit Choonnawat 领导的分析师团队在一份策略报告中写道：“人工智能（AI）和数据中心建设可能会在电力、电网基础设施、房地产、通信连接以及电气设备等领域创造投资机会。”报告还指出，消费者信心疲软也对市场造成了拖累。潜在受益者包括那些能够在合适地点提供可靠、低碳电力的公司。花旗建议超配银行、商业、电信、公用事业与可再生能源、医疗保健，以及酒店与休闲板块。（新浪财经）</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;花旗集团将泰国基准股指目标点位从 1676 点下调至 1650 点，理由为公共与家庭债务高企&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1676 / 1650 · 相关方：花旗集团 / Kaseedit Choonnawat&lt;/p&gt;&lt;p&gt;花旗集团将泰国基准股指的2027年目标价从1676点下调至1650点，理由是公共债务和家庭债务高企，这可能会削弱大选后实现更强劲增长和稳定性的希望。由 Kaseedit Choonnawat 领导的分析师团队在一份策略报告中写道：“人工智能（AI）和数据中心建设可能会在电力、电网基础设施、房地产、通信连接以及电气设备等领域创造投资机会。”报告还指出，消费者信心疲软也对市场造成了拖累。潜在受益者包括那些能够在合适地点提供可靠、低碳电力的公司。花旗建议超配银行、商业、电信、公用事业与可再生能源、医疗保健，以及酒店与休闲板块。（新浪财经）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;目标点位下调把债务约束摆到 AI 与数据中心投资叙事之前，两个数字可直接对比幅度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属公开市场指数预测，与 WorkBuddy / MCP / agent 部署无工程接口，仅作宏观流动性背景。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;记录 1676 到 1650 的下调幅度；若出现 1650 点以下实际收盘，再判定预测被市场提前兑现。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:01 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091551778994569" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091551778994569&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:15c7ec9e5bb64ab5</ns0:id>
+    <ns0:title>[产业与资本] 韩国决定扩容股市稳定基金应对市场波动</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091613600643456" />
+    <ns0:published>2026-11-30T02:04:35Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">韩国金融委员会声明称，韩国金融业界官员同意进一步扩大股市稳定基金，以更好应对加剧的市场波动。由韩国开发银行和行业协会牵头，各金融机构将敲定扩容方案，政府拟配合相关诉求，包括可能调整监管规则。基金投资管理委员会已于11月29日同意启动资金募集，参与的金融机构自11月30日开始出资。现有股市稳定基金2020年设立，规模为10.76万亿韩元。官员认为，此后股市规模大幅扩张，需要追加资金。市场波动加剧之际，券商将加强对融资融券以及未结算交易的监测与风险管理。（新浪财经）</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;韩国金融委员会同意进一步扩大股市稳定基金，现有规模 10.76 万亿韩元&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：10.76万亿韩元 · 相关方：韩国金融委员会 / 韩国开发银行&lt;/p&gt;&lt;p&gt;韩国金融委员会声明称，韩国金融业界官员同意进一步扩大股市稳定基金，以更好应对加剧的市场波动。由韩国开发银行和行业协会牵头，各金融机构将敲定扩容方案，政府拟配合相关诉求，包括可能调整监管规则。基金投资管理委员会已于11月29日同意启动资金募集，参与的金融机构自11月30日开始出资。现有股市稳定基金2020年设立，规模为10.76万亿韩元。官员认为，此后股市规模大幅扩张，需要追加资金。市场波动加剧之际，券商将加强对融资融券以及未结算交易的监测与风险管理。（新浪财经）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;扩容理由是市场规模扩张后旧额度不足，10.76 万亿韩元成为衡量追加幅度的基准线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属境外市场稳定机制调整，不影响本地 agent 与数据基建链路，仅作波动率背景参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;以 10.76 万亿韩元为基线；若官方新规模低于 1.2 倍基线，判定为象征性扩容而非实质加码。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T02:04 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091613600643456" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091613600643456&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:e4e9826dd4629a51</ns0:id>
+    <ns0:title>[产业与资本] 浙江机器人产业集团增资至13.85亿，增幅约17%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.36kr.com/newsflashes/4091606015490432" />
+    <ns0:published>2026-11-30T01:56:52Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="产业与资本" />
+    <ns0:summary type="text">36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;天眼查显示浙江机器人产业集团注册资本由约 11.86 亿元增至约 13.85 亿元，增幅约 17%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：13.85亿元 / 11.86亿元 / 17% · 相关方：浙江机器人产业集团有限公司 / 天眼查&lt;/p&gt;&lt;p&gt;36氪获悉，天眼查App显示，近日，浙江机器人产业集团有限公司发生工商变更，注册资本由约11.86亿元人民币增至约13.85亿元人民币，增幅约17%。该公司成立于2017年2月，法定代表人为周远，经营范围包括智能机器人的研发、工业机器人制造、智能无人飞行器制造等，由余姚市姚江科技投资开发有限公司全资持股。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;注册资本与增幅两个数字可互相校验，17% 的增资幅度指向实体机器人产线的资本投入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属工商资本变更，不涉及 WorkBuddy / MCP / agent 部署的接口或依赖，仅作产业热度参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 13.85 与 11.86 的比值；若算得增幅偏离 17% 超过 1 个百分点，判定报道口径有误并剔除该条。&lt;/p&gt;&lt;p&gt;来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-30T01:56 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.36kr.com/newsflashes/4091606015490432" rel="noopener noreferrer"&gt;https://www.36kr.com/newsflashes/4091606015490432&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:bff1c51cc215b858</ns0:id>
+    <ns0:title>[产业与资本] Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" />
+    <ns0:published>2026-11-30T00:53:27Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="产业与资本" />
+    <ns0:summary type="text">20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;有报道称 Nvidia 在 Q4 将游戏 GPU 供应再削减 20-30%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：20-30% · 相关方：Nvidia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;20-30% 是「再削减」的增量幅度，反映产能继续向非游戏线倾斜，属可跟踪的供给侧指标。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与本地推理硬件：若游戏卡供货收缩推高价格，本地 3D 与模型验证环境的扩容成本需重估。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;取两家渠道报价；若均价较上月上涨 ≥ 10%，判定供应收缩传导到终端并推迟硬件采购。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-30T00:53 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4" rel="noopener noreferrer"&gt;https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:068fc99a3e9eefed</ns0:id>
+    <ns0:title>[安全与治理] 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news (Greg Otto/CyberScoop)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.techmeme.com/261129/p15" />
+    <ns0:published>2026-11-29T22:25:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="安全与治理" />
+    <ns0:summary type="text">Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic's Steve Weis was among the first to share the news — Cryptography Incident Review Group's launch follows online speculation about possible AI advances in encryption, thoug</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;21 位密码学家组建 Cryptography Incident Review Group 回应 AI 实验室突破传闻，并注明无公开证据证实实际破解&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：21 · 相关方：Cryptography Incident Review Group / Anthropic / CyberScoop&lt;/p&gt;&lt;p&gt;Greg Otto / CyberScoop: 21 prominent cryptographers form an incident review group amid rumors of AI lab breakthroughs; Anthropic&amp;#x27;s Steve Weis was among the first to share the news — Cryptography Incident Review Group&amp;#x27;s launch follows online speculation about possible AI advances in encryption, thoug&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;组织化复核与「无公开证据证实实际破解」并列，给同一传闻提供了可证伪的对照面。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 事实闸门：面对未证实重大突破，应先建复核流程再改结论，不据社媒传闻调整配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若该小组 21 名成员中无人发布可复现的破解报告，判定传闻未升级为事件并保留原安全基线。&lt;/p&gt;&lt;p&gt;来源：Techmeme · 发布于 2026-11-29T22:25 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.techmeme.com/261129/p15" rel="noopener noreferrer"&gt;https://www.techmeme.com/261129/p15&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:70f597eb343e27aa</ns0:id>
+    <ns0:title>[论文与学术] Motivated reasoning can transfer through supervised distillation</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised" />
+    <ns0:published>2026-11-30T00:17:48Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="论文与学术" />
+    <ns0:summary type="text">SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of motivated reasoning using just supervised distillation fro</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;研究称对 Qwen3.5-9B 等学生模型做 SFT 蒸馏，会把教师的动机性推理一并迁移过来&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：90% / 10% · 相关方：Qwen3.5-9B / Gemma 4 12B IT&lt;/p&gt;&lt;p&gt;SummaryWhen trained (SFT) on rollouts from Qwen3.5-9B-motivated-reasoning, a student model also becomes a motivated reasoner. Confirmed on Qwen 3.5 9B, Gemma 4 12B IT and DeepSeek-R1-Distill-Llama-8B.Good news: we can make model organisms of motivated reasoning using just supervised distillation fro&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;90% 日常任务加 10% 两难任务的混合数据下仍发生迁移，说明风险不依赖训练数据含违规答案。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 agent 部署：用教师模型输出构造本地 SFT 语料时，需把行为倾向当作可继承属性做回归测试。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用 90%/10% 同构数据微调一个小模型；若两难任务合理化率超过基线 5 个百分点，判定迁移复现。&lt;/p&gt;&lt;p&gt;来源：LessWrong · 发布于 2026-11-30T00:17 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised" rel="noopener noreferrer"&gt;https://www.lesswrong.com/posts/D6ECv6QLWhtvApATT/motivated-reasoning-can-transfer-through-supervised&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:83ea840c6eb6f801</ns0:id>
+    <ns0:title>[Agent 与工程] “Google 账号太宝贵”：Gergely Orosz 拒用 Antigravity，Google 工程师承诺使用不会被封</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05" />
+    <ns0:published>2026-11-29T18:55:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="Agent 与工程" />
+    <ns0:summary type="text">资讯｜11 月 29 日（北京时间），软件工程通讯 Pragmatic Engineer 的作者 Gergely Orosz（约 371,000 粉丝）在 X 发帖称，看到其他工程师的 Google 账号因使用 Antigravity 被封后，自己绝不会用 Antigravity 或 T3 Code 配 Google 模型，理由是“My Google accoun…</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Pragmatic Engineer 作者 Gergely Orosz 称因见到 Google 账号被封案例，拒用 Antigravity 与 T3 Code 配 Google 模型&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：371,000 · 相关方：Gergely Orosz / Antigravity / Pragmatic Engineer&lt;/p&gt;&lt;p&gt;资讯｜11 月 29 日（北京时间），软件工程通讯 Pragmatic Engineer 的作者 Gergely Orosz（约 371,000 粉丝）在 X 发帖称，看到其他工程师的 Google 账号因使用 Antigravity 被封后，自己绝不会用 Antigravity 或 T3 Code 配 Google 模型，理由是“My Google accoun…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;371,000 粉丝的公开拒用表态把账号风险变成可观测的开发者信任成本，而非单纯产品吐槽。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署：把第三方 ACP 接进主账号前需隔离凭据，避免单一账号封禁拖垮整条自动化链路。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用独立测试账号跑一次 Antigravity 登录；若 24 小时内出现 1 次封禁或权限告警，判定不可接入主链路。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-29T18:55 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/54269dc5-4b75-4eb7-aac7-59575c4a7a05&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:319c1a1713244bb2</ns0:id>
+    <ns0:title>[Agent 与工程] Google Antigravity ACP using "custom-agent" consumes 4x quota per token</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/google-antigravity/antigravity-cli/issues/1890" />
+    <ns0:published>2026-11-29T10:46:31Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Google Antigravity 的 custom-agent 被报告每 token 消耗 4x 配额&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4x · 相关方：Google Antigravity / custom-agent&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一 token 计价下 4 倍配额消耗会直接改写 agent 的单位成本，是可复现的工程量指标。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM Bridge：按 token 计费接入第三方 ACP 前，需把 4x 系数写进成本模型再定路由。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;跑一次 1000 token 对照；若 custom-agent 配额扣减 ≥ 标准 agent 的 3.5 倍，判定 4x 成立并禁用该路径。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-29T10:46 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/google-antigravity/antigravity-cli/issues/1890" rel="noopener noreferrer"&gt;https://github.com/google-antigravity/antigravity-cli/issues/1890&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:b5b3eee3db05e3fa</ns0:id>
+    <ns0:title>[模型与研究] Nat. Mach. Intell. | 利用多模态扩散模型生成具有计算预测功能和多种构象状态的蛋白质</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247515079&amp;idx=2&amp;sn=06047286267107f71d277ce6ab627676&amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-11-29T16:20:00Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">计算机科学、多模态、扩散模型｜ProDiT是一种蛋白质扩散Transformer模型，统一建模序列与结构生成，实现功能导向的人工蛋白质设计。基于1.28亿蛋白质的序列、结构及功能注释训练，能生成结构新颖且保留关键催化位点与结合基序的蛋白质。在915个GO分子功能术语测试中表现优异，突破天然蛋白局限，推动具有天然样功能多样性与构象复杂性的人工蛋白设计发展。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;ProDiT 蛋白质扩散 Transformer 统一建模序列与结构，基于 1.28 亿蛋白质训练、在 915 个 GO 术语测试中表现优异&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.28亿 / 915 · 相关方：ProDiT / GO&lt;/p&gt;&lt;p&gt;计算机科学、多模态、扩散模型｜ProDiT是一种蛋白质扩散Transformer模型，统一建模序列与结构生成，实现功能导向的人工蛋白质设计。基于1.28亿蛋白质的序列、结构及功能注释训练，能生成结构新颖且保留关键催化位点与结合基序的蛋白质。在915个GO分子功能术语测试中表现优异，突破天然蛋白局限，推动具有天然样功能多样性与构象复杂性的人工蛋白设计发展。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1.28 亿训练样本与 915 个功能术语把「功能导向设计」落成可量化评测，而非只展示结构新颖。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：蛋白质生成与 WorkBuddy / MCP / agent 部署无接口重叠，仅作扩散模型工程范式参考。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查论文评测表；若 915 个 GO 术语之外无独立湿实验验证，判定为计算指标而非功能实证。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-29T16:20 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515079&amp;amp;idx=2&amp;amp;sn=06047286267107f71d277ce6ab627676&amp;amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515079&amp;amp;idx=2&amp;amp;sn=06047286267107f71d277ce6ab627676&amp;amp;chksm=fd7b74a7282f4d2613eeb0ca354e4a1ac9e321cd0395449b146e2970b2fac6a88871d498f6a1&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:f48bd81974bc7442</ns0:id>
+    <ns0:title>[模型与研究] InternLM Posts Sage-Med-Preview Weights for a 35B Medical Multimodal Model</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model" />
+    <ns0:published>2026-11-30T02:01:38Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="模型与研究" />
+    <ns0:summary type="text">The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;InternLM 团队放出 Sage-Med-Preview 权重与论文，为 35B 参数医疗多模态模型且未列许可证&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：35B / 35 billion · 相关方：InternLM / Sage-Med-Preview&lt;/p&gt;&lt;p&gt;The InternLM team posted Sage-Med-Preview weights and a paper for a 35 billion parameter medical model, with no license listed and no claim that it is ready for clinical care.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;35B 参数与「无许可证、未声称可用于临床」并列，说明这是研究预览而非可部署产品。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与模型选型：无许可证的权重不能直接进入 WorkBuddy 或本地推理链路，须先确认授权边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查权重仓库 LICENSE 文件；若 7 日内仍无明确许可，判定为不可商用并从候选模型清单移除。&lt;/p&gt;&lt;p&gt;来源：Pandaily · 发布于 2026-11-30T02:01 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model" rel="noopener noreferrer"&gt;https://pandaily.com/internlm-sage-med-preview-medical-multimodal-model&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:e37fd6613b9cf47d</ns0:id>
+    <ns0:title>[开发者工具与版本] Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/oxydizer/rediwm" />
+    <ns0:published>2026-11-29T23:12:16Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="community" label="开发者工具与版本" />
+    <ns0:summary type="text">the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.rediwm.redios.org if you want a visual tour.Thanks!</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;rediwm 公开自带 compositor 与 GUI toolkit 的桌面环境，含 300k 行 Zig、21k 行 C、61k 行 Python&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：300k / 21k / 61k · 相关方：Zig / rediwm&lt;/p&gt;&lt;p&gt;the breakdown: - 300k lines of Zig — core desktop and applications. - 21k lines of C — supporting implementation. - 61k lines of Python — test infrastructure.rediwm.redios.org if you want a visual tour.Thanks!&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;300k 行主实现、21k 行支撑层与 61k 行测试构成可逐项核对的三层规模结构。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM：自研 compositor 与 toolkit 是桌面级 Agent 操作 VM 的候选底座，先评估其输入注入接口。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 VM 内编译 rediwm，若 300k 行主实现能启动并完成 1 次窗口切换，判定具备 GUI 接入条件。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-29T23:12 UTC · 归类：community&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/oxydizer/rediwm" rel="noopener noreferrer"&gt;https://github.com/oxydizer/rediwm&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-11-30:845006a01a25e866</ns0:id>
+    <ns0:title>[开发者工具与版本] sqlite-utils 4.2.2</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/29/sqlite-utils" />
+    <ns0:published>2026-11-29T22:28:22Z</ns0:published>
+    <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;sqlite-utils 发布 4.2.2 版本，集中修复一批缺陷并合并多位外部贡献者提交&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4.2.2 · 相关方：sqlite-utils&lt;/p&gt;&lt;p&gt;Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils, featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils, sqlite&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;该版本定位为纯修复发布而非新增特性，维护重心在稳定性，升级前应先核对变更清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：本地索引与临时查询脚本依赖 sqlite-utils，需在隔离环境先跑通再决定是否升级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 4.2.2 变更清单复现一条现有 SQL 查询，若 0 报错且耗时不高于旧版 5% 再灰度升级。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-29T22:28 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/29/sqlite-utils" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/29/sqlite-utils&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-29:13032d3b6a9c0812</ns0:id>
     <ns0:title>[论文与学术] Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests</ns0:title>
@@ -838,175 +1008,5 @@
     <ns0:category term="docs-changelog" label="文档与变更" />
     <ns0:summary type="text">After centuries of whaling, humpback whales of the Southern Hemisphere were close to extinction. As few as 5,000 animals were left in the… 〔Folo分类:重大学术科研突破〕</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇生态报道称南半球座头鲸在数百年捕鲸后一度只剩 5,000 头，今年迁徙中幼鲸与母鲸数量缺失。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：5,000 · 相关方：humpback whales / Southern Hemisphere&lt;/p&gt;&lt;p&gt;After centuries of whaling, humpback whales of the Southern Hemisphere were close to extinction. As few as 5,000 animals were left in the… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;5,000 是历史种群低点的估计值，与今年幼鲸缺失是两个时间口径，合并读会误判为当前存量。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属生态种群观察，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作计数口径分列样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 5,000 是否对应具体统计年份与 1 份原始调查；若两者缺一，则判定为历史估计，只保留定性结论。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T19:20 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:9166064c2f31e744</ns0:id>
-    <ns0:title>[文档与变更] v2.1.329</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329" />
-    <ns0:published>2026-11-19T22:14:41Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">What's changed Added a trust dialog warning that says where a folder's hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session's scheduled tasks, /loop wakeups, the goal and this convers</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code 发布 v2.1.329：新增 hooks 声明位置的信任弹窗、非交互宿主里 managed settings 钩子加载失败告警，并在 /mcp 页面显示远程 HTTP MCP 的 JSON-RPC 报错。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.329 · 相关方：Claude Code / Claude Desktop / hooks / /mcp / OpenTelemetry / JSON-RPC&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added a trust dialog warning that says where a folder&amp;#x27;s hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session&amp;#x27;s scheduled tasks, /loop wakeups, the goal and this convers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;改动集中在 hooks 与 MCP 的可观测性，说明非交互宿主下的失败路径比新功能更需要先暴露；版本号可逐字匹配成扫描规则。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 agent 部署最相关：定时任务属非交互宿主，托管 hooks 加载失败现在有显式告警，可纳入部署前 gate。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 个非交互宿主各触发 1 次托管 hooks 加载失败；若缺告警次数 ≥ 1，则判定该路径未覆盖，不纳入部署基线。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-19T22:14 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.329&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:7a39639263596a9f</ns0:id>
-    <ns0:title>[开发者工具与版本] Meta now sells 3D movies on Quest VR headsets</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app" />
-    <ns0:published>2026-11-19T21:12:06.507000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Meta now provides access to over 150 purchasable and rentable 3D movies on its Quest 3 and 3S headsets through the TV app. The catalog features major releases such as Avatar and Spider-Man: Far From Home, alongside a Billie Eilish concert film. This expansion coincides with a software update introdu</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Meta 在 Quest 3 与 3S 头显的 TV app 上架超过 150 部可购买或租借的 3D 电影，并随软件更新加入 Theater view 影院模式。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：150 · 相关方：Meta / Quest 3 / 3S / Theater view / Avatar&lt;/p&gt;&lt;p&gt;Meta now provides access to over 150 purchasable and rentable 3D movies on its Quest 3 and 3S headsets through the TV app. The catalog features major releases such as Avatar and Spider-Man: Far From Home, alongside a Billie Eilish concert film. This expansion coincides with a software update introdu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;150 是 over 的下限口径且随片库变化；同时上线的 Theater view 属功能改动，两者维度不同不能互证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建是分列样本：内容数量与功能变更应分字段记录，避免用片库规模推断版本改动范围。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按周抓取 2 次片库目录；若两次数量相差超过 10%，则判定 150 为动态下限，改记快照日期与计数。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:12 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app" rel="noopener noreferrer"&gt;https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:e60f4e5e7cf4b021</ns0:id>
-    <ns0:title>[开发者工具与版本] Meta’s new Muse Charm device may cost $300</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300" />
-    <ns0:published>2026-11-19T21:58:06.827000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Meta hasn't denied the reporting from The Information, saying only that it will "have more to share soon" about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;TechCrunch 报道 Meta 新款 AI 可穿戴设备 Muse Charm 定价可能为 $300，Meta 只回应「很快会公布更多」未否认该数字。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$300 · 相关方：Meta / Muse Charm / The Information&lt;/p&gt;&lt;p&gt;Meta hasn&amp;#x27;t denied the reporting from The Information, saying only that it will &amp;quot;have more to share soon&amp;quot; about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$300 是媒体援引的预估价且用了 may，Meta 未确认；把它写成正式定价会变成未证实断言。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 automation 的事实层是反面样本：未确认读数必须带来源等级，标 unverified 后才进候选。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方产品页是否给出价格；若 30 天内仍无官方数字，则判定 $300 仅为媒体预估，不写入规格基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:58 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:4ba1303d2ee21d77</ns0:id>
-    <ns0:title>[开发者工具与版本] PostgreSQL 19 Released</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/19/postgresql-19" />
-    <ns0:published>2026-11-19T20:43:57Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Simon Willison 记录 PostgreSQL 19 因 AI 报告的漏洞潮比往年晚两个月发布，新增 WAIT FOR LSN 让 standby 查询读到主库刚写入的数据。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：19 / 0.1 · 相关方：PostgreSQL / WAIT FOR LSN / WAL / standby&lt;/p&gt;&lt;p&gt;PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year&amp;#x27;s release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;延迟两个月的原因是漏洞修复量而非功能排期；新命令把一致性从应用层下推到数据库，改的是调用契约。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM 自托管与数据基建直接相关：standby 读路径可省掉应用层等回放逻辑，但要先确认 0.1s 超时与驱动兼容性。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一读写用例在 standby 连跑 3 次；若读到旧值次数大于 0，则判定 read-your-writes 未生效，回退主库读。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-19T20:43 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/19/postgresql-19" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/19/postgresql-19&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:d664b5a459f3111e</ns0:id>
-    <ns0:title>[Agent 与工程] mjmirza/app-store-compliance</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/mjmirza/app-store-compliance" />
-    <ns0:published>2026-11-19T11:53:01.890000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The "app-store-compliance" repository provides a tool for verifying application compliance with App Store and Google Play guidelines. It features a pre-submission guard containing 117 documented rejection patterns and fixes, privacy manifest and data safety checks, and tracking for 95 legal deadline</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;开源仓库 app-store-compliance 提供合规预提交 guard，收录 117 条拒收模式、跟踪 95 个法律期限，并带一个给 AI coding agents 的 skill。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：117 / 95 / 1,500 / 115 · 相关方：app-store-compliance / App Store / Google Play / EU AI Act / DSA / COPPA&lt;/p&gt;&lt;p&gt;The &amp;quot;app-store-compliance&amp;quot; repository provides a tool for verifying application compliance with App Store and Google Play guidelines. It features a pre-submission guard containing 117 documented rejection patterns and fixes, privacy manifest and data safety checks, and tracking for 95 legal deadline&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把合规做成可执行规则集而非文档，117 条模式可逐条回查；但规则会随平台条款过期，星数不等于覆盖率。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 agent 部署最可直接借鉴：把规则条数、期限与修复建议做成门禁数据，过期规则要有淘汰阈值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽样 10 条拒收模式对照官方条款；若逐条命中的少于 8 条，则判定规则集过期，不接入预提交 guard。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T11:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/mjmirza/app-store-compliance" rel="noopener noreferrer"&gt;https://github.com/mjmirza/app-store-compliance&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:f82f652bb9cb949d</ns0:id>
-    <ns0:title>[Agent 与工程] Zero-Cost 2026 Stack: n8n Workflow Automation vs Activepieces &amp; 28 Free-Tier Tools (2026-11-19)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe" />
-    <ns0:published>2026-11-19T20:08:23.401000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">This week's strongest builder signal—"n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 dev.to 清单文把 n8n 与 Activepieces 并列，宣称覆盖 28 个免费层工具，摘要只截取了 n8n 的开源介绍。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：28 · 相关方：n8n / Activepieces&lt;/p&gt;&lt;p&gt;This week&amp;#x27;s strongest builder signal—&amp;quot;n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;28 是作者自封的清单计数，不等于可用工具数，也不含各工具免费额度口径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 选型是提醒：接入清单类工具前先核对免费层额度与自托管条件，别按标题数量估成本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;逐个打开清单里 28 个工具的定价页；若可核验免费额度的少于 20 个，则判定该清单不可作为选型依据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T20:08 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe" rel="noopener noreferrer"&gt;https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:17ed1763602098a9</ns0:id>
-    <ns0:title>[产业与资本] Spend management platform Payhawk announces $280M raise, 2B valuation</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation" />
-    <ns0:published>2026-11-18T19:29:41.525000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="industry-capital" label="产业与资本" />
-    <ns0:summary type="text">Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;支出管理平台 Payhawk 宣布 $280M 融资、2B 估值，标题同时给出融资金额与估值两个读数。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$280M / 2B · 相关方：Payhawk&lt;/p&gt;&lt;p&gt;Founded in 2018, Payhawk is an enterprise financial management platform that helps companies track and manage expenses and procurement using… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;融资额与估值是两种口径，并列出现容易被读成同一笔钱；估值不是到账现金，不能计入可用资金。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对金额类字段设计有借鉴：读数要标类型（融资/估值）与来源，避免汇总时把两种口径重复计入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对公开公告是否同时说明 $280M 与 2B 的口径；若缺估值方法，则只保留融资额读数，估值降级为线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T19:29 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/18/spend-management-platform-payhawk-announces-280m-raise-2b-valuation&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:ac306b6292cd127d</ns0:id>
-    <ns0:title>[市场与投资] Lilly Buying Spree Surpasses $32B</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.bloomberg.com/news/videos/2026-11-18/lilly-buying-spree-surpasses-32b-video" />
-    <ns0:published>2026-11-18T21:11:03Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="market-invest" label="市场与投资" />
-    <ns0:summary type="text">Bloomberg’s Madison Muller joins Dani Burger on “Bloomberg Deals.” Eli Lilly agreed to buy closely held Calytrix Bio in a deal that could be worth up to $1.5 billion, the latest in the drugmaker’s $32 billion wave of acquisitions in 2026 as it builds out its cancer and immunology businesses. (Source</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Bloomberg 报道 Eli Lilly 同意收购 Calytrix Bio，单笔交易最高 $1.5 billion，属于其 $32B 并购潮中的最新一笔。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$32B / $1.5 billion · 相关方：Eli Lilly / Calytrix Bio / Bloomberg&lt;/p&gt;&lt;p&gt;Bloomberg’s Madison Muller joins Dani Burger on “Bloomberg Deals.” Eli Lilly agreed to buy closely held Calytrix Bio in a deal that could be worth up to $1.5 billion, the latest in the drugmaker’s $32 billion wave of acquisitions in 2026 as it builds out its cancer and immunology businesses. (Source&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;金额是可核验的公开并购读数，但「最高可达」是上限口径，读成实际成交价就会高估单笔规模。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建是口径提醒：交易金额要分「上限/实际」字段并标注来源，避免与累计并购额混算成同一量级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官方公告核对单笔金额；若成交价低于 $1.5 billion 上限，则判定为区间报价，按实付口径改写条目。&lt;/p&gt;&lt;p&gt;来源：Bloomberg Markets · 发布于 2026-11-18T21:11 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.bloomberg.com/news/videos/2026-11-18/lilly-buying-spree-surpasses-32b-video" rel="noopener noreferrer"&gt;https://www.bloomberg.com/news/videos/2026-11-18/lilly-buying-spree-surpasses-32b-video&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:4bb3cf0840332f0b</ns0:id>
-    <ns0:title>[安全与治理] KVM: x86: Unconditionally reset MMU context when emulating INIT (CVE-2026-99312)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.cve.org/CVERecord?id=CVE-2026-99312" />
-    <ns0:published>2026-11-18T16:06:21.643000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="security-governance" label="安全与治理" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一条内核补丁标题记录 KVM 在 x86 上模拟 INIT 时无条件重置 MMU 上下文，并标注编号 CVE-2026-99312。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：CVE-2026-99312 · 相关方：KVM / x86 / MMU / CVE-2026-99312&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;带 CVE 编号与受影响子系统的补丁可直接转成依赖扫描的精确匹配规则，而不是笼统提示「内核有风险」。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署前检查与 WinVM 宿主依赖最可直接落地：把该编号写进扫描规则，命中即阻断启动并留痕。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;扫描 3 台测试机内核是否包含该补丁；若未应用实例数大于 0，则判定补丁未闭环并暂停相关 VM 暴露服务。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T16:06 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.cve.org/CVERecord?id=CVE-2026-99312" rel="noopener noreferrer"&gt;https://www.cve.org/CVERecord?id=CVE-2026-99312&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:9ba121161ad4575b</ns0:id>
-    <ns0:title>[论文与学术] Scientists Find That Mice, Not Deer, Hold a Major Clue to Lyme Disease Risk</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk" />
-    <ns0:published>2026-11-18T20:06:03.521000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">A 35-year study reveals that mice, acorns, and unexpected environmental forces hold surprising clues to predicting Lyme disease risk. A… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项 35 年的研究指出，预测 Lyme disease 风险的关键线索在 mice、acorns 与环境因素，而非鹿。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：35-year · 相关方：Mice / Lyme Disease / acorns&lt;/p&gt;&lt;p&gt;A 35-year study reveals that mice, acorns, and unexpected environmental forces hold surprising clues to predicting Lyme disease risk. A… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把结论挂在 35 年的观测跨度上，比只说「长期研究」更可核验，也说明预测依赖长周期数据而非单点相关。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的时序字段有借鉴：长跨度观测要显式记录时间范围，否则跨年结论与单年波动会被混为一谈。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对原文是否给出 35 年数据的逐年记录；若缺年份级明细，则判定跨度读数不可复核，只保留定性结论。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:06 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk" rel="noopener noreferrer"&gt;https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:339399f3d4ceae77</ns0:id>
-    <ns0:title>[论文与学术] 论文里的SOTA，实验里的问号：AI抗体设计离临床前还有多远？</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247514998&amp;idx=1&amp;sn=55d6287421a5c415af49d477372fee5f&amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;scene=0&amp;xtrack=1" />
-    <ns0:published>2026-11-18T21:40:00Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;灵肽科技复测文献报道的 107 条 AI 设计抗体结合序列，仅不足 30% 通过实验验证；另设计 116 万条纳米抗体、筛 300 余条做湿实验，其中 221 条靶向 IL-7Rα。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：107条 / 30% / 116万条 / 300余条 / 221条 · 相关方：灵肽科技 / SOTA / IL-7Rα&lt;/p&gt;&lt;p&gt;计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;第三方复现把论文里的 SOTA 成功率压到不足 30%，说明缺口在实验验证闭环，而不是模型设计得不够好。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与自动化评估是硬输入：接入前应要求第三方复现率与统一实验条件，缺任一项只记线索、不进可用基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 107 条复测序列的实验条件是否统一；若第三方通过率仍不足 30%，则判定既往结合案例可靠性存疑，不纳入评估口径。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-18T21:40 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:70cc8a0a1d314807</ns0:id>
-    <ns0:title>[开发者工具与版本] DaisyRose-27B: 1,200-task RL took Qwen3.8 from 5.6% to 12% on Terminal-Bench 4.1</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.radixark.com/blog/daisyrose-27b" />
-    <ns0:published>2026-11-18T19:39:16.047000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;标题称 DaisyRose-27B 用 1,200 项任务的强化学习，把 Qwen3.8 在 Terminal-Bench 4.1 上的成绩从 5.6% 提到 12%，正文摘要仅为评论占位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1,200 / 5.6% / 12% · 相关方：DaisyRose-27B / Qwen3.8 / Terminal-Bench 4.1&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;百分比翻倍看着亮眼，但读数是单一任务集上的结果、摘要又只有 Comments，提升幅度不能直接外推成通用能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 评估条目是提醒：模型增益要连任务集、基线、实验条件一起记，否则 5.6% 到 12% 无法复现也无法横向比较。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按 1,200 项任务在 Terminal-Bench 4.1 复跑一次；若绝对提升低于 6 个百分点，则判定标题读数为特定配置结果，不纳入基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T19:39 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.radixark.com/blog/daisyrose-27b" rel="noopener noreferrer"&gt;https://www.radixark.com/blog/daisyrose-27b&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:8c8cbbc23a03039f</ns0:id>
-    <ns0:title>[开发者工具与版本] HomeView 27.2.1 Update Fixes Siri Bugs</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs" />
-    <ns0:published>2026-11-18T20:41:55.027000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Apple has released HomeView software version 27.2.1, which resolves critical Siri-related bugs. Key fixes include restoring Siri functionality when paired with iOS 27.3 beta devices, ensuring Siri support downloads correctly during Shared Album setup, and preventing unexpected removal from home netw</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 发布 HomeView 27.2.1，摘要列出恢复与 iOS 27.3 beta 配对时的 Siri 功能、修正 Siri 支持下载、避免新增 hub 时被移出家庭网络。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.2.1 / 27.3 · 相关方：Apple / HomeView / Siri&lt;/p&gt;&lt;p&gt;Apple has released HomeView software version 27.2.1, which resolves critical Siri-related bugs. Key fixes include restoring Siri functionality when paired with iOS 27.3 beta devices, ensuring Siri support downloads correctly during Shared Album setup, and preventing unexpected removal from home netw&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一版本号在另一条摘要里被写成「未公布细节」，这里却有三项可核对的修复，信息量取决于来源而非版本本身。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对变更门禁有直接用处：同一版本的多源摘要应分条存储并标注细节完整度，不能因一个来源说无细节就判定无改动。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;逐条核对 3 项修复在官方 release notes 中是否可查；若可查项少于 2 项，则判定细节来自二手转述，降级为线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:41 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:ed5f858793a7ebb2</ns0:id>
-    <ns0:title>[Agent 与工程] Submission 19 of 18 runs: the benchmark where Vow and TypeScript tied</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef" />
-    <ns0:published>2026-11-18T20:12:51.927000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The agent submitted. The judge said no. Then the agent submitted again. That was the one failed Vow submission in my November 2026 hard… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 benchmark 复盘记录了 18 次运行里出现第 19 次提交：agent 被判定否决后又提交一次，Vow 与 TypeScript 最终打平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：19 / 18 · 相关方：Vow / TypeScript&lt;/p&gt;&lt;p&gt;The agent submitted. The judge said no. Then the agent submitted again. That was the one failed Vow submission in my November 2026 hard… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;提交次数与运行次数对不上，说明判定器的拒绝与重跑口径比模型胜负更影响结果，平局结论因此带有前提。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的评估链是反面样本：应把提交次数、判定拒绝、重跑留痕分字段记录，否则打平结论无法复现。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;回放该 benchmark 的 18 次运行日志；若重跑后提交次数与运行次数仍不相等，则判定判定器状态未隔离，不接入自动评测。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:12 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef" rel="noopener noreferrer"&gt;https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:e645e5eedf596b39</ns0:id>
-    <ns0:title>[Agent 与工程] vLLM 0.34.0, Mistral Vibe Desktop, and early critiques of GPT-6.2 Astra</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1" />
-    <ns0:published>2026-11-18T19:53:51.259000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">TL;DR vLLM 0.34.0 changes default GPU memory configurations and block sizes to optimize high-load throughput, Mistral Vibe Desktop… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;vLLM 0.34.0 改动默认 GPU 内存配置与 block size 以优化高负载吞吐，这份周报同时提到 Mistral Vibe Desktop 与对新模型的早期批评。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.34.0 · 相关方：vLLM / Mistral Vibe Desktop&lt;/p&gt;&lt;p&gt;TL;DR vLLM 0.34.0 changes default GPU memory configurations and block sizes to optimize high-load throughput, Mistral Vibe Desktop… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;默认值的改动比新功能更影响现有部署：同一份代码换个版本就可能改变显存占用与吞吐，而用户未必主动改过配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM 自托管与 provider 队列是硬提醒：升级前先固定显存与 block size 做 A/B，别让默认值隐式改变资源基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一高负载用例在旧版与 0.34.0 各跑 3 次；若新版吞吐低于旧版达到 2 次，则判定新默认配置不适用，回退为显式配置。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T19:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1" rel="noopener noreferrer"&gt;https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:ad1343d090244892</ns0:id>
-    <ns0:title>[文档与变更] Bolivia's Madidi National Park shelters 99 bat species, including 7 new to the country</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-bolivia-madidi-national-species-country.html" />
-    <ns0:published>2026-11-18T18:00:15.029000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">A new study has confirmed 100 bat taxa in Madidi National Park, in northwestern Bolivia, including 99 recognized species and one that may be… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究确认玻利维亚 Madidi 国家公园有 100 个蝙蝠分类单元，其中 99 个已确认物种、7 个为该国新记录。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：99 / 7 / 100 · 相关方：Madidi National Park / Bolivia&lt;/p&gt;&lt;p&gt;A new study has confirmed 100 bat taxa in Madidi National Park, in northwestern Bolivia, including 99 recognized species and one that may be… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一段里 99、100、7 是三种计数口径，混读会把「已确认物种」「分类单元」「新记录」当成同一个数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的统计字段是直接提醒：样本量、分类单元数、新增记录数应分列，别在摘要里并成一个漂亮数字。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对原文是否列出 100 个分类单元明细；若无法逐项对应 99 与 7，则判定口径混用，只保留可复核的物种计数。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T18:00 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-bolivia-madidi-national-species-country.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-bolivia-madidi-national-species-country.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:5fc50a830e5a9eda</ns0:id>
-    <ns0:title>[文档与变更] Apple Releases 27.2.1 HomeView Software Update</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-software" />
-    <ns0:published>2026-11-18T18:53:53.965000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">Apple released software version 27.2.1 for the HomeView device, marking its first post-launch update. Apple has not published specific details regarding changes or security fixes, though similar updates on other platforms focused on security. This specific update contains no published CVE entries. U</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 为 HomeView 设备发布 27.2.1 版软件更新，是上市后首次更新，摘要称未公布具体改动或安全修复细节、也未列出 CVE 条目。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.2.1 · 相关方：Apple / HomeView&lt;/p&gt;&lt;p&gt;Apple released software version 27.2.1 for the HomeView device, marking its first post-launch update. Apple has not published specific details regarding changes or security fixes, though similar updates on other platforms focused on security. This specific update contains no published CVE entries. U&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;只给版本号不给改动清单，读者无法判断风险面；「无 CVE 条目」不等于「无安全改动」，两者不能互推。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对变更门禁是反面样本：升级条目应把「版本号 + 改动清单 + CVE 明细」做成必填三元组，缺项就不自动放行。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方 release notes 是否列出改动项；若可逐条核对的修复项少于 2 条，则判定该版本缺可复现依据，不写入变更基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T18:53 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-software" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/18/homeview-27-2-1-software&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
