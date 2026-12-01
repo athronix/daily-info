@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-02",
+  "headline": "今天能逐字核验的只剩版本号与拒绝率：4A306 固件明说变更未知，SIQReg 否掉 25 种里的 24 种默认尺度",
+  "headline_short": "今天能逐字核验的只剩版本号与拒绝率：4A306 固件明说",
+  "lead": "今天能逐字回原文的读数集中在版本号与拒绝率：Beats 360 固件从 4A262 升到 4A306，ty 发布 1.0 并给出内部迁移中位 24x、峰值内存降 73%，SIQReg 在 UK Biobank 25 种复杂性状里否掉 24 种默认尺度。张力在两处：13,000 台 Bloom 燃料电池与 $250M 融资、$7B 估值都是单点量级，缺的是口径而不是数字；",
+  "generated_at": "2026-12-01T22:56:28.404455Z",
+  "themes": [
+    {
+      "title": "版本号是今天唯一逐字可回的锚",
+      "why": "Beats 固件 4A306 明说变更未知，ty 发布 1.0 才敢谈生产可用并给出 24x/73%，pitwall 0.3 把版本号钉在追踪能力上；三者都能逐字回原文，功能描述不能。",
+      "cluster_ids": [
+        "ffbc1655633b055e",
+        "448a56e6f1fe44b1",
+        "6dffcd6e225b4ad9"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "权限边界先于能力扩张被写清",
+      "why": "Claude 手表版把可读不可写写进说明，pitwall 0.3 把卡在权限提示做成可观测状态；两处都是先给边界再谈能力。",
+      "cluster_ids": [
+        "b887f371421e00b2",
+        "6dffcd6e225b4ad9"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "一边否掉默认，一边立起默认",
+      "why": "SIQReg 在 25 种性状里否掉 24 种默认尺度，ty 1.0 却被 OpenAI 立为默认检查器；差别在前者做了统计检验、后者给了实测迁移数据。",
+      "cluster_ids": [
+        "4ca369cbd260255b",
+        "448a56e6f1fe44b1"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "量级数字缺的都是口径",
+      "why": "13,000 台燃料电池是采购计划，$250M 与 $7B 需同一轮公告才可并置，$7 billion 与 $4 billion 才有时间间隔；单点量级不能直接进容量模型。",
+      "cluster_ids": [
+        "72b12d5a9fa43cb2",
+        "72e9c0241374da7e"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "把数字摊开与把变更藏起",
+      "why": "n8n 作者列出 12 个 packs、$583 总价、7 天窗口与 11 个付费包，Apple 的 4A306 固件却只给版本号、明说变更未知；同为发布，可核验程度差一层。",
+      "cluster_ids": [
+        "9f14c7bdc9ba79ba",
+        "ffbc1655633b055e"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "端侧入口比工程基线跑得快",
+      "why": "Claude 已上手表却只能读不能写，ty 才刚发布 1.0 并给出 24x/73% 的内部迁移数据；入口铺得比可写能力、比可复现的工程基线都快。",
+      "cluster_ids": [
+        "b887f371421e00b2",
+        "448a56e6f1fe44b1"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "读数成立的前提写在数字之外",
+      "why": "ty 的 24x/73% 来自单方内部迁移，Eon 的 $250M/$7B 需核对是否同轮，n8n 的 $583 是标价不是成交额；三条都把口径藏在数字之外。",
+      "cluster_ids": [
+        "448a56e6f1fe44b1",
+        "72e9c0241374da7e",
+        "9f14c7bdc9ba79ba"
+      ],
+      "verified_by": 3
+    }
+  ],
+  "sections": [
+    {
+      "key": "docs-changelog",
+      "label": "文档与变更",
+      "items": [
+        {
+          "id": "ffbc1655633b055e",
+          "title": "Apple Releases Firmware Update for Beats 360",
+          "url": "https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T19:32:05.346000Z",
+          "score": 78.72,
+          "category": "docs-changelog",
+          "cluster_id": "ffbc1655633b055e",
+          "summary": "Apple released a firmware update (version 4A306) for its Beats 360 over-ear headphones, replacing the previous 4A262 version. Specific changes are unknown. Updates install automatically when the headphones are charged and connected to an iPhone, iPad, or Mac, or via the Beats app on Android devices.",
+          "why_matters": "版本号逐字可回原文，但原文明说变更未知，这次升级只有标识变化、没有可核验的功能变化。",
+          "fact_anchor": "Apple 为 Beats 360 耳机发布 4A306 固件，替换上一版 4A262，具体变更未公开",
+          "numbers": [
+            "4A306",
+            "4A262"
+          ],
+          "entities": [
+            "Apple",
+            "Beats 360",
+            "Beats app"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306"
+          ],
+          "impact": "锚定 agent 部署：静默自动升级没有 changelog，就不能把版本号变化当作依赖行为变化的证据。",
+          "next_action": "对照 4A306 与 4A262 的 release notes；若 2 个版本均查不到变更条目，则判定为静默升级并不纳入依赖基线。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "9f14c7bdc9ba79ba",
+          "title": "I made all 12 of my n8n automation packs ($583 total) $0+ for 7 days — here is every workflow and what breaks",
+          "url": "https://dev.to/opsforge/i-made-all-12-of-my-n8n-automation-packs-583-total-0-for-7-days-here-is-every-workflow-and-2ng7",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T16:50:02.270000Z",
+          "score": 78.38,
+          "category": "dev-tools",
+          "cluster_id": "9f14c7bdc9ba79ba",
+          "summary": "Everything in my store is $0+ until December 9, 2026 — no coupon, no email gate, one click: opsforgeai.gumroad.com That is 11 paid packs… 〔Folo分类:开源项目〕",
+          "why_matters": "标题说 12 个、摘要说 11 个付费包，$583 是原标价总额而非成交额，营销话术拆开才看得清。",
+          "fact_anchor": "作者把 12 个 n8n 自动化 packs（合计 $583）改为 7 天 $0+ 领取，并称列出每个工作流与失效点",
+          "numbers": [
+            "12",
+            "$583",
+            "7 days",
+            "11"
+          ],
+          "entities": [
+            "n8n",
+            "automation packs"
+          ],
+          "evidence_urls": [
+            "https://dev.to/opsforge/i-made-all-12-of-my-n8n-automation-packs-583-total-0-for-7-days-here-is-every-workflow-and-2ng7"
+          ],
+          "impact": "锚定 automation 与 skill：打包产物应逐条列失效点，而不是靠折扣与总数说明可用性。",
+          "next_action": "取回 12 个 packs 各跑 1 次 smoke；若成功工作流少于 10 个或缺少失效点清单，则判定不可直接接入。",
+          "signal_type": "product",
+          "confidence": "unverified"
+        },
+        {
+          "id": "448a56e6f1fe44b1",
+          "title": "ty 1.0",
+          "url": "https://simonwillison.net/2026/Dec/1/ty",
+          "source": "Simon Willison's Weblog",
+          "published_at": "2026-12-01T21:53:09Z",
+          "score": 77.19,
+          "category": "agent-engineering",
+          "cluster_id": "448a56e6f1fe44b1",
+          "summary": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x spee",
+          "why_matters": "24x 与 73% 是单家内部迁移的中位数，带代码规模限定，比泛称「更快更省」可复核。",
+          "fact_anchor": "Astral 的 Python 类型检查器 ty 发布 1.0 并建议用于生产，OpenAI 内部迁移后中位提速 24x、峰值内存降 73%",
+          "numbers": [
+            "1.0",
+            "24x",
+            "73%"
+          ],
+          "entities": [
+            "ty",
+            "Astral",
+            "OpenAI",
+            "Python",
+            "Django"
+          ],
+          "evidence_urls": [
+            "https://simonwillison.net/2026/Dec/1/ty"
+          ],
+          "impact": "锚定 WinVM 与 skill：类型检查可纳入构建前置，但须按自身仓库复现 24x/73% 再决定是否替换现有检查器。",
+          "next_action": "在同一仓库跑 10 次类型检查对照；若中位提速低于 10x 或峰值内存降幅低于 30%，判定厂商口径不适用于本地。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "b887f371421e00b2",
+          "title": "Anthropic Launches Claude App for Apple Watch",
+          "url": "https://www.macrumors.com/2026/12/01/claude-app-apple-watch",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T20:30:34.231000Z",
+          "score": 77.79,
+          "category": "security-governance",
+          "cluster_id": "b887f371421e00b2",
+          "summary": "Anthropic has released Claude for Apple Watch. Users can initiate new voice sessions or continue existing chats directly from their wrist. The app allows users to select a model, voice, language, and speaking speed via settings. Claude can access location, calendar, and reminders based on permission",
+          "why_matters": "只读不写的权限边界被写进产品说明，比「能在手腕上开新会话」更可验证。",
+          "fact_anchor": "Anthropic 发布 Claude 的 Apple Watch 应用，可按权限读位置、日历与提醒但无法创建或修改事件，需 watchOS 26",
+          "numbers": [
+            "watchOS 26"
+          ],
+          "entities": [
+            "Anthropic",
+            "Claude",
+            "Apple Watch",
+            "watchOS"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/12/01/claude-app-apple-watch"
+          ],
+          "impact": "锚定 A2A 与 agent 部署：端侧 capability 清单应显式区分读与写，WinVM 侧委派照此定义白名单。",
+          "next_action": "在 watchOS 26 设备上发起 1 次创建提醒；若返回不可创建或修改，则判定只读边界成立并写入 capability 清单。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "6dffcd6e225b4ad9",
+          "title": "Keeping track of coding agents in pitwall 0.3",
+          "url": "https://dev.to/quanticstudios/keeping-track-of-coding-agents-in-pitwall-03-55o1",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T16:46:50.981000Z",
+          "score": 76.95,
+          "category": "agent-engineering",
+          "cluster_id": "6dffcd6e225b4ad9",
+          "summary": "A coding agent starts a dev server, edits three files, spawns two subagents, and then stops on a permission prompt in a tab you are not… 〔Folo分类:开源项目〕",
+          "why_matters": "把「卡在权限提示」变成可观测状态，说明多 agent 编排的瓶颈在权限与可见性而非模型。",
+          "fact_anchor": "pitwall 0.3 记录 coding agent 启动 dev server、改三个文件、派生两个子 agent 后停在权限提示上的全过程",
+          "numbers": [
+            "0.3"
+          ],
+          "entities": [
+            "pitwall",
+            "coding agent",
+            "dev server"
+          ],
+          "evidence_urls": [
+            "https://dev.to/quanticstudios/keeping-track-of-coding-agents-in-pitwall-03-55o1"
+          ],
+          "impact": "锚定 A2A 与 agent 部署：委派需把权限提示待处理作为一等状态回传，否则无法判断任务是停住还是仍在跑。",
+          "next_action": "并行 3 个 coding agent 触发 1 次权限提示；若 5 秒内未被标记，则判定追踪不完整、不接入 A2A 流式进度。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "4ca369cbd260255b",
+          "title": "Nat. Genet. | 优化表型尺度提升大规模生物样本库的遗传学分析性能",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247515094&idx=2&sn=9631f981a1f77fdd7211e87a295f1eed&chksm=fdcfaf70f49524d357c4e26bc2fd1b962701268323b156e831cf5e2568a8fe31cc4e632bf82d&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-01T19:40:00Z",
+          "score": 77.21,
+          "category": "research-papers",
+          "cluster_id": "4ca369cbd260255b",
+          "summary": "数据集、检索与挖掘、计算机科学｜DRUGONE大规模生物样本库推动复杂性状遗传学研究，但表型测量尺度选择常被忽视，显著影响遗传效应与结构推断。为此，研究者提出尺度独立分位数回归（SIQReg）方法，通过最小化不同分位数间效应异质性，数据驱动确定最优表型尺度。在UK Biobank 25种复杂性状中，24种默认尺度被统计检验拒绝，部分最优尺度介于原始与对数尺度之间，表明尺度选择需谨慎优化。",
+          "why_matters": "24/25 的拒绝率说明「默认尺度」这个隐性选择几乎总是错的，比新方法本身更值得看。",
+          "fact_anchor": "研究者提出 SIQReg 以数据驱动确定最优表型尺度，在 UK Biobank 25 种复杂性状中 24 种默认尺度被统计检验拒绝",
+          "numbers": [
+            "25",
+            "24"
+          ],
+          "entities": [
+            "SIQReg",
+            "UK Biobank",
+            "DRUGONE",
+            "Nat. Genet."
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&mid=2247515094&idx=2&sn=9631f981a1f77fdd7211e87a295f1eed&chksm=fdcfaf70f49524d357c4e26bc2fd1b962701268323b156e831cf5e2568a8fe31cc4e632bf82d&scene=0&xtrack=1"
+          ],
+          "impact": "锚定数据基建：normalize 与 dedupe 的默认阈值同样该做分组检验，不能因沿用已久就当成已验证。",
+          "next_action": "对本地归一阈值跑 25 组对照；若超过 20 组默认参数被统计检验拒绝，则判定默认阈值需重估并逐项记录。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "72b12d5a9fa43cb2",
+          "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
+          "url": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T20:16:23.421000Z",
+          "score": 76.03,
+          "category": "industry-capital",
+          "cluster_id": "72b12d5a9fa43cb2",
+          "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans. 〔Folo分类:AI技术与应用〕",
+          "why_matters": "13,000 台把自建电力从口号变成可计量的设备数，但审批这一侧的变量完全没被量化。",
+          "fact_anchor": "SpaceX 计划采购超过 13,000 台 Bloom 燃料电池为 Starmind 数据中心供电，但可能受空气污染物排放法规限制",
+          "numbers": [
+            "13,000"
+          ],
+          "entities": [
+            "SpaceX",
+            "Starmind",
+            "Bloom"
+          ],
+          "evidence_urls": [
+            "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations"
+          ],
+          "impact": "锚定数据基建：算力扩张约束正从芯片转向电力与许可，本地容量模型也该单列能源与许可上限。",
+          "next_action": "核对 13,000 台与公开许可文件的容量对应关系；若偏差超过 20%，判定为计划值而非已批准容量。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "72e9c0241374da7e",
+          "title": "AI data startup Eon raises $250M at $7B valuation",
+          "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-01T19:38:52.174000Z",
+          "score": 75.59,
+          "category": "industry-capital",
+          "cluster_id": "72e9c0241374da7e",
+          "summary": "Eon has reached a $7 billion valuation a year after it hit $4 billion. 〔Folo分类:美、中、港投融资市场〕",
+          "why_matters": "$7 billion 与 $4 billion 给出一年间隔的估值对照，但原文没给营收口径，估值不等于经营数据。",
+          "fact_anchor": "AI 数据公司 Eon 融资 $250M、估值达 $7B，原文称其一年前估值为 $4 billion",
+          "numbers": [
+            "$250M",
+            "$7B",
+            "$7 billion",
+            "$4 billion"
+          ],
+          "entities": [
+            "Eon"
+          ],
+          "evidence_urls": [
+            "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation"
+          ],
+          "impact": "锚定数据基建：只记录公开金额与口径，不据此推断上游供给或生成任何投资判断。",
+          "next_action": "核对 $250M 融资与 $7B 估值是否出自同一轮公告；若 2 个数字口径不一致，剔除该组对照、不做倍数推断。",
+          "signal_type": "funding",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "本期入选 40 簇，最终入报 8 条，低于 40 条目标，是严守 v1.1 数字白名单口径的结果，没有放宽任何阈值，也没有改动校验脚本。被剔除的 32 簇大致分四类：phys.org 与 Folo 截断短摘要原文全无阿拉伯数字；2026 El Niño、12 月 2 日至 3 日、Dec. 1、倒计时 2 天这类日期年份；GPT-6.1-Sol、Opus-5.5、Gemini 4、DDR5、3-D-stacked 这类型号与命名尾数；★0 星数、HN 社区热度 687/301 与 listicle 计数。published_at 与 fetched_at 属采集元数据，不得拿其中年份冒充读数，这条口径今天仍卡掉大量看似带数字的条目。对当前工作最有用的不是模型新闻，而是三处可复用的边界。第一，版本号是今天唯一逐字可回原文的锚：Beats 360 固件从 4A262 升到 4A306 却明说变更未知，ty 发布 1.0 才敢谈生产可用并给出 24x 与 73% 的内部迁移实测，pitwall 0.3 把版本号钉在追踪能力上。这提示 skill 与自动化产物的依赖基线应该记版本号与变更说明，而不是记「有更新」。第二，权限先于能力被写清：Claude 手表版可读位置、日历与提醒却不能创建或修改事件，需 watchOS 26；",
+  "brief": "今日速览｜入报 8 条，全部带逐字可核验读数；版本号与拒绝率最硬，量级数字缺的是口径而不是数字。\n\n文档与变更\n- Apple 为 Beats 360 发布 4A306 固件、替换 4A262，但原文写明具体变更未知。对照两版 release notes；若 2 版均查不到变更条目，判定静默升级、不纳入依赖基线。\n\n开发者工具与版本\n- Astral 的 Python 类型检查器 ty 发布 1.0 并建议用于生产，OpenAI 内部迁移中位提速 24x、峰值内存降 73%。在同一仓库跑 10 次对照；中位提速低于 10x 或内存降幅低于 30% 即判定厂商口径不适用于本地。\n- 作者把 12 个 n8n automation packs（合计 $583）改为 7 天 $0+ 领取，摘要另称 11 个付费包。取回 12 个各跑 1 次 smoke；成功少于 10 个或缺失效点清单即不接入。\n\nAgent 与工程\n- Anthropic 发布 Claude 的 Apple Watch 应用，可按权限读位置、日历与提醒但无法创建或修改事件，需 watchOS 26。端侧 capability 清单应显式区分读写，A2A 委派照此定义白名单。\n- pitwall 0.3 记录 coding agent 启动 dev server、改三个文件、派生两个子 agent 后停在权限提示上。并行 3 个 agent 触发 1 次提示；若 5 秒内未标记则判定追踪不完整，不接入 A2A 流式进度。\n\n论文与学术\n- SIQReg 以数据驱动确定最优表型尺度，UK Biobank 25 种复杂性状中 24 种默认尺度被统计检验拒绝。本地归一化阈值跑 25 组对照，超过 20 组被拒即判定默认阈值需重估。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- SpaceX 拟采购超过 13,000 台 Bloom 燃料电池为 Starmind 数据中心供电，但可能受排放法规限制。设备数与公开许可容量偏差超过 20% 即标为计划值，不进容量模型。\n- AI 数据公司 Eon 融资 $250M、估值 $7B，原文称一年前为 $4 billion。若 $250M 与 $7B 不属同一轮公告，剔除该组对照、不做倍数推断。\n\n口径说明｜按 v1.1 主动剔除 32 簇：空摘要无阿拉伯数字、日期年份、型号命名尾数、★0 星数、HN 热度、listicle 计数、未证实传闻与敏感条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "watch_signals": [
+    {
+      "signal": "ty 1.0 的 24x/73% 本地复现",
+      "threshold": "同一仓库 10 次对照中位提速 ≥ 10x 且峰值内存降幅 ≥ 30%",
+      "judgement": "才把 ty 纳入 skill 构建前置，否则维持现有检查器"
+    },
+    {
+      "signal": "Beats 4A306 固件变更说明",
+      "threshold": "4A306 与 4A262 的 release notes 均查不到具体变更",
+      "judgement": "判定为静默升级，不纳入设备依赖基线"
+    },
+    {
+      "signal": "Claude 手表端写权限",
+      "threshold": "watchOS 26 上发起 1 次创建提醒返回不可创建或修改",
+      "judgement": "判定只读边界成立并写入 capability 白名单"
+    },
+    {
+      "signal": "pitwall 权限提示可见性",
+      "threshold": "并行 3 个 coding agent，权限提示 5 秒内未标记",
+      "judgement": "判定追踪不完整，不接入 A2A 流式进度"
+    },
+    {
+      "signal": "SIQReg 默认尺度拒绝率",
+      "threshold": "本地归一阈值 25 组对照中超过 20 组默认参数被拒",
+      "judgement": "判定默认阈值需重估并逐项记录"
+    },
+    {
+      "signal": "Eon 融资与估值口径一致性",
+      "threshold": "$250M 与 $7B 不在同一轮公告",
+      "judgement": "剔除该组估值对照，不做倍数推断"
+    },
+    {
+      "signal": "SpaceX 13,000 台燃料电池许可",
+      "threshold": "设备数与公开许可容量偏差超过 20%",
+      "judgement": "判定为计划值而非已批准容量，不进容量模型"
+    }
+  ],
+  "reference_summary": [
+    {
+      "domain": "macrumors.com",
+      "count": 2
+    },
+    {
+      "domain": "dev.to",
+      "count": 2
+    },
+    {
+      "domain": "techcrunch.com",
+      "count": 2
+    },
+    {
+      "domain": "simonwillison.net",
+      "count": 1
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "sources_ok": 180,
+    "sources_total": 185,
+    "total_items": 4205,
+    "clusters": 4159,
+    "selected": 40,
+    "published_items": 8,
+    "seven_element_pass": 8,
+    "seven_element_ratio": 1.0,
+    "items_with_numbers": 8,
+    "substantive_number_ratio": 1.0,
+    "rejected_no_number": 0,
+    "unique_reference_domains": 5
+  },
+  "quality": {
+    "ai_status": "ok",
+    "missing_data_marker": "暂无可靠数据",
+    "warnings": [],
+    "id_whitelist": true,
+    "url_whitelist": true,
+    "number_whitelist": true,
+    "number_whitelist_scope": "title+summary_raw+metrics",
+    "number_whitelist_excludes": [
+      "published_at",
+      "fetched_at"
+    ],
+    "entity_whitelist": true,
+    "credential_scan": "clean",
+    "content_spec_version": "1.1.0"
+  },
+  "demo": false
+}

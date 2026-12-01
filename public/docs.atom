@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:ffbc1655633b055e</ns0:id>
+    <ns0:title>[文档与变更] Apple Releases Firmware Update for Beats 360</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306" />
+    <ns0:published>2026-12-01T19:32:05.346000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Apple released a firmware update (version 4A306) for its Beats 360 over-ear headphones, replacing the previous 4A262 version. Specific changes are unknown. Updates install automatically when the headphones are charged and connected to an iPhone, iPad, or Mac, or via the Beats app on Android devices.</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 为 Beats 360 耳机发布 4A306 固件，替换上一版 4A262，具体变更未公开&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4A306 / 4A262 · 相关方：Apple / Beats 360 / Beats app&lt;/p&gt;&lt;p&gt;Apple released a firmware update (version 4A306) for its Beats 360 over-ear headphones, replacing the previous 4A262 version. Specific changes are unknown. Updates install automatically when the headphones are charged and connected to an iPhone, iPad, or Mac, or via the Beats app on Android devices.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;版本号逐字可回原文，但原文明说变更未知，这次升级只有标识变化、没有可核验的功能变化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署：静默自动升级没有 changelog，就不能把版本号变化当作依赖行为变化的证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 4A306 与 4A262 的 release notes；若 2 个版本均查不到变更条目，则判定为静默升级并不纳入依赖基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T19:32 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-01:806a7ddd101f6987</ns0:id>
     <ns0:title>[文档与变更] Week Progress</ns0:title>

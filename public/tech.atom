@@ -5,10 +5,60 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-30T22:53:07.860102Z</ns0:updated>
+  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:4ca369cbd260255b</ns0:id>
+    <ns0:title>[论文与学术] Nat. Genet. | 优化表型尺度提升大规模生物样本库的遗传学分析性能</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247515094&amp;idx=2&amp;sn=9631f981a1f77fdd7211e87a295f1eed&amp;chksm=fdcfaf70f49524d357c4e26bc2fd1b962701268323b156e831cf5e2568a8fe31cc4e632bf82d&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-12-01T19:40:00Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="research-papers" label="论文与学术" />
+    <ns0:summary type="text">数据集、检索与挖掘、计算机科学｜DRUGONE大规模生物样本库推动复杂性状遗传学研究，但表型测量尺度选择常被忽视，显著影响遗传效应与结构推断。为此，研究者提出尺度独立分位数回归（SIQReg）方法，通过最小化不同分位数间效应异质性，数据驱动确定最优表型尺度。在UK Biobank 25种复杂性状中，24种默认尺度被统计检验拒绝，部分最优尺度介于原始与对数尺度之间，表明尺度选择需谨慎优化。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;研究者提出 SIQReg 以数据驱动确定最优表型尺度，在 UK Biobank 25 种复杂性状中 24 种默认尺度被统计检验拒绝&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：25 / 24 · 相关方：SIQReg / UK Biobank / DRUGONE / Nat. Genet.&lt;/p&gt;&lt;p&gt;数据集、检索与挖掘、计算机科学｜DRUGONE大规模生物样本库推动复杂性状遗传学研究，但表型测量尺度选择常被忽视，显著影响遗传效应与结构推断。为此，研究者提出尺度独立分位数回归（SIQReg）方法，通过最小化不同分位数间效应异质性，数据驱动确定最优表型尺度。在UK Biobank 25种复杂性状中，24种默认尺度被统计检验拒绝，部分最优尺度介于原始与对数尺度之间，表明尺度选择需谨慎优化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;24/25 的拒绝率说明「默认尺度」这个隐性选择几乎总是错的，比新方法本身更值得看。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：normalize 与 dedupe 的默认阈值同样该做分组检验，不能因沿用已久就当成已验证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对本地归一阈值跑 25 组对照；若超过 20 组默认参数被统计检验拒绝，则判定默认阈值需重估并逐项记录。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-01T19:40 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515094&amp;amp;idx=2&amp;amp;sn=9631f981a1f77fdd7211e87a295f1eed&amp;amp;chksm=fdcfaf70f49524d357c4e26bc2fd1b962701268323b156e831cf5e2568a8fe31cc4e632bf82d&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247515094&amp;amp;idx=2&amp;amp;sn=9631f981a1f77fdd7211e87a295f1eed&amp;amp;chksm=fdcfaf70f49524d357c4e26bc2fd1b962701268323b156e831cf5e2568a8fe31cc4e632bf82d&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:6dffcd6e225b4ad9</ns0:id>
+    <ns0:title>[Agent 与工程] Keeping track of coding agents in pitwall 0.3</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/quanticstudios/keeping-track-of-coding-agents-in-pitwall-03-55o1" />
+    <ns0:published>2026-12-01T16:46:50.981000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">A coding agent starts a dev server, edits three files, spawns two subagents, and then stops on a permission prompt in a tab you are not… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;pitwall 0.3 记录 coding agent 启动 dev server、改三个文件、派生两个子 agent 后停在权限提示上的全过程&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.3 · 相关方：pitwall / coding agent / dev server&lt;/p&gt;&lt;p&gt;A coding agent starts a dev server, edits three files, spawns two subagents, and then stops on a permission prompt in a tab you are not… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把「卡在权限提示」变成可观测状态，说明多 agent 编排的瓶颈在权限与可见性而非模型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 A2A 与 agent 部署：委派需把权限提示待处理作为一等状态回传，否则无法判断任务是停住还是仍在跑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;并行 3 个 coding agent 触发 1 次权限提示；若 5 秒内未被标记，则判定追踪不完整、不接入 A2A 流式进度。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T16:46 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/quanticstudios/keeping-track-of-coding-agents-in-pitwall-03-55o1" rel="noopener noreferrer"&gt;https://dev.to/quanticstudios/keeping-track-of-coding-agents-in-pitwall-03-55o1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:448a56e6f1fe44b1</ns0:id>
+    <ns0:title>[开发者工具与版本] ty 1.0</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Dec/1/ty" />
+    <ns0:published>2026-12-01T21:53:09Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="开发者工具与版本" />
+    <ns0:summary type="text">ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now "recommend it for production use". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x spee</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Astral 的 Python 类型检查器 ty 发布 1.0 并建议用于生产，OpenAI 内部迁移后中位提速 24x、峰值内存降 73%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.0 / 24x / 73% · 相关方：ty / Astral / OpenAI / Python / Django&lt;/p&gt;&lt;p&gt;ty 1.0 Astral&amp;#x27;s fast type checker for Python has hit 1.0, and they now &amp;quot;recommend it for production use&amp;quot;. ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x spee&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;24x 与 73% 是单家内部迁移的中位数，带代码规模限定，比泛称「更快更省」可复核。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与 skill：类型检查可纳入构建前置，但须按自身仓库复现 24x/73% 再决定是否替换现有检查器。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在同一仓库跑 10 次类型检查对照；若中位提速低于 10x 或峰值内存降幅低于 30%，判定厂商口径不适用于本地。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-12-01T21:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Dec/1/ty" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Dec/1/ty&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:9f14c7bdc9ba79ba</ns0:id>
+    <ns0:title>[开发者工具与版本] I made all 12 of my n8n automation packs ($583 total) $0+ for 7 days — here is every workflow and what breaks</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/opsforge/i-made-all-12-of-my-n8n-automation-packs-583-total-0-for-7-days-here-is-every-workflow-and-2ng7" />
+    <ns0:published>2026-12-01T16:50:02.270000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Everything in my store is $0+ until December 9, 2026 — no coupon, no email gate, one click: opsforgeai.gumroad.com That is 11 paid packs… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;作者把 12 个 n8n 自动化 packs（合计 $583）改为 7 天 $0+ 领取，并称列出每个工作流与失效点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：12 / $583 / 7 days / 11 · 相关方：n8n / automation packs&lt;/p&gt;&lt;p&gt;Everything in my store is $0+ until December 9, 2026 — no coupon, no email gate, one click: opsforgeai.gumroad.com That is 11 paid packs… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;标题说 12 个、摘要说 11 个付费包，$583 是原标价总额而非成交额，营销话术拆开才看得清。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 与 skill：打包产物应逐条列失效点，而不是靠折扣与总数说明可用性。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;取回 12 个 packs 各跑 1 次 smoke；若成功工作流少于 10 个或缺少失效点清单，则判定不可直接接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T16:50 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/opsforge/i-made-all-12-of-my-n8n-automation-packs-583-total-0-for-7-days-here-is-every-workflow-and-2ng7" rel="noopener noreferrer"&gt;https://dev.to/opsforge/i-made-all-12-of-my-n8n-automation-packs-583-total-0-for-7-days-here-is-every-workflow-and-2ng7&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:ffbc1655633b055e</ns0:id>
+    <ns0:title>[文档与变更] Apple Releases Firmware Update for Beats 360</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306" />
+    <ns0:published>2026-12-01T19:32:05.346000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Apple released a firmware update (version 4A306) for its Beats 360 over-ear headphones, replacing the previous 4A262 version. Specific changes are unknown. Updates install automatically when the headphones are charged and connected to an iPhone, iPad, or Mac, or via the Beats app on Android devices.</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 为 Beats 360 耳机发布 4A306 固件，替换上一版 4A262，具体变更未公开&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4A306 / 4A262 · 相关方：Apple / Beats 360 / Beats app&lt;/p&gt;&lt;p&gt;Apple released a firmware update (version 4A306) for its Beats 360 over-ear headphones, replacing the previous 4A262 version. Specific changes are unknown. Updates install automatically when the headphones are charged and connected to an iPhone, iPad, or Mac, or via the Beats app on Android devices.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;版本号逐字可回原文，但原文明说变更未知，这次升级只有标识变化、没有可核验的功能变化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署：静默自动升级没有 changelog，就不能把版本号变化当作依赖行为变化的证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 4A306 与 4A262 的 release notes；若 2 个版本均查不到变更条目，则判定为静默升级并不纳入依赖基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T19:32 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/12/01/beats-360-firmare-4a306&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-01:cfb6ff2f94d1a94e</ns0:id>
     <ns0:title>[产业与资本] A practical guide to Giving Tuesday</ns0:title>
@@ -958,55 +1008,5 @@
     <ns0:category term="agent-engineering" label="Agent 与工程" />
     <ns0:summary type="text">What's changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn't look like a complete rule Added</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code 发布 v2.1.326，支持 agent teams 下开启 Code Mode，并对 --allowedTools 不完整规则与 managed-mcp.json 致 MCP servers 停载新增提示。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.326 · 相关方：Code Mode / MCP servers / managed-mcp.json / --allowedTools&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added support for turning on Code Mode while agent teams are enabled; if you already turned it on, sessions with teams on now start in Code Mode Added a startup warning when an --allowedTools, --disallowedTools or --tools value has an entry that doesn&amp;#x27;t look like a complete rule Added&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把 agent 团队、工具白名单与 MCP 加载失败都做成启动期可见提示，说明配置错误正被当作可诊断事件。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;直接对应 MCP/A2A 链路：--allowedTools 规则校验与 managed-mcp.json 的优先级提示，可照搬到我们的 agent 部署前检查，减少静默降级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;构造 3 条不完整 --allowedTools 规则启动一次；若 3 条均未触发启动警告，则判定该门禁无效，改用外部配置校验。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-16T22:11 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.326" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.326&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:9781145a655dc727</ns0:id>
-    <ns0:title>[文档与变更] Early Apple Watch Black Friday Deals Arrive With Series 12 Hitting New Record Lows</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/15/early-apple-watch-black-friday-deals" />
-    <ns0:published>2026-11-15T17:59:53.286000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">Amazon and Best Buy are offering early Black Friday discounts on Apple Watch Series 12, reducing prices by $70 across Aluminum, Titanium, and Ceramic models. These new low prices apply to both 42mm and 46mm sizes in GPS and Cellular variations. Retailers like Amazon and Best Buy are currently sellin</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Amazon 与 Best Buy 提前给出 Apple Watch Series 12 的黑五折扣，降价 $70，覆盖 42mm 与 46mm 尺寸。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：70 / 42mm / 46mm · 相关方：Apple Watch Series 12 / Amazon / Best Buy&lt;/p&gt;&lt;p&gt;Amazon and Best Buy are offering early Black Friday discounts on Apple Watch Series 12, reducing prices by $70 across Aluminum, Titanium, and Ceramic models. These new low prices apply to both 42mm and 46mm sizes in GPS and Cellular variations. Retailers like Amazon and Best Buy are currently sellin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一折扣同时给出金额与尺寸覆盖，是少数把促销口径写全的读数，便于判断适用范围而非只看标题价。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：消费电子促销与我们的 agent/数据基建关注面无关，此处仅作为可核验读数完整性的对照样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若后续出现同型号更高折扣，比较 $70 是否被突破；差额超过 $70 时判定 record low 表述失效，不再引用该条作为极值。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T17:59 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/15/early-apple-watch-black-friday-deals" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/15/early-apple-watch-black-friday-deals&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:042b8471176f671c</ns0:id>
-    <ns0:title>[文档与变更] Italy orders Meta to pay $887M for not obtaining specific consent over user photos</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.engadget.com/2317185/italy-orders-meta-to-pay-887m-for-not-obtaining-specific-consent-over-user-photos" />
-    <ns0:published>2026-11-15T17:44:06.463000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">Meta is reportedly planning to appeal the fine. 〔Folo分类:新奇产品〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;意大利监管机构就未取得用户照片的特定同意，要求 Meta 支付 $887M，Meta 计划提起上诉。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：887 · 相关方：Meta / Italy&lt;/p&gt;&lt;p&gt;Meta is reportedly planning to appeal the fine. 〔Folo分类:新奇产品〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把同意这一细粒度合规要求直接折算成可计量罚款，说明数据采集的授权粒度有明确的财务后果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对应我们的数据基建与凭据治理：采集或留存涉及用户内容时，同意范围与用途需可追溯，否则口径风险会外溢到产物。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对本地采集是否留存用户照片类字段，若存在且无逐项同意记录，则在下一次产物落盘前移除该字段并记为整改项。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T17:44 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.engadget.com/2317185/italy-orders-meta-to-pay-887m-for-not-obtaining-specific-consent-over-user-photos" rel="noopener noreferrer"&gt;https://www.engadget.com/2317185/italy-orders-meta-to-pay-887m-for-not-obtaining-specific-consent-over-user-photos&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:1a391f32e27ef31a</ns0:id>
-    <ns0:title>[文档与变更] 派早报：Microsoft 365 服务在 19 小时全球宕机后恢复</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://sspai.com/post/119119" />
-    <ns0:published>2026-11-15T23:24:34.371000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">Microsoft 365 services resumed after a 19-hour global outage. The briefing also covers several other topics: domestic frontier AI models exhibiting Blackwell GPU features, a US-wide aviation halt caused by cable replacement, a petition with over 100,000 signatures demanding Jensen Huang's reinstatem</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;派早报汇总 Microsoft 365 在 19 小时全球宕机后恢复，并提到超 100,000 签名的请愿与 Blackwell GPU 特征等数条动态。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：19 / 100,000 · 相关方：Microsoft 365 / Blackwell / Tesla Cybercab&lt;/p&gt;&lt;p&gt;Microsoft 365 services resumed after a 19-hour global outage. The briefing also covers several other topics: domestic frontier AI models exhibiting Blackwell GPU features, a US-wide aviation halt caused by cable replacement, a petition with over 100,000 signatures demanding Jensen Huang&amp;#x27;s reinstatem&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;一次长时宕机与多条产业动态被压进同一条早报，暴露聚合源把不同证据等级的读数并列的问题。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对我们的采集链是反面参照：多话题聚合条目不宜作为单一事实源，入库前需按事件拆分与标注，避免数字串台。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;把该条按事件拆成独立记录，若 19 小时与 100,000 两个读数无法各自找到一手来源，则判定为聚合噪声并降级为线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T23:24 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://sspai.com/post/119119" rel="noopener noreferrer"&gt;https://sspai.com/post/119119&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:28b10992cceb6449</ns0:id>
-    <ns0:title>[开发者工具与版本] Preserving 30 Years of Salon Journalism</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism" />
-    <ns0:published>2026-11-15T23:00:11.491000Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇存档主题文章以 30 Years 为题记录对 Salon 新闻的保存跨度，摘要区仅留 Comments 未给更多细节。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：30 · 相关方：Salon&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;长周期网页存档是可核验的时间跨度数字，提醒数据基建里保留多久本身是一项需要明示的口径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对应我们的归档与去重策略：30 年跨度提示长期留存不能只靠摘要，需保留原始快照与可追溯时间戳。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照本地归档保留窗口，若窗口明显短于该量级且无原始快照，则补一份不可变快照清单后再谈长期可用。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-15T23:00 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism" rel="noopener noreferrer"&gt;https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-16:2cff81e9a05646a1</ns0:id>
-    <ns0:title>[开发者工具与版本] langchain-groq==1.2.0</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0" />
-    <ns0:published>2026-11-15T21:49:10Z</ns0:published>
-    <ns0:updated>2026-11-16T02:01:41.758063Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="开发者工具与版本" />
-    <ns0:summary type="text">Changes since langchain-groq==1.1.3 fix(groq): specify reasoning_effort in integration tests (#41886) fix(groq,mistralai,xai): bump deps (#41884) release(groq): 1.2.0 (#41856) feat(groq): route ChatGroq through LangSmith gateway (#41837) feat(partners): Remove EOL'd Python 3.10 from partner packages</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;LangChain 发布 langchain-groq 1.2.0，相对 1.1.3 在集成测试中显式指定 reasoning_effort，并把 ChatGroq 改走 LangSmith gateway。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.2.0 / 1.1.3 · 相关方：langchain-groq / LangSmith / ChatGroq&lt;/p&gt;&lt;p&gt;Changes since langchain-groq==1.1.3 fix(groq): specify reasoning_effort in integration tests (#41886) fix(groq,mistralai,xai): bump deps (#41884) release(groq): 1.2.0 (#41856) feat(groq): route ChatGroq through LangSmith gateway (#41837) feat(partners): Remove EOL&amp;#x27;d Python 3.10 from partner packages&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;与 mistralai 包同批改走 gateway，说明这是平台级路由调整而非单个 provider 的修复，跨包一致性需一起验证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 链路里经 LangChain 调用 Groq 的部分是一次隐性依赖变更，升级会影响网关鉴权与超时配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;把 groq 与 mistralai 两个包同时升级后跑统一回归；若任一包出现 reasoning_effort 被忽略或超时错误，则整批回滚到 1.1.3/1.1.6。&lt;/p&gt;&lt;p&gt;来源：LangChain Releases · 发布于 2026-11-15T21:49 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0" rel="noopener noreferrer"&gt;https://github.com/langchain-ai/langchain/releases/tag/langchain-groq%3D%3D1.2.0&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

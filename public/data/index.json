@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-11-30T22:53:07.860102Z",
+  "generated_at": "2026-12-01T22:56:28.404455Z",
   "dates": [
+    {
+      "date": "2026-12-02",
+      "headline": "今天能逐字核验的只剩版本号与拒绝率：4A306 固件明说变更未知，SIQReg 否掉 25 种里的 24 种默认尺度",
+      "lead": "今天能逐字回原文的读数集中在版本号与拒绝率：Beats 360 固件从 4A262 升到 4A306，ty 发布 1.0 并给出内部迁移中位 24x、峰值内存降 73%，SIQReg 在 UK Biobank 25 种复杂性状里否掉 24 种默认尺度。张力在两处：13,000 台 Bloom 燃料电池与 $250M 融资、$7B 估值都是单点量级，缺的是口径而不是数字；",
+      "demo": false,
+      "stats": {
+        "sources_ok": 180,
+        "sources_total": 185,
+        "total_items": 4205,
+        "clusters": 4159,
+        "selected": 40,
+        "published_items": 8,
+        "seven_element_pass": 8,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 8,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 5
+      },
+      "section_count": 5,
+      "item_count": 8,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 5
+    },
     {
       "date": "2026-12-01",
       "headline": "今天能逐字核验的只剩版本号与百分比：两个 98% 级降本仍是单方基准，而未分流率与泄露率反倒给出了能写进验收的硬边界",

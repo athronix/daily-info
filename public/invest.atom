@@ -5,10 +5,30 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-11-30T02:23:08.607527Z</ns0:updated>
+  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:72e9c0241374da7e</ns0:id>
+    <ns0:title>[产业与资本] AI data startup Eon raises $250M at $7B valuation</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation" />
+    <ns0:published>2026-12-01T19:38:52.174000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">Eon has reached a $7 billion valuation a year after it hit $4 billion. 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AI 数据公司 Eon 融资 $250M、估值达 $7B，原文称其一年前估值为 $4 billion&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$250M / $7B / $7 billion / $4 billion · 相关方：Eon&lt;/p&gt;&lt;p&gt;Eon has reached a $7 billion valuation a year after it hit $4 billion. 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$7 billion 与 $4 billion 给出一年间隔的估值对照，但原文没给营收口径，估值不等于经营数据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：只记录公开金额与口径，不据此推断上游供给或生成任何投资判断。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 $250M 融资与 $7B 估值是否出自同一轮公告；若 2 个数字口径不一致，剔除该组对照、不做倍数推断。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T19:38 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-02:72b12d5a9fa43cb2</ns0:id>
+    <ns0:title>[产业与资本] SpaceX wants to power Starmind data center by skirting major source air pollution regulations</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations" />
+    <ns0:published>2026-12-01T20:16:23.421000Z</ns0:published>
+    <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans. 〔Folo分类:AI技术与应用〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;SpaceX 计划采购超过 13,000 台 Bloom 燃料电池为 Starmind 数据中心供电，但可能受空气污染物排放法规限制&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：13,000 · 相关方：SpaceX / Starmind / Bloom&lt;/p&gt;&lt;p&gt;SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans. 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;13,000 台把自建电力从口号变成可计量的设备数，但审批这一侧的变量完全没被量化。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：算力扩张约束正从芯片转向电力与许可，本地容量模型也该单列能源与许可上限。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 13,000 台与公开许可文件的容量对应关系；若偏差超过 20%，判定为计划值而非已批准容量。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-01T20:16 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-11-30:857bee03566e0330</ns0:id>
     <ns0:title>[市场与投资] 两市融资余额增加85.2亿元</ns0:title>
