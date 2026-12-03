@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-03T02:34:22.104299Z",
+  "generated_at": "2026-12-03T23:01:00.633682Z",
   "base_url": "https://daily-info.local",
   "counts": {
     "all": 100,
     "high-signal": 100,
     "tech": 100,
-    "invest": 79,
-    "docs": 35
+    "invest": 80,
+    "docs": 37
   },
   "profiles": [
     {

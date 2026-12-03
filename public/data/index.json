@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-03T02:34:22.104299Z",
+  "generated_at": "2026-12-03T23:01:00.633682Z",
   "dates": [
+    {
+      "date": "2026-12-04",
+      "headline": "17 个新 connector 与 0.39-second 延迟都能回原文，5,650 台引擎与 ~90% 降本却缺基线",
+      "lead": "今天能逐字回原文的读数是 17 个新增 connector、0.39-second 延迟与版本号 0.40.20：GitHub Copilot 用 GitHub 验证的 MCP server 把可连服务扩到 30 多个。张力在两处：RailCall 的 5,650 台引擎与 ~90% 降本、Amazon Ergo 的 1.1 万亿参数都只有单源宣称、不给基线；而 $499 与 $549 的差价反倒能分项核对。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 182,
+        "sources_total": 185,
+        "total_items": 2883,
+        "clusters": 2790,
+        "selected": 40,
+        "published_items": 12,
+        "seven_element_pass": 12,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 12,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 10
+      },
+      "section_count": 6,
+      "item_count": 12,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 10
+    },
     {
       "date": "2026-12-03",
       "headline": "入口在扩、隔离在缩：16 个 agent 仅 5 个默认独占沙箱，v2.1.335 仍把远程 MCP 接进 claude.ai",

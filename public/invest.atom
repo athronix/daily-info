@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+  <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:b8496102640471a4</ns0:id>
+    <ns0:title>[产业与资本] Cognition reaches $78B valuation just 3 months after hitting $48B</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b" />
+    <ns0:published>2026-12-03T21:43:28.294000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Cognition 在达到 $48B 估值 3 months 后升至 $78B，原文称年度化收入运行率由公司自述&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$78B / $48B / 3 months · 相关方：Cognition&lt;/p&gt;&lt;p&gt;Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两个估值与间隔月数都可回原文，但收入口径是「公司自述」，与估值不在同一证据层级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：此类条目只作公开数据陈述，不生成投资判断；收入自述需与独立披露分开存放。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 $78B 与 $48B 的公开披露日期；若找不到独立出处，判定为公司自述并标注 unverified，不进结论库。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T21:43 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-03:3008f3fd479d24e2</ns0:id>
     <ns0:title>[产业与资本] AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</ns0:title>

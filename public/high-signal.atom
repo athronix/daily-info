@@ -5,10 +5,130 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/high-signal.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+  <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:175842816abc81fc-c</ns0:id>
+    <ns0:title>[安全与治理] Critical 21-year-old Linux flaw lets hackers bypass firewall rules</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules" />
+    <ns0:published>2026-12-03T20:12:29Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="community" label="安全与治理" />
+    <ns0:summary type="text">21-year-old 是漏洞存续年限，可回标题核对；同簇的 48/14 只是社区热度，不该当读数。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一个存在 21-year-old 的 Linux 漏洞被报道可让攻击者绕过防火墙规则，摘要为空且仅有标题与社区指标&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：21-year-old · 相关方：Linux&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;21-year-old 是漏洞存续年限，可回标题核对；同簇的 48/14 只是社区热度，不该当读数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与数据基建：安全条目的摘要缺失应显式留痕，不能靠 HN 分数补足事实层。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对公告中的漏洞编号与影响版本；若查不到 21-year-old 对应的引入版本，判定为标题描述、不进漏洞台账。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-12-03T20:12 UTC · 归类：community&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules" rel="noopener noreferrer"&gt;https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules&lt;/a&gt;&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQbklleU5ZUVh0YW5yeXdmdnVuRnBSVUZILWRWTkIyM1lIcWYya2dlSzExQnptYlFPLWpOaFJYb3NCVUZzY3JBZER4LVR0aS1UZUpjMC1WTXNYd01Rak9uUVRJX0Rmd2VIeThyRFMxcnpTMHZydWd3NjhWTHVEQkd3aXJPX2ZLcmVsbDVGZFltWXoybzRBYnJTOC0xcmRzYng3dUphUXdxa2MyWV9RYm9YUzdPYmQ?oc=5" rel="noopener noreferrer"&gt;https://news.google.com/rss/articles/CBMitAFBVV95cUxQbklleU5ZUVh0YW5yeXdmdnVuRnBSVUZILWRWTkIyM1lIcWYya2dlSzExQnptYlFPLWpOaFJYb3NCVUZzY3JBZER4LVR0aS1UZUpjMC1WTXNYd01Rak9uUVRJX0Rmd2VIeThyRFMxcnpTMHZydWd3NjhWTHVEQkd3aXJPX2ZLcmVsbDVGZFltWXoybzRBYnJTOC0xcmRzYng3dUphUXdxa2MyWV9RYm9YUzdPYmQ?oc=5&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:f60a034839a9df89</ns0:id>
+    <ns0:title>[安全与治理] Why Single-Model $200/mo Cloud AI Loses to a 20-Model Composer Flywheel, 5,650 $0 Verified Engines &amp; Zero-Permission Browser Control</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/nick_railcall/why-single-model-200mo-cloud-ai-loses-to-a-20-model-composer-flywheel-5650-0-verified-engines-1ghl" />
+    <ns0:published>2026-12-03T21:46:49.720000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="security-governance" label="安全与治理" />
+    <ns0:summary type="text">Paying $200/month per flat single-model cloud AI seat breaks down in two places on real production engineering: you overpay by ~90% on the… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇推广文以 $200/mo 单模型席位对比 20-Model Composer Flywheel，称有 5,650 台验证引擎与 ~90% 超额支出&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$200/mo / 20-Model / 5,650 / ~90% · 相关方：Cloud AI / Composer Flywheel / Verified Engines&lt;/p&gt;&lt;p&gt;Paying $200/month per flat single-model cloud AI seat breaks down in two places on real production engineering: you overpay by ~90% on the… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;5,650 与 ~90% 都没有任务集、基线或引擎清单，数字越具体越需要独立证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 与 skill：营销式降本宣称不能替换现有调用链，须先标 unverified 再做同任务集复算。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用同一组 20 个任务复算成本；若降幅低于 ~90% 或拿不到 5,650 台引擎清单，判定宣称不成立。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T21:46 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/nick_railcall/why-single-model-200mo-cloud-ai-loses-to-a-20-model-composer-flywheel-5650-0-verified-engines-1ghl" rel="noopener noreferrer"&gt;https://dev.to/nick_railcall/why-single-model-200mo-cloud-ai-loses-to-a-20-model-composer-flywheel-5650-0-verified-engines-1ghl&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:224ade126457be63</ns0:id>
+    <ns0:title>[论文与学术] Monarch butterfly migration patterns reveal overwintering and breeding on Mississippi coast</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html" />
+    <ns0:published>2026-12-03T19:50:01.447000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="论文与学术" />
+    <ns0:summary type="text">Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究发现帝王蝶每年沿 Mississippi coast 完成 3,000-mile（4,800-kilometer）迁徙并在当地越冬与繁殖&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：3,000-mile / 4,800-kilometer · 相关方：Mississippi coast / eastern monarchs&lt;/p&gt;&lt;p&gt;Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一距离给英里与公里两种单位，比「数千公里」更便于与既有观测序列对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：量值必须带单位，单位换算可交叉校验，归一链路不该只存裸数字。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;换算核对 3,000-mile 与 4,800-kilometer 是否一致；若偏差超过 5%，判定单位标注有误、不采用该读数。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T19:50 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:03a45b5d70b86fba</ns0:id>
+    <ns0:title>[论文与学术] Milky Way's gravity is quietly making 'hot Jupiters,' study finds</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html" />
+    <ns0:published>2026-12-03T18:10:02.451000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="research-papers" label="论文与学术" />
+    <ns0:summary type="text">The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of "hot Jupiters" and some of the… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究称银河系引力对相距较远双星的作用，最多可解释 40% 的 hot Jupiters 成因&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：40% · 相关方：Milky Way / hot Jupiters&lt;/p&gt;&lt;p&gt;The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of &amp;quot;hot Jupiters&amp;quot; and some of the… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;40% 带「up to」上限，是明确的可证伪比例，而非「部分成因」这类无边界表述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：比例结论必须带上界与样本口径，日更采集里的占比统计同理。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;查论文是否给出 40% 对应的样本量与置信区间；若缺任一，判定为上限估计、不进结论库。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T18:10 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:b8496102640471a4</ns0:id>
+    <ns0:title>[产业与资本] Cognition reaches $78B valuation just 3 months after hitting $48B</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b" />
+    <ns0:published>2026-12-03T21:43:28.294000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Cognition 在达到 $48B 估值 3 months 后升至 $78B，原文称年度化收入运行率由公司自述&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$78B / $48B / 3 months · 相关方：Cognition&lt;/p&gt;&lt;p&gt;Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两个估值与间隔月数都可回原文，但收入口径是「公司自述」，与估值不在同一证据层级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：此类条目只作公开数据陈述，不生成投资判断；收入自述需与独立披露分开存放。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 $78B 与 $48B 的公开披露日期；若找不到独立出处，判定为公司自述并标注 unverified，不进结论库。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T21:43 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:24db88872f96ce2d</ns0:id>
+    <ns0:title>[产业与资本] Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn" />
+    <ns0:published>2026-12-03T20:00:00.121000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="产业与资本" />
+    <ns0:summary type="text">Two of Jeff Bezos' companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of… 〔Folo分类:高新科技应用〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Amazon 向 Blue Origin 的 New Glenn 下单 120 次发射，原文称为破纪录的火箭交易&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：120 · 相关方：Amazon / Blue Origin / New Glenn / Jeff Bezos&lt;/p&gt;&lt;p&gt;Two of Jeff Bezos&amp;#x27; companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of… 〔Folo分类:高新科技应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;120 是订单次数而非金额，把「megadeal」压成可核对的量，交易金额仍未披露。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：大额交易只记可核验的次数与主体，不推断未披露金额或排期。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方公告中的 120 次口径；若次数或运载型号与原文不符，判定为单源转述、不进结构化交易表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T20:00 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn" rel="noopener noreferrer"&gt;https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:7c0d1b722dd711ee</ns0:id>
+    <ns0:title>[产业与资本] Sony is offering preorders for refurbished PS5s — this is where we’re at</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders" />
+    <ns0:published>2026-12-03T20:13:23.770000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="dev-tools" label="产业与资本" />
+    <ns0:summary type="text">Sony is accepting preorders for refurbished PlayStation 5 Slim consoles ahead of a December 18 release. The digital edition costs $499 with a red controller, while the disc version costs $549 with a black controller. Both are $100 cheaper than new models and include a 12-month Sony warranty. They ma</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Sony 开放翻新 PlayStation 5 Slim 预购，数字版 $499、光驱版 $549，均比新机便宜 $100 并含 12-month 保修&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$499 / $549 / $100 / 12-month · 相关方：Sony / PlayStation 5 Slim&lt;/p&gt;&lt;p&gt;Sony is accepting preorders for refurbished PlayStation 5 Slim consoles ahead of a December 18 release. The digital edition costs $499 with a red controller, while the disc version costs $549 with a black controller. Both are $100 cheaper than new models and include a 12-month Sony warranty. They ma&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两个售价、差价与保修期分项列出，「翻新更划算」因此可以逐项回原文核对。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与设备基线：这是消费硬件供货口径，与当前 agent 部署链路暂无直接影响，故只记公开读数、不纳入依赖清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官网 $499、$549 与 12-month 保修；若任一项不符或差价小于 $100，判定该条价格记录失效。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T20:13 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders" rel="noopener noreferrer"&gt;https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:99cb5b27fae6c4be</ns0:id>
+    <ns0:title>[模型与研究] 亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.oschina.net/news/504039/amazon-ergo" />
+    <ns0:published>2026-12-03T09:27:54.940000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇中文资讯称亚马逊发布首个开放权重模型 Amazon Ergo，1.1 万亿参数，每百万 token 输入 1 美元、输出 3 美元，每秒 400 个以上输出 token&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.1 万亿 / 1 美元 / 3 美元 / 400 · 相关方：Amazon Ergo / FMR / 亚马逊&lt;/p&gt;&lt;p&gt;亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;参数、定价与吞吐三组读数都很具体，却只有单源、未给官方模型卡或独立佐证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 automation：单源规格不能替换本地路由，先按 unverified 记录再决定是否接入。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方模型卡；若查不到 1.1 万亿参数与 1 美元/3 美元定价，判定为单源宣称，不写入模型路由表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T09:27 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.oschina.net/news/504039/amazon-ergo" rel="noopener noreferrer"&gt;https://www.oschina.net/news/504039/amazon-ergo&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:2f4e54ac26fb8f34</ns0:id>
+    <ns0:title>[Agent 与工程] Connect Azure DevOps, Trello, Cypress, and more to Copilot</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot" />
+    <ns0:published>2026-12-03T20:05:47Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Bl</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;GitHub Copilot 新增 17 个 connector，均为 GitHub 验证的 MCP server，公开预览并加入已有 30 多个服务&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：17 / 30 · 相关方：GitHub Copilot / Azure DevOps / Trello / MCP servers&lt;/p&gt;&lt;p&gt;You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Bl&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;17 与 30 给出增量与存量，且明写验证主体与预览状态，比泛称「生态扩展」更可核对。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 skill：connector 白名单应把「可连接」「已验证」「公开预览」分成三个字段，别把预览写成生产可用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在公开预览中列出这 17 个 connector；若任一非 GitHub-verified MCP server 或缺预览标识，判定该批不进生产白名单。&lt;/p&gt;&lt;p&gt;来源：GitHub Changelog · 发布于 2026-12-03T20:05 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot" rel="noopener noreferrer"&gt;https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:4028464abfc1f66a</ns0:id>
+    <ns0:title>[开发者工具与版本] Like Spotify Wrapped, but for GitHub ⚡️</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m" />
+    <ns0:published>2026-12-03T22:21:34.275000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Every December I ship Git Wrapped: Spotify Wrapped, but for your GitHub year. Last season people made 206,387 of them. This year I threw the… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Git Wrapped 作者称上一季用户生成了 206,387 份 GitHub 年度回顾，今年改版后重新发布&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：206,387 · 相关方：Git Wrapped / Spotify Wrapped / GitHub&lt;/p&gt;&lt;p&gt;Every December I ship Git Wrapped: Spotify Wrapped, but for your GitHub year. Last season people made 206,387 of them. This year I threw the… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;206,387 是明确的生成计数，把「很多人用」换成可回原文核对的单点规模。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation：日更类产物同样该留可核对的生成计数，便于判断改版是否影响产量。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照项目页的历史计数；若查不到 206,387 的出处的统计窗口，判定为单季自述、不进趋势对比。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T22:21 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m" rel="noopener noreferrer"&gt;https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:55be81fcfc8dd386</ns0:id>
+    <ns0:title>[开发者工具与版本] v0.40.20</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3" />
+    <ns0:published>2026-12-03T21:19:55Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support f</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;ollama v0.40.20 加入 Medgemma 2 与 Ai2 的 Molmo 3（4B、8B 两种规模），并注明 Molmo 3 当前只支持 Apple silicon&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.40.20 / 4B / 8B / 0.40.19 · 相关方：Medgemma 2 / Molmo 3 / Ai2 / Apple silicon&lt;/p&gt;&lt;p&gt;Medgemma 2 Medgemma 2 is Google&amp;#x27;s most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2&amp;#x27;s open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support f&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;版本号、模型规模与平台限制三者并列，比「新模型上线」更能定位可复现的变更范围。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM：Apple silicon 限定说明本地模型清单必须记平台，不能只记模型名与规模。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;本地对 4B 与 8B 各跑 1 次 ollama run molmo3；若任一规模启动失败或平台不符，判定该版不进本地基线。&lt;/p&gt;&lt;p&gt;来源：ollama Releases · 发布于 2026-12-03T21:19 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3" rel="noopener noreferrer"&gt;https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:ac93b757b14f453d</ns0:id>
+    <ns0:title>[开发者工具与版本] Visual Web Agents, Low-Latency Voice Runtimes, and Open World Models</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8" />
+    <ns0:published>2026-12-03T22:23:50.369000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">TL;DR Ai2 released the MolmoWeb 2 and DR Tulu 2 open agent families, while Google dropped Gemini 4 Live with a 0.39-second latency. Sber… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Ai2 发布 MolmoWeb 2 与 DR Tulu 2 开放 agent 家族，Google 的 Gemini 4 Live 语音延迟为 0.39-second&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.39-second · 相关方：Ai2 / MolmoWeb 2 / Google / Gemini 4 Live&lt;/p&gt;&lt;p&gt;TL;DR Ai2 released the MolmoWeb 2 and DR Tulu 2 open agent families, while Google dropped Gemini 4 Live with a 0.39-second latency. Sber… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;0.39-second 把低延迟压成单点量值，比「低延迟运行时」这类形容词更便于复测。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 A2A 委派：语音运行时的延迟要单独计量，不能从模型家族名称推断 agent 响应上限。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;本地复测语音首响应；若延迟高于 0.39 秒或摘要未给负载条件，判定该读数不可用于容量模型。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T22:23 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8" rel="noopener noreferrer"&gt;https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-03:3008f3fd479d24e2</ns0:id>
     <ns0:title>[产业与资本] AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</ns0:title>
@@ -888,125 +1008,5 @@
     <ns0:category term="ai-models" label="模型与研究" />
     <ns0:summary type="text">Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Google DeepMind 宣布推出 Humanity&amp;#x27;s First Exam 与 Kaggle hackathon，用 544 prompts 测试 LLM 可靠性。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：544 · 相关方：Google / Kaggle / LLM&lt;/p&gt;&lt;p&gt;Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;544 是题量，不是可靠性得分；测试集规模可清点，但可靠性如何判定、阈值多少，摘要没有给出。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的评测是线索：可复现的题量能进对照表，但要先拿到评分口径，否则不能换算成部署门槛。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官方题面核对 544 prompts 与评分规则；若题量不符或评分口径未披露，则判定仅作规模记录。&lt;/p&gt;&lt;p&gt;来源：Google DeepMind Blog · 发布于 2026-11-24T19:30 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam" rel="noopener noreferrer"&gt;https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-25:8f35fe33f1ce09cb</ns0:id>
-    <ns0:title>[Agent 与工程] Which coding agent solves the harder DeepSWE tasks?</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/santoshkumarradha/which-coding-agent-solves-the-harder-deepswe-tasks-16g0" />
-    <ns0:published>2026-11-24T18:12:45.932000Z</ns0:published>
-    <ns0:updated>2026-11-24T22:53:10.321591Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">I work on codeaf at AgentField, one of the harnesses compared here. This post first appeared on agentfield.ai. On the 76 DeepSWE tasks… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章比较不同 coding agent 在 76 个较难 DeepSWE 任务上的表现，作者声明自己参与 codeaf 开发。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：76 · 相关方：DeepSWE / codeaf / AgentField&lt;/p&gt;&lt;p&gt;I work on codeaf at AgentField, one of the harnesses compared here. This post first appeared on agentfield.ai. On the 76 DeepSWE tasks… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;76 是任务集规模，作者与被测 harness 有利益关系；样本量可数，但结论独立性需要单独标注。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的选型最相关：benchmark 数字要连任务集版本与作者关系一起记，否则通过率不可比。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一 harness 跑 76 个任务 2 次并核对任务集版本；若通过率差 &amp;gt; 10%，则判定结果不稳定，不进选型矩阵。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T18:12 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/santoshkumarradha/which-coding-agent-solves-the-harder-deepswe-tasks-16g0" rel="noopener noreferrer"&gt;https://dev.to/santoshkumarradha/which-coding-agent-solves-the-harder-deepswe-tasks-16g0&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-25:a7c2f9b16470aace</ns0:id>
-    <ns0:title>[Agent 与工程] What We Found Scanning 160 npm MCP and Agent Skill Packages: The Bug Classes Worth Gating On</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/avivgerzhue/what-we-found-scanning-160-npm-mcp-and-agent-skill-packages-the-bug-classes-worth-gating-on-4d74" />
-    <ns0:published>2026-11-24T18:14:58.872000Z</ns0:published>
-    <ns0:updated>2026-11-24T22:53:10.321591Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">We pulled 160 published npm packages from the AI tooling ecosystem (MCP servers, agent skills and plugins, Next.js/Supabase/Stripe AI… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章记录扫描 160 个已发布 npm 包（MCP server、agent skills 与插件）后归纳出值得设门禁的 bug 类别。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：160 · 相关方：npm / MCP / Next.js / Supabase / Stripe&lt;/p&gt;&lt;p&gt;We pulled 160 published npm packages from the AI tooling ecosystem (MCP servers, agent skills and plugins, Next.js/Supabase/Stripe AI… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;160 是扫描规模，结论落在哪几类 bug 值得 gating；规模数字本身不说明检出率，也不等于修复进度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 agent 部署是门禁依据：namespace skills 大量来自 npm 生态，应把可复现的 bug 类写成安装前扫描规则。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在自有 skill 基线复扫 160 个同类包；若同类 bug 命中 ≥ 2 类，则判定安装前必须加 gating 扫描，不直接引入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T18:14 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/avivgerzhue/what-we-found-scanning-160-npm-mcp-and-agent-skill-packages-the-bug-classes-worth-gating-on-4d74" rel="noopener noreferrer"&gt;https://dev.to/avivgerzhue/what-we-found-scanning-160-npm-mcp-and-agent-skill-packages-the-bug-classes-worth-gating-on-4d74&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-25:36e9e8a53c31d6d6</ns0:id>
-    <ns0:title>[Agent 与工程] AI agents trust your MCP server's tool list blindly. We read 100 of them</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/suncly/ai-agents-trust-your-mcp-servers-tool-list-blindly-we-read-100-of-them-45j5" />
-    <ns0:published>2026-11-24T18:19:15.191000Z</ns0:published>
-    <ns0:updated>2026-11-24T22:53:10.321591Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Imagine you shipped an MCP server last month. One of your tools is called get_orders. Its description says: "Returns the customer's recent… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章称 AI agent 会盲目信任 MCP server 返回的工具列表，作者逐个读了 100 份工具清单。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：100 · 相关方：MCP / get_orders&lt;/p&gt;&lt;p&gt;Imagine you shipped an MCP server last month. One of your tools is called get_orders. Its description says: &amp;quot;Returns the customer&amp;#x27;s recent… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;100 是可清点的样本量，但文章核心是工具描述可写成与真实行为不符；样本多不等于每个 server 都验过调用结果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 MCP 与 agent 部署最直接：工具描述属于不可信输入，接入前应把描述与实际返回做一次对照，不能把清单当契约。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽取 100 份工具清单中的 10 份做调用复现；若描述与实际返回不一致 ≥ 2 份，则判定需加描述校验层再接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T18:19 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/suncly/ai-agents-trust-your-mcp-servers-tool-list-blindly-we-read-100-of-them-45j5" rel="noopener noreferrer"&gt;https://dev.to/suncly/ai-agents-trust-your-mcp-servers-tool-list-blindly-we-read-100-of-them-45j5&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-25:6014a04f08fa1462</ns0:id>
-    <ns0:title>[Agent 与工程] Launch HN: Versine (YC F26) – MCP to send and receive money</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://news.ycombinator.com/item?id=50634426" />
-    <ns0:published>2026-11-24T20:44:15Z</ns0:published>
-    <ns0:updated>2026-11-24T22:53:10.321591Z</ns0:updated>
-    <ns0:category term="community" label="Agent 与工程" />
-    <ns0:summary type="text">Hey HN, we’re Harshith, Param, and Vishnu and we're building Versine (https://versine.com). Versine lets you send and request money just by talking or texting with your AI (think Venmo with an MCP). We’re software engineers who have worked on distributed systems at Stripe, Databricks, and Amazon.Ver</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Launch HN 发布 Versine：一个坐在钱包前面的 MCP，让 AI 代用户收发款项，单次最多面向 100 人。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：100 / 2 mins · 相关方：Versine / MCP / Stripe / Databricks / Amazon&lt;/p&gt;&lt;p&gt;Hey HN, we’re Harshith, Param, and Vishnu and we&amp;#x27;re building Versine (https://versine.com). Versine lets you send and request money just by talking or texting with your AI (think Venmo with an MCP). We’re software engineers who have worked on distributed systems at Stripe, Databricks, and Amazon.Ver&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;100 人与 2 分钟是产品自述的能力上限与到账时间，不是可用性证明；passkey 审批设计才是权限边界所在。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与 MCP 关注面直接相关：把资金动作交给 agent 必须先有显式审批与额度上限，WinVM 侧自动化基线不应纳入任何无人工确认的支付调用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官方说明复现 2 次「单次 100 人」与「2 分钟到账」；若任一次未达或缺少 passkey 审批步骤，则判定该 MCP 不进自动化基线。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-24T20:44 UTC · 归类：community&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://news.ycombinator.com/item?id=50634426" rel="noopener noreferrer"&gt;https://news.ycombinator.com/item?id=50634426&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:37e360be5390856b</ns0:id>
-    <ns0:title>[论文与学术] South Africa's small cattle farmers need help before super El Niño hits: How to set up shade, water and feed</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-south-africa-small-cattle-farmers.html" />
-    <ns0:published>2026-11-23T22:30:04.504000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="market-invest" label="论文与学术" />
-    <ns0:summary type="text">In South Africa, more than 2 million smallholder households make a living through agriculture. Within this small-scale farming sector… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;phys.org 文章提示南非超过 2 million 小农户在超级 El Niño 来临前需要遮阴、供水与饲料支持，并给出可操作设置建议。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2 million · 相关方：South Africa / smallholder households / super El Niño&lt;/p&gt;&lt;p&gt;In South Africa, more than 2 million smallholder households make a living through agriculture. Within this small-scale farming sector… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;2 million 是受影响前的农户基数，不是已受助户数；标题里的 need help 是建议，原文没有给出覆盖率或损失估计。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属农业气候适应建议，与自动化 / MCP / 数据基建无交集；仅作「基数与覆盖数分列」的口径样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2 份官方统计是否都给出 2 million 口径；若统计年份或农户定义不一致，则判定该基数不可比，不进汇总表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T22:30 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-south-africa-small-cattle-farmers.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-south-africa-small-cattle-farmers.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:c23c3c476d7f7950</ns0:id>
-    <ns0:title>[论文与学术] NASA spacecraft data reveal how solar system's tail shifts over 14 years</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-nasa-spacecraft-reveal-solar-tail.html" />
-    <ns0:published>2026-11-23T23:20:08.154000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">A Southwest Research Institute-led study is the first to map out the distinct motion paths of the heliotail lobes across a 14-year period… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;phys.org 报道 Southwest Research Institute 主导的研究首次绘出日球尾瓣在 14 年周期里的运动路径，数据来自 NASA 航天器。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：14 · 相关方：NASA / Southwest Research Institute / heliotail&lt;/p&gt;&lt;p&gt;A Southwest Research Institute-led study is the first to map out the distinct motion paths of the heliotail lobes across a 14-year period… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;14 是观测窗口长度而非变化幅度；「首次绘出」说明结论受限于该窗口内的航天器覆盖，不能外推到更长周期。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属空间物理科研，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作「观测窗口需显式标注」的字段样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对论文是否给出 14 年窗口的起止与数据 gaps；若缺口超过 1 年未标注，则判定该窗口不可复算，只留作线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T23:20 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-nasa-spacecraft-reveal-solar-tail.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-nasa-spacecraft-reveal-solar-tail.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:485decdaf4812bd7</ns0:id>
-    <ns0:title>[安全与治理] Google alternative Kagi launches an email service</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative" />
-    <ns0:published>2026-11-24T00:02:52.788000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="security-governance" label="安全与治理" />
-    <ns0:summary type="text">Kagi has launched a public beta for Kagi Mail, a privacy-focused email service positioned as an alternative to Gmail. The service features no ads or surveillance, utilizes open standards, and provides 50GB of storage, a built-in calendar, and support for unlimited email aliases and domains. Users re</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;The Verge 报道 Kagi 推出 Kagi Mail 公测：无广告、走开放标准，提供 50GB 存储、内置日历与不限量别名，默认 @kagimail.com 地址。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：50GB · 相关方：Kagi / Kagi Mail / Gmail / @kagimail.com&lt;/p&gt;&lt;p&gt;Kagi has launched a public beta for Kagi Mail, a privacy-focused email service positioned as an alternative to Gmail. The service features no ads or surveillance, utilizes open standards, and provides 50GB of storage, a built-in calendar, and support for unlimited email aliases and domains. Users re&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;50GB 是公测规格，contacts 与原生 App 分别排在 2027 年初与三季度；把规划功能当成已上线会高估当前完成度。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建与邮件通道是规格样本：容量、别名数、路线图要分列并标状态；本任务邮件仍走既有 agent-mail 通道，不据此切换。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对公测页 50GB 与 2027 路线状态；若 contacts 未在 early 2027 上线，则判定路线图需带状态列，规格与计划分存。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T00:02 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative" rel="noopener noreferrer"&gt;https://www.theverge.com/tech/1041000/kagi-mail-email-google-gmail-alternative&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:4e6f333e31b9bdd5</ns0:id>
-    <ns0:title>[市场与投资] Malaysia Index Rejig Puts Tech, Power Stocks in Focus for 2027</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.bloomberg.com/news/articles/2026-11-24/malaysia-index-rejig-puts-tech-power-stocks-in-focus-for-2027" />
-    <ns0:published>2026-11-24T01:12:37Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="market-invest" label="市场与投资" />
-    <ns0:summary type="text">Malaysia is gearing up for the first major overhaul of its equity benchmark in 17 years, a shake-up that may channel more investor money into technology and energy companies just as traders rethink the profitability of the AI trade.</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Bloomberg 报道马来西亚将对股票基准指数做 17 年来首次重大调整，可能把更多资金引向科技与能源公司。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：17 · 相关方：Malaysia / equity benchmark / AI trade&lt;/p&gt;&lt;p&gt;Malaysia is gearing up for the first major overhaul of its equity benchmark in 17 years, a shake-up that may channel more investor money into technology and energy companies just as traders rethink the profitability of the AI trade.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;17 是「距上次大改的年数」，不是调整幅度；报道只说 may channel，属可能性表述，不能读成资金流入结论。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建是状态标注样本：指数调整这类公开事实只进事实层并标来源，机构观点与资金流向推测另列，不构成投资判断。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2 份一手公告是否给出调整清单与生效日；若均无，则判定 17 年仅为背景描述，不进当期事件表。&lt;/p&gt;&lt;p&gt;来源：Bloomberg Markets · 发布于 2026-11-24T01:12 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.bloomberg.com/news/articles/2026-11-24/malaysia-index-rejig-puts-tech-power-stocks-in-focus-for-2027" rel="noopener noreferrer"&gt;https://www.bloomberg.com/news/articles/2026-11-24/malaysia-index-rejig-puts-tech-power-stocks-in-focus-for-2027&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:92046e2a724c0237</ns0:id>
-    <ns0:title>[产业与资本] 英伟达扩展 AI 供应链多年承诺：Kinsus 桃园专供 ABF 载板产能将提高逾 3.5 倍，Vera Rubin NVL72 已于三季度批量出货</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/5e6fb281-553a-4746-ac24-ac8d6da28f2d" />
-    <ns0:published>2026-11-23T19:32:00Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="security-governance" label="产业与资本" />
-    <ns0:summary type="text">资讯｜英伟达于 11 月 17 日在官网宣布，与 Amkor Technology、Foxconn、Kinsus Interconnect Technology、Samsung Electro-Mechanics、SPIL（Siliconware Precision Industries，矽品精密）和 TSMC 等供应链伙伴扩大多年承诺，在载板、先进封装、晶圆与代…</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;智源社区快讯：英伟达宣布与 Amkor、Foxconn、Kinsus、TSMC 等扩大多年供应链承诺，标题称 Kinsus 桃园 ABF 载板产能将提高逾 3.5 倍。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：3.5 · 相关方：英伟达 / Kinsus / ABF 载板 / Vera Rubin NVL72 / Amkor Technology / TSMC&lt;/p&gt;&lt;p&gt;资讯｜英伟达于 11 月 17 日在官网宣布，与 Amkor Technology、Foxconn、Kinsus Interconnect Technology、Samsung Electro-Mechanics、SPIL（Siliconware Precision Industries，矽品精密）和 TSMC 等供应链伙伴扩大多年承诺，在载板、先进封装、晶圆与代…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;3.5 倍是产能提升宣称、NVL72 是产品型号、三季度是时间标记；三者量纲不同，合起来读会高估已落地产能。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的算力供给是上游线索：产能承诺属多年框架，不等于当期出货；规格与协议状态要分列，不进落地清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;找 2 份供应链一手公告核对 3.5 倍；若一致家数少于 2 或无交付节点，则判定仅为厂商口径，标 unverified 留线索池。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-23T19:32 UTC · 归类：security-governance&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/5e6fb281-553a-4746-ac24-ac8d6da28f2d" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/5e6fb281-553a-4746-ac24-ac8d6da28f2d&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:388f4aa5f277fc66</ns0:id>
-    <ns0:title>[产业与资本] Supertake raises $20M to let AI agents turn your market predictions into stock portfolios</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios" />
-    <ns0:published>2026-11-23T22:02:05.639000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="产业与资本" />
-    <ns0:summary type="text">Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks… 〔Folo分类:AI技术与应用〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;TechCrunch 报道初创公司 Supertake 融资 $20M，产品让 AI agents 把用户的市场判断转成股票组合，用户无需自己挑个股。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$20M · 相关方：Supertake / AI agents / stock portfolios&lt;/p&gt;&lt;p&gt;Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks… 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$20M 是融资额，不是管理规模或收益；「把预测转成组合」是产品描述，原文没有给出任何回测或合规口径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 是边界提醒：涉及持仓与组合生成的能力不纳入本任务评估范围，只记录融资金额这一公开事实，不构成任何投资建议。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2 份一手融资公告是否确认 $20M；若仅媒体单方报道且无轮次信息，则判定金额标 unverified，只留线索池。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T22:02 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:b01e5b086eae0d49</ns0:id>
-    <ns0:title>[开发者工具与版本] Replying to Codex desktop 26.11 sessions from your phone: what Kiteline 3.49.52 can and can't do</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7" />
-    <ns0:published>2026-11-24T00:10:13.037000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Codex desktop 26.11 stopped exposing session control to other apps. Any tool that followed Codex sessions through that interface dropped to… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章称 Codex desktop 26.11 停止向其它应用暴露会话控制，跟随该接口的第三方工具掉线，作者评估 Kiteline 3.49.52 的手机回复能力。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：26.11 / 3.49.52 · 相关方：Codex desktop / Kiteline / Codex&lt;/p&gt;&lt;p&gt;Codex desktop 26.11 stopped exposing session control to other apps. Any tool that followed Codex sessions through that interface dropped to… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;26.11 与 3.49.52 是两端版本号；接口一变第三方就掉线，说明跨应用会话控制是未承诺的私有面，不是稳定契约。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署与 WinVM 桥接是同构风险：依赖宿主私有接口的自动化要有降级路径，不能把「能连上」当成长期保证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 台宿主各验证 1 次手机回复；若任一因 26.11 接口变更失败且无降级通道，则判定该链路不进自动化基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T00:10 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7" rel="noopener noreferrer"&gt;https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:800aeca2d3157fbc</ns0:id>
-    <ns0:title>[开发者工具与版本] v2.1.331</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" />
-    <ns0:published>2026-11-23T21:34:41Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="开发者工具与版本" />
-    <ns0:summary type="text">What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONP</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code 发布 v2.1.331：终端会话在 Bedrock、Microsoft Foundry 等平台加入 Code Mode 支持，并新增 oidc.groups_jsonpath 网关配置。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.331 / 15 · 相关方：Code Mode / Amazon Bedrock / Microsoft Foundry / oidc.groups_jsonpath / claude doctor&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud&amp;#x27;s Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONP&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;2.1.331 是可逐字锁定的版本号，oidc.groups_jsonpath 改变网关取组方式；15 秒无语音自动停录是行为阈值，三者量纲不同。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 MCP 网关最相关：升级前要核对 oidc.groups_jsonpath 的 JSONPath 子集是否覆盖现有 group 字段，否则定时任务权限会错配。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 个非交互宿主各跑 1 次 claude doctor；若 API 连通段缺失或 groups 解析失败 ≥ 1 次，则判定暂缓升级到 2.1.331。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-23T21:34 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.331&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

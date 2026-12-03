@@ -5,10 +5,30 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+  <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:224ade126457be63</ns0:id>
+    <ns0:title>[论文与学术] Monarch butterfly migration patterns reveal overwintering and breeding on Mississippi coast</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html" />
+    <ns0:published>2026-12-03T19:50:01.447000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="论文与学术" />
+    <ns0:summary type="text">Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究发现帝王蝶每年沿 Mississippi coast 完成 3,000-mile（4,800-kilometer）迁徙并在当地越冬与繁殖&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：3,000-mile / 4,800-kilometer · 相关方：Mississippi coast / eastern monarchs&lt;/p&gt;&lt;p&gt;Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一距离给英里与公里两种单位，比「数千公里」更便于与既有观测序列对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：量值必须带单位，单位换算可交叉校验，归一链路不该只存裸数字。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;换算核对 3,000-mile 与 4,800-kilometer 是否一致；若偏差超过 5%，判定单位标注有误、不采用该读数。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T19:50 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-04:24db88872f96ce2d</ns0:id>
+    <ns0:title>[产业与资本] Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn" />
+    <ns0:published>2026-12-03T20:00:00.121000Z</ns0:published>
+    <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="产业与资本" />
+    <ns0:summary type="text">Two of Jeff Bezos' companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of… 〔Folo分类:高新科技应用〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Amazon 向 Blue Origin 的 New Glenn 下单 120 次发射，原文称为破纪录的火箭交易&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：120 · 相关方：Amazon / Blue Origin / New Glenn / Jeff Bezos&lt;/p&gt;&lt;p&gt;Two of Jeff Bezos&amp;#x27; companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of… 〔Folo分类:高新科技应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;120 是订单次数而非金额，把「megadeal」压成可核对的量，交易金额仍未披露。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：大额交易只记可核验的次数与主体，不推断未披露金额或排期。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方公告中的 120 次口径；若次数或运载型号与原文不符，判定为单源转述、不进结构化交易表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T20:00 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn" rel="noopener noreferrer"&gt;https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-03:c0c1f3771e1c301c</ns0:id>
     <ns0:title>[文档与变更] The making of a record-breaking magnet</ns0:title>
