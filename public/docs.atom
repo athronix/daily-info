@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/docs.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:c0c1f3771e1c301c</ns0:id>
+    <ns0:title>[文档与变更] The making of a record-breaking magnet</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-magnet.html" />
+    <ns0:published>2026-12-02T22:10:01.124000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Berkeley Lab 研究者建成 6-tesla 级高温超导偶极磁体，原文称为同类最强&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：6-tesla · 相关方：Berkeley Lab / superconducting dipole magnet&lt;/p&gt;&lt;p&gt;Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;6-tesla 把「破纪录」压成可比对的单点场强，比形容词更便于与既有装置对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：设备类读数要带单位与级别（class），本地硬件清单同样应记单位而非「最强」。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 6-tesla class 的实测条件与同类装置场强表；若实测值低于 6-tesla 或缺少温度条件，判定为级别标注而非实测值。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:10 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-magnet.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-magnet.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-02:ffbc1655633b055e</ns0:id>
     <ns0:title>[文档与变更] Apple Releases Firmware Update for Beats 360</ns0:title>

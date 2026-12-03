@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-01T22:56:28.404455Z",
+  "generated_at": "2026-12-03T02:34:22.104299Z",
   "dates": [
+    {
+      "date": "2026-12-03",
+      "headline": "入口在扩、隔离在缩：16 个 agent 仅 5 个默认独占沙箱，v2.1.335 仍把远程 MCP 接进 claude.ai",
+      "lead": "今天能逐字回原文的读数是版本号、样本量与阈值：v2.1.335 给 claude mcp add --web 与 110 列宽条件，沙箱矩阵在 16 个 agent 里只找到 5 个默认独占隔离，另一边 74,000 份野生动物报告与 6-tesla 级磁体都带单位。张力在两处：Nemotron 4 的 5 倍吞吐只在标题、1M 上下文只是规格，RailCall 的 90% 被荷兰语与意大利语各写一次；",
+      "demo": false,
+      "stats": {
+        "sources_ok": 179,
+        "sources_total": 185,
+        "total_items": 2953,
+        "clusters": 2887,
+        "selected": 40,
+        "published_items": 11,
+        "seven_element_pass": 11,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 11,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 6
+      },
+      "section_count": 6,
+      "item_count": 11,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 6
+    },
     {
       "date": "2026-12-02",
       "headline": "今天能逐字核验的只剩版本号与拒绝率：4A306 固件明说变更未知，SIQReg 否掉 25 种里的 24 种默认尺度",

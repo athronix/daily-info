@@ -5,10 +5,120 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/all.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:3008f3fd479d24e2</ns0:id>
+    <ns0:title>[产业与资本] AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend" />
+    <ns0:published>2026-12-03T01:44:59.705000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AI 法律公司 Manifest 在完成 Series A 后收购一家 14-year 精品律所，原文称可能开启更大规模整合&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：14-year · 相关方：Manifest / Series A&lt;/p&gt;&lt;p&gt;AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;14-year 是标的的经营年限，比「AI 律所」标签更能说明买的是什么，融资轮次却没给金额。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：并购类读数只记可核验的经营年限与轮次名称，不推断交易金额或行业趋势。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 14-year 与公开工商登记；若年限不符或 Series A 金额仍未披露，判定为单源描述、不进结构化并购表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T01:44 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:865a80aa6819e5c3</ns0:id>
+    <ns0:title>[产业与资本] Apple's HomeView is Backordered Into February</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february" />
+    <ns0:published>2026-12-02T23:57:13.095000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="market-invest" label="产业与资本" />
+    <ns0:summary type="text">Apple's HomeView home hub is backordered in the United States, with online orders taking 8 to 10 weeks to ship, pushing delivery estimates into February. Some retail locations may offer in-store pickup for select colors, though availability varies by area and fluctuates regularly. The wall-mounted v</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 的 HomeView 家庭中枢在美国缺货，线上订单需 8 到 10 周发货，起售价 $299、壁挂支架另需 $59.95&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：8 to 10 weeks / $299 / $59.95 · 相关方：Apple / HomeView / Siri AI&lt;/p&gt;&lt;p&gt;Apple&amp;#x27;s HomeView home hub is backordered in the United States, with online orders taking 8 to 10 weeks to ship, pushing delivery estimates into February. Some retail locations may offer in-store pickup for select colors, though availability varies by area and fluctuates regularly. The wall-mounted v&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;交付周期、起售价与配件价三者并列，缺货这一个词背后是可分别核对的三组读数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与设备基线：这是消费硬件供货口径，与当前 agent 部署链路暂无直接影响，故只记录公开口径、不纳入依赖清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官网 8 to 10 weeks 与 $299 起售价；若任一项与页面不一致或交付窗口缩短到 2 周内，判定缺货已缓解并撤销该条记录。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T23:57 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:c0c1f3771e1c301c</ns0:id>
+    <ns0:title>[文档与变更] The making of a record-breaking magnet</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-magnet.html" />
+    <ns0:published>2026-12-02T22:10:01.124000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="文档与变更" />
+    <ns0:summary type="text">Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Berkeley Lab 研究者建成 6-tesla 级高温超导偶极磁体，原文称为同类最强&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：6-tesla · 相关方：Berkeley Lab / superconducting dipole magnet&lt;/p&gt;&lt;p&gt;Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;6-tesla 把「破纪录」压成可比对的单点场强，比形容词更便于与既有装置对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：设备类读数要带单位与级别（class），本地硬件清单同样应记单位而非「最强」。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 6-tesla class 的实测条件与同类装置场强表；若实测值低于 6-tesla 或缺少温度条件，判定为级别标注而非实测值。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:10 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-magnet.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-magnet.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:8ee5d21891ea1046</ns0:id>
+    <ns0:title>[论文与学术] Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html" />
+    <ns0:published>2026-12-02T23:40:01.862000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="market-invest" label="论文与学术" />
+    <ns0:summary type="text">The disaster movie "Don't Look Up" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇关于生物多样性恢复的科普文以 66 million years ago 的化石记录作类比，指人类正驱动第二次最快的大灭绝&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：66 million years · 相关方：Don&amp;#x27;t Look Up&lt;/p&gt;&lt;p&gt;The disaster movie &amp;quot;Don&amp;#x27;t Look Up&amp;quot; is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;66 million years 与当下恢复议题相差多个数量级，类比能提示尺度，却不能替代当前观测数据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：把深时尺度与日更采集窗口混在同一结论里会失真，本期所有读数只取当日原文可核验值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对该文是否给出近 10 年内的物种速率数据；若没有当前观测序列，判定为类比叙述、不作为量化依据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T23:40 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:3a1022860f906650</ns0:id>
+    <ns0:title>[论文与学术] Hot weather increases bear conflicts in British Columbia, Canada, study finds</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html" />
+    <ns0:published>2026-12-02T23:20:08.415000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="dev-tools" label="论文与学术" />
+    <ns0:summary type="text">A study of nearly 74,000 wildlife reports finds that unusually hot weather increases conflict with bears in British Columbia, while hunting… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项研究用近 74,000 份野生动物报告，发现异常高温天气会增加 British Columbia 的人熊冲突&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：74,000 · 相关方：British Columbia / Canada&lt;/p&gt;&lt;p&gt;A study of nearly 74,000 wildlife reports finds that unusually hot weather increases conflict with bears in British Columbia, while hunting… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;74,000 是明确的样本量，气温与冲突的关联因此有可复核的观测基数，而非个案叙述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：大样本观察性结论仍须区分相关与因果，归一链路上同理，不能用样本量替代阈值检验。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照报告中的 74,000 条记录抽样 100 条复核编码；若高温与冲突的分组差异不显著，判定关联不成立、不进结论库。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T23:20 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:bfd271b4228ca336</ns0:id>
+    <ns0:title>[模型与研究] Rethinking Inference Costs and Small Vision Models in Modern Pipelines</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/githubopensource/rethinking-inference-costs-and-small-vision-models-in-modern-pipelines-101a" />
+    <ns0:published>2026-12-02T22:24:06.911000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">TL;DR We examine the release of T-Decision-1 for single-token classification, the arrival of GLM-5.4 with a 1M context window, and the… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇推理成本综述检视 T-Decision-1 的单 token 分类与带 1M 上下文窗口的 GLM-5.4&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1M · 相关方：T-Decision-1 / GLM-5.4 / single-token classification&lt;/p&gt;&lt;p&gt;TL;DR We examine the release of T-Decision-1 for single-token classification, the arrival of GLM-5.4 with a 1M context window, and the… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1M 是规格标注而非实测吞吐，把上下文窗口当成本结论会跳过显存与延迟两项。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM：长窗口不等于可承载，本地上下文上限仍须按实测显存与延迟决定。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在本地跑 1 次满 1M 上下文加载；若显存溢出或首 token 延迟超过 30 秒，判定该窗口不可用于生产链路。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:24 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/githubopensource/rethinking-inference-costs-and-small-vision-models-in-modern-pipelines-101a" rel="noopener noreferrer"&gt;https://dev.to/githubopensource/rethinking-inference-costs-and-small-vision-models-in-modern-pipelines-101a&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:19867f836e49bd90</ns0:id>
+    <ns0:title>[模型与研究] RailCall [IT] Parameter &amp; Model Routing Benchmark — Italiano</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/nick_railcall/railcall-it-parameter-model-routing-benchmark-italiano-28ga" />
+    <ns0:published>2026-12-02T22:16:07.763000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">Come Google su internet, ma per parametri e modelli: analisi, scrittura e live build con il 90% di costo in meno. RailCall (railcall.ai… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;RailCall 意大利语版参数与模型路由基准同样宣称分析、写作与 live build 成本降低 90%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：90% · 相关方：RailCall / Google&lt;/p&gt;&lt;p&gt;Come Google su internet, ma per parametri e modelli: analisi, scrittura e live build con il 90% di costo in meno. RailCall (railcall.ai… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一 90% 被换语言再发一次，多出的是分发入口而不是独立证据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定去重与数据基建：dedupe_cluster 对同内容跨语言变体应并簇，否则多语言重发会虚增独立信源数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;比对两篇的 90% 与基准描述；若任务集与基线完全一致，判定为重复分发并合并为 1 个簇，不计作 2 个独立佐证。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:16 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/nick_railcall/railcall-it-parameter-model-routing-benchmark-italiano-28ga" rel="noopener noreferrer"&gt;https://dev.to/nick_railcall/railcall-it-parameter-model-routing-benchmark-italiano-28ga&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:55fe4714fdc85e9b</ns0:id>
+    <ns0:title>[模型与研究] RailCall [NL] Parameter &amp; Model Routing Benchmark — Nederlands</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/nick_railcall/railcall-nl-parameter-model-routing-benchmark-nederlands-5nf" />
+    <ns0:published>2026-12-02T22:31:07.241000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">Zoals Google op het internet, maar dan voor parameters en modellen: denken, schrijven en live builds tegen 90% lagere kosten. RailCall… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;RailCall 荷兰语版参数与模型路由基准宣称，思考、写作与 live builds 的成本低 90%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：90% · 相关方：RailCall / Google&lt;/p&gt;&lt;p&gt;Zoals Google op het internet, maar dan voor parameters en modellen: denken, schrijven en live builds tegen 90% lagere kosten. RailCall… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;90% 是营销式单点降幅，原文既未给基线模型也未给任务集，无法独立复算。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 与 skill：路由省成本的说法须先有可比任务集，否则不替换现有调用链。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用同一组 20 个任务对照默认路由；若成本降幅低于 90% 或输出质量下降，判定宣称不成立、不接入路由层。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:31 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/nick_railcall/railcall-nl-parameter-model-routing-benchmark-nederlands-5nf" rel="noopener noreferrer"&gt;https://dev.to/nick_railcall/railcall-nl-parameter-model-routing-benchmark-nederlands-5nf&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:89879756810e00ac</ns0:id>
+    <ns0:title>[模型与研究] 黄仁勋首次缺席GTC，英伟达照样放大招！旗舰开源模型更新，吞吐量最高达5倍</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;mid=2247957922&amp;idx=1&amp;sn=2273c3f89b70a463078019c864b5c8bd&amp;chksm=e932c2e1d276f4da71be8839b97785e3590967d11069230f4e422aa950899d12c32b32e6ae8c&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-12-03T00:30:00Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">数据集、生成模型、深度学习｜在华盛顿GTC（GTC DC）大会上，黄仁勋首次缺席，由英伟达副总裁团队主导发布。尽管缺少其标志性个人风格，英伟达仍重磅推出新一代开源旗舰模型Nemotron 4，聚焦编程（Coding）与智能体（Agent）任务。其中Super版本具备业界领先的Token吞吐能力，性能媲美甚至超越同类模型，凸显英伟达在AI基础模型领域的持续投入与技术实力，进一步强化其在开发者生态和AI基础设施中的领导地位。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;英伟达在华盛顿 GTC DC 由副总裁团队发布开源旗舰模型 Nemotron 4，标题称 Super 版 Token 吞吐量最高达 5 倍&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：5倍 · 相关方：英伟达 / Nemotron 4 / GTC DC / Coding&lt;/p&gt;&lt;p&gt;数据集、生成模型、深度学习｜在华盛顿GTC（GTC DC）大会上，黄仁勋首次缺席，由英伟达副总裁团队主导发布。尽管缺少其标志性个人风格，英伟达仍重磅推出新一代开源旗舰模型Nemotron 4，聚焦编程（Coding）与智能体（Agent）任务。其中Super版本具备业界领先的Token吞吐能力，性能媲美甚至超越同类模型，凸显英伟达在AI基础模型领域的持续投入与技术实力，进一步强化其在开发者生态和AI基础设施中的领导地位。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;5 倍只出现在标题、摘要改用「业界领先」且不给基线，倍数缺少对照对象。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 A2A 与 agent 部署：吞吐宣称未给基线，就不能据此调整本地模型路由或并发上限。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 Nemotron 4 的 Super 版吞吐测试报告；若找不到 5 倍对应的基线与负载条件，判定为无基线宣称、不写入容量模型。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-03T00:30 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247957922&amp;amp;idx=1&amp;amp;sn=2273c3f89b70a463078019c864b5c8bd&amp;amp;chksm=e932c2e1d276f4da71be8839b97785e3590967d11069230f4e422aa950899d12c32b32e6ae8c&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&amp;amp;mid=2247957922&amp;amp;idx=1&amp;amp;sn=2273c3f89b70a463078019c864b5c8bd&amp;amp;chksm=e932c2e1d276f4da71be8839b97785e3590967d11069230f4e422aa950899d12c32b32e6ae8c&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:5c35b106346e36ab</ns0:id>
+    <ns0:title>[Agent 与工程] 2026 AI Agent Safety &amp; Sandboxing Matrix (16 Agents Audited + Open JSON)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/nemoryoliver/2026-ai-agent-safety-sandboxing-matrix-16-agents-audited-open-json-l0f" />
+    <ns0:published>2026-12-02T22:14:02.519000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Across 16 AI agents audited on December 3, 2026, only 5 isolate each agent in its own dedicated sandboxed computer by default (Casama, Rakaz… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一份 AI Agent Safety &amp;amp; Sandboxing Matrix 审计 16 个 agent，称仅 5 个默认把每个 agent 隔离进独立沙箱计算机&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：16 / 5 · 相关方：Casama / Open JSON / Rakaz&lt;/p&gt;&lt;p&gt;Across 16 AI agents audited on December 3, 2026, only 5 isolate each agent in its own dedicated sandboxed computer by default (Casama, Rakaz… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;16 与 5 的落差把「沙箱是默认配置」这个假设直接证伪，且矩阵以 Open JSON 形式给出可复核清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与 agent 部署：独占沙箱若是少数派，A2A 委派就必须自行声明隔离级别，不能假定 VM 侧已默认隔离。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;下载 Open JSON 逐项核对 16 条记录；若默认独占沙箱的条数不等于 5，则判定矩阵口径不一致、不据此改委派策略。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T22:14 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/nemoryoliver/2026-ai-agent-safety-sandboxing-matrix-16-agents-audited-open-json-l0f" rel="noopener noreferrer"&gt;https://dev.to/nemoryoliver/2026-ai-agent-safety-sandboxing-matrix-16-agents-audited-open-json-l0f&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:708d098abfccae7d</ns0:id>
+    <ns0:title>[开发者工具与版本] v2.1.335</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" />
+    <ns0:published>2026-12-03T00:17:36Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow </ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;v2.1.335 版新增 claude mcp add --web，可从终端把远程 MCP server 加为 claude.ai connector，并给 110 列宽窗口加点击看文件&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.335 / 110 · 相关方：claude mcp / claude.ai / VS Code / MCP&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow &lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;更新把连接器入口与窗口宽度阈值写成具体条件，比泛称「MCP 更好用」更可复现。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 skill：原文明说 .claude/skills 里越出插件目录的 hook 会失败并阻断 shell 命令，这正是 WinVM 侧委派与本地 skill 装载要照抄的边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 110 列宽终端复现 claude mcp add --web；若远程 MCP server 未注册为 claude.ai connector 或 hook 越界未被拦截，判定该版不满足接入条件。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-12-03T00:17 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.335" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.335&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-02:72e9c0241374da7e</ns0:id>
     <ns0:title>[产业与资本] AI data startup Eon raises $250M at $7B valuation</ns0:title>
@@ -898,115 +1008,5 @@
     <ns0:category term="agent-engineering" label="产业与资本" />
     <ns0:summary type="text">Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks… 〔Folo分类:AI技术与应用〕</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;TechCrunch 报道初创公司 Supertake 融资 $20M，产品让 AI agents 把用户的市场判断转成股票组合，用户无需自己挑个股。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$20M · 相关方：Supertake / AI agents / stock portfolios&lt;/p&gt;&lt;p&gt;Think you know where the market is headed? A startup called Supertake lets you put money behind your ideas without having to pick the stocks… 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$20M 是融资额，不是管理规模或收益；「把预测转成组合」是产品描述，原文没有给出任何回测或合规口径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 是边界提醒：涉及持仓与组合生成的能力不纳入本任务评估范围，只记录融资金额这一公开事实，不构成任何投资建议。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2 份一手融资公告是否确认 $20M；若仅媒体单方报道且无轮次信息，则判定金额标 unverified，只留线索池。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T22:02 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:b01e5b086eae0d49</ns0:id>
-    <ns0:title>[开发者工具与版本] Replying to Codex desktop 26.11 sessions from your phone: what Kiteline 3.49.52 can and can't do</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7" />
-    <ns0:published>2026-11-24T00:10:13.037000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Codex desktop 26.11 stopped exposing session control to other apps. Any tool that followed Codex sessions through that interface dropped to… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章称 Codex desktop 26.11 停止向其它应用暴露会话控制，跟随该接口的第三方工具掉线，作者评估 Kiteline 3.49.52 的手机回复能力。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：26.11 / 3.49.52 · 相关方：Codex desktop / Kiteline / Codex&lt;/p&gt;&lt;p&gt;Codex desktop 26.11 stopped exposing session control to other apps. Any tool that followed Codex sessions through that interface dropped to… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;26.11 与 3.49.52 是两端版本号；接口一变第三方就掉线，说明跨应用会话控制是未承诺的私有面，不是稳定契约。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署与 WinVM 桥接是同构风险：依赖宿主私有接口的自动化要有降级路径，不能把「能连上」当成长期保证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 台宿主各验证 1 次手机回复；若任一因 26.11 接口变更失败且无降级通道，则判定该链路不进自动化基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T00:10 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7" rel="noopener noreferrer"&gt;https://dev.to/hon6/replying-to-codex-desktop-2611-sessions-from-your-phone-what-kiteline-34952-can-and-cant-do-2ja7&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:800aeca2d3157fbc</ns0:id>
-    <ns0:title>[开发者工具与版本] v2.1.331</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" />
-    <ns0:published>2026-11-23T21:34:41Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="开发者工具与版本" />
-    <ns0:summary type="text">What's changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud's Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONP</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code 发布 v2.1.331：终端会话在 Bedrock、Microsoft Foundry 等平台加入 Code Mode 支持，并新增 oidc.groups_jsonpath 网关配置。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.331 / 15 · 相关方：Code Mode / Amazon Bedrock / Microsoft Foundry / oidc.groups_jsonpath / claude doctor&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added Code Mode support in terminal sessions on Amazon Bedrock, Google Cloud&amp;#x27;s Agent Platform, Microsoft Foundry and Claude Platform on AWS Added oidc.groups_jsonpath to the Claude apps gateway, to read groups from the matching entries of a list of objects with a small subset of JSONP&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;2.1.331 是可逐字锁定的版本号，oidc.groups_jsonpath 改变网关取组方式；15 秒无语音自动停录是行为阈值，三者量纲不同。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 MCP 网关最相关：升级前要核对 oidc.groups_jsonpath 的 JSONPath 子集是否覆盖现有 group 字段，否则定时任务权限会错配。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 个非交互宿主各跑 1 次 claude doctor；若 API 连通段缺失或 groups 解析失败 ≥ 1 次，则判定暂缓升级到 2.1.331。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-23T21:34 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.331" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.331&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:256f6e833ab051d4</ns0:id>
-    <ns0:title>[模型与研究] OpenAI Brings GPT-6.2 Sol to ChatGPT's Chat Tab</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt" />
-    <ns0:published>2026-11-23T23:52:41.343000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="deep-read" label="模型与研究" />
-    <ns0:summary type="text">OpenAI has deployed GPT-6.2 Sol to ChatGPT’s Chat tab for Plus, Pro, Business, and Enterprise users. This specialized model offers enhanced capabilities for detailed conversation, complex requests, and image analysis, such as recognizing fine visual details. It also improves online decision-making a</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;MacRumors 报道 OpenAI 把 GPT-6.2 Sol 部署到 ChatGPT 的 Chat 标签页，面向 Plus、Pro 等付费档，称策略遵循率达 91–94 percent。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：91 / 94 · 相关方：OpenAI / GPT-6.2 Sol / ChatGPT / Codex / Plus&lt;/p&gt;&lt;p&gt;OpenAI has deployed GPT-6.2 Sol to ChatGPT’s Chat tab for Plus, Pro, Business, and Enterprise users. This specialized model offers enhanced capabilities for detailed conversation, complex requests, and image analysis, such as recognizing fine visual details. It also improves online decision-making a&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;91–94 percent 是策略遵循率区间，不是能力总分；报道写明 Free 与 Go 套餐不在本次覆盖内，结论只对付费档成立。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署是分层提醒：模型可用范围与订阅档位绑定，选型表要标「可用档位」字段，不能把付费档读数当成全局基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 2 份官方安全评测是否给出 91 与 94 的测试集；若两值来自不同测试集，则判定区间不可合并，按测试集分列。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T23:52 UTC · 归类：deep-read&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:ec4ffddf57c2d97d</ns0:id>
-    <ns0:title>[Agent 与工程] Anthropic 在 Claude Code 新增实验性 Code Mode：模型写 JavaScript 编排工具调用，社区实测大任务省 37% token 但不更快</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/d9ff3c57-fe11-446f-bc28-9af3ff4a5351" />
-    <ns0:published>2026-11-23T19:26:00Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="ai-models" label="Agent 与工程" />
-    <ns0:summary type="text">资讯｜Anthropic 在 Claude Code v2.1.323 及以上版本中加入了实验性功能 Code Mode：模型不再逐个请求 Bash、Read 或 Edit 这类工具调用，而是写一段 JavaScript 来编排它们——一段代码可以并行执行多条命令，把上一步的结果传给下一步，并只把模型需要读的那部分输出送回上下文。该功能默认关闭，要设置环境变量 C…</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;智源社区快讯：Anthropic 在 Claude Code v2.1.323 及以上加入实验性 Code Mode，模型写 JavaScript 编排工具调用，社区实测大任务省 37% token 但不更快。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：37% / 2.1.323 · 相关方：Anthropic / Claude Code / Code Mode / JavaScript / Bash&lt;/p&gt;&lt;p&gt;资讯｜Anthropic 在 Claude Code v2.1.323 及以上版本中加入了实验性功能 Code Mode：模型不再逐个请求 Bash、Read 或 Edit 这类工具调用，而是写一段 JavaScript 来编排它们——一段代码可以并行执行多条命令，把上一步的结果传给下一步，并只把模型需要读的那部分输出送回上下文。该功能默认关闭，要设置环境变量 C…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;37% 是 token 降幅而「不更快」是耗时结论；同一实测给出方向相反的两个判断，正说明成本口径与体验口径不能合并。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 MCP 与 agent 部署最关键：工具编排方式直接影响子 agent 的上下文用量，但功能默认关闭、需设环境变量，接入前必须跑 smoke 对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一批大任务在 2 个宿主各跑 3 次；若 token 降幅达 37% 而墙钟耗时未下降的次数 ≥ 2，则判定只算省成本、不写提速结论。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-23T19:26 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/d9ff3c57-fe11-446f-bc28-9af3ff4a5351" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/d9ff3c57-fe11-446f-bc28-9af3ff4a5351&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:dd8bbb5035543189</ns0:id>
-    <ns0:title>[Agent 与工程] Phonic 发布 Phonic-1.1，以 89.1 分登顶 Artificial Analysis 语音对语音指数，不到一个月就取代自家 Phonic 1</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/94fd0677-b44b-4434-80be-6d0d5fc6bc32" />
-    <ns0:published>2026-11-23T19:36:00Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">资讯｜北京时间 11 月 24 日凌晨（美国太平洋时间 23 日上午），旧金山语音模型公司 Phonic 在 X 上发布新一代 speech-to-speech（语音对语音）模型 Phonic-1.1，官方帖文写道：“三周前，我们发布了 Phonic-1。今天，我们推出 Phonic-1.1。Phonic-1.1 依然是面向 agentic（智能体式）任务最先进的…</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;智源社区快讯：旧金山公司 Phonic 发布 Phonic-1.1，称以 89.1 分登顶 Artificial Analysis 语音对语音指数，距 Phonic 1 不到一个月。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：89.1 / 1.1 · 相关方：Phonic / Phonic-1.1 / Artificial Analysis / speech-to-speech / agentic&lt;/p&gt;&lt;p&gt;资讯｜北京时间 11 月 24 日凌晨（美国太平洋时间 23 日上午），旧金山语音模型公司 Phonic 在 X 上发布新一代 speech-to-speech（语音对语音）模型 Phonic-1.1，官方帖文写道：“三周前，我们发布了 Phonic-1。今天，我们推出 Phonic-1.1。Phonic-1.1 依然是面向 agentic（智能体式）任务最先进的…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;89.1 是榜单分数，1.1 是版本号，不到一个月是迭代间隔；分数不带测试集与并发条件，不能直接换算成部署收益。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的语音链路是选型线索：面向 agentic 任务的 speech-to-speech 模型要按榜单口径、延迟、并发分列评估，先入线索池不进基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 Artificial Analysis 榜单 2 个版本核对 89.1；若测试集或评分版本未披露，则判定该分数仅作位次，不进选型矩阵。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-23T19:36 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/94fd0677-b44b-4434-80be-6d0d5fc6bc32" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/94fd0677-b44b-4434-80be-6d0d5fc6bc32&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:7038b6b26a31768f</ns0:id>
-    <ns0:title>[Agent 与工程] Should You Install Everything Claude Code, the All-in-One Kit Gone Viral?</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/dimsbuild/should-you-install-everything-claude-code-the-all-in-one-kit-gone-viral-2lme" />
-    <ns0:published>2026-11-23T23:45:09.312000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">TL;DR ECC, Everything Claude Code, bundles 67 agents, 281 skills, 94 commands, and a homegrown security scanner, AgentShield, for… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;dev.to 文章盘点走红的一体化套件 Everything Claude Code，摘要称打包 67 个 agents、281 个 skills、94 条 commands 与扫描器 AgentShield。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：67 / 281 / 94 · 相关方：Everything Claude Code / ECC / AgentShield / Claude Code&lt;/p&gt;&lt;p&gt;TL;DR ECC, Everything Claude Code, bundles 67 agents, 281 skills, 94 commands, and a homegrown security scanner, AgentShield, for… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;67/281/94 是可清点的组件数，但文章标题本身在问「该不该全装」；数量多与适配当前 workflow 是两件事。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 agent 部署最相关：这类 all-in-one kit 若整体装入，会与现有 namespace skills 冲突，应逐项比对再决定取用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;清点仓库 2 次核对 281 skills 与 94 commands；若任一数字与清单不符或重复 skill 名 ≥ 3 个，则判定不整体接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-23T23:45 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/dimsbuild/should-you-install-everything-claude-code-the-all-in-one-kit-gone-viral-2lme" rel="noopener noreferrer"&gt;https://dev.to/dimsbuild/should-you-install-everything-claude-code-the-all-in-one-kit-gone-viral-2lme&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-24:73bb01d572da73a2</ns0:id>
-    <ns0:title>[Agent 与工程] samuelgursky/davinci-resolve-mcp</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/samuelgursky/davinci-resolve-mcp" />
-    <ns0:published>2026-11-24T00:03:16.532000Z</ns0:published>
-    <ns0:updated>2026-11-24T01:58:57.872346Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">MCP server integration for DaVinci Resolve Studio Language: Python Stars: 4,313 Forks: 493… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;GitHub 项目 davinci-resolve-mcp 提供 DaVinci Resolve Studio 的 MCP server 集成，摘要列出 Stars 4,313、Forks 493。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4,313 / 493 · 相关方：davinci-resolve-mcp / MCP / DaVinci Resolve Studio / Python&lt;/p&gt;&lt;p&gt;MCP server integration for DaVinci Resolve Studio Language: Python Stars: 4,313 Forks: 493… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;4,313 与 493 是仓库热度，不是功能完成度；MCP server 能否稳定驱动剪辑工程，摘要没有给出任何调用成功率或延迟。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;与 MCP 关注面直接相关：接入前要按工具清单逐个验证，Stars 只能当线索，不能当 WinVM 侧部署门禁的通过依据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照仓库 README 清点 2 次暴露的工具列表；若工具数与文档不一致或 smoke 调用失败 ≥ 1 次，则判定暂不接入 MCP 基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-24T00:03 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/samuelgursky/davinci-resolve-mcp" rel="noopener noreferrer"&gt;https://github.com/samuelgursky/davinci-resolve-mcp&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:6b69e281acd21dc4</ns0:id>
-    <ns0:title>[社区与观点] This tiny Damascus steel knife is the size of a car key and weighs 1.4 ounces</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.yankodesign.com/2026/11/20/this-tiny-damascus-steel-knife-is-the-size-of-a-car-key-and-weighs-1-4-ounces" />
-    <ns0:published>2026-11-20T21:30:24.940000Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="community" label="社区与观点" />
-    <ns0:summary type="text">For most of my life, I only ever looked at Damascus steel through glass. It sat in display cases next to price tags with too many digits… 〔Folo分类:新奇产品〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;yankodesign 的一则产品条目称一把 Damascus steel 小刀只有 car key 大小、重 1.4 ounces。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.4 · 相关方：Damascus steel / car key / price tags&lt;/p&gt;&lt;p&gt;For most of my life, I only ever looked at Damascus steel through glass. It sat in display cases next to price tags with too many digits… 〔Folo分类:新奇产品〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1.4 是英制重量且带 ounces 单位，摘要没有给公制换算；去掉单位就会变成无量纲数字。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属消费产品条目，与 WorkBuddy / skill / 数据基建无交集；仅作单位标注样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对是否给出公制克重；若全文只有 ounces 一种单位，则判定 1.4 需带单位存储，不并入数值序列。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-20T21:30 UTC · 归类：community&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.yankodesign.com/2026/11/20/this-tiny-damascus-steel-knife-is-the-size-of-a-car-key-and-weighs-1-4-ounces" rel="noopener noreferrer"&gt;https://www.yankodesign.com/2026/11/20/this-tiny-damascus-steel-knife-is-the-size-of-a-car-key-and-weighs-1-4-ounces&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:00dcab6deae05afa</ns0:id>
-    <ns0:title>[社区与观点] Show HN: OpenComputer – an open source alternative to Devin</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/diggerhq/opencomputer" />
-    <ns0:published>2026-11-20T20:19:56Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="community" label="社区与观点" />
-    <ns0:summary type="text">Hi HN!Utpal here, I'm one of the founders of OpenComputer.OpenComputer is an open source cloud coding agent for teams that can run in your own cloud account (AWS, GCP, Azure).We run the agent harness and the sandbox on the same durable VM (architecture in the docs [1]). First commit lands in 24s; th</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Show HN 帖介绍开源 coding agent OpenComputer：harness 与 sandbox 同跑一台常驻 VM，首次提交 24s，对照方案要 53-72s，会话用 git worktrees 隔离。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：24 / 53 / 72 / 640 / 4 · 相关方：OpenComputer / Devin / AWS / GCP / Azure / E2B&lt;/p&gt;&lt;p&gt;Hi HN!Utpal here, I&amp;#x27;m one of the founders of OpenComputer.OpenComputer is an open source cloud coding agent for teams that can run in your own cloud account (AWS, GCP, Azure).We run the agent harness and the sandbox on the same durable VM (architecture in the docs [1]). First commit lands in 24s; th&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;24 与 53、72 是首次提交延迟对比，640 是月 session-hours 的成本拐点，4 是 vCPU 规格；三个量纲不能互推。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署与 WinVM 有借鉴：每会话落 git worktrees、每轮备份到 repo 以跨 VM 恢复，正是多 agent 并行改码需要的隔离与断点续跑。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;复跑 5 次首次提交；若中位数超过 24s 或超过 53s 的次数 ≥ 2，则判定 24s 基准不可复现，不写进选型对比。&lt;/p&gt;&lt;p&gt;来源：HN Algolia front_page (points/comments) · 发布于 2026-11-20T20:19 UTC · 归类：community&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/diggerhq/opencomputer" rel="noopener noreferrer"&gt;https://github.com/diggerhq/opencomputer&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:d098fa9800a7f8a2</ns0:id>
-    <ns0:title>[论文与学术] A fish as old as Montana—the blue sucker discovered to live well over 100 years</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-fish-montana-blue-sucker-years.html" />
-    <ns0:published>2026-11-20T22:20:06.624000Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="论文与学术" />
-    <ns0:summary type="text">Using bomb radiocarbon dating on microscopic otoliths (earstones), researchers have found that a native species of fish in the Upper… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;phys.org 报道用 bomb radiocarbon dating 测 otoliths，发现 Montana 的 blue sucker 寿命 well over 100 years。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：100 · 相关方：blue sucker / Montana / otoliths / bomb radiocarbon dating&lt;/p&gt;&lt;p&gt;Using bomb radiocarbon dating on microscopic otoliths (earstones), researchers have found that a native species of fish in the Upper… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;100 是 over 的下限口径、不是平均寿命；测年方法给的是个体年龄估计，不能写成种群均值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属鱼类年龄研究，与 WorkBuddy / MCP / 数据基建无交集；仅作带限定词计数样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对原文是否给出样本量与最大观测年龄；若两者缺 1 项，则判定 100 为下限表述，不写入统计汇总。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-20T22:20 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-fish-montana-blue-sucker-years.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-fish-montana-blue-sucker-years.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:d4c16ece0dea90cd</ns0:id>
-    <ns0:title>[论文与学术] Does the Sun Have a Secret Companion? A Controversial Theory Could Explain Earth’s Mass Extinctions</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://scitechdaily.com/does-the-sun-have-a-secret-companion-a-controversial-theory-could-explain-earths-mass-extinctions" />
-    <ns0:published>2026-11-20T23:52:25.627000Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="market-invest" label="论文与学术" />
-    <ns0:summary type="text">A mysterious 26-million-year pattern in Earth’s extinction history has fueled a controversial theory involving an unseen stellar companion… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;scitechdaily 报道称地球灭绝史里存在约 26-million-year 的周期模式，被用作「太阳存在 unseen stellar companion」这一争议理论的依据。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：26 · 相关方：Sun / stellar companion / extinction history&lt;/p&gt;&lt;p&gt;A mysterious 26-million-year pattern in Earth’s extinction history has fueled a controversial theory involving an unseen stellar companion… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;26 是周期长度而非观测次数，且原文明确标 controversial；把周期当已证实的伴星证据会越过证据等级。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属天文假说讨论，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作「带争议标注的读数」样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对是否给出 2 个以上独立数据集支持该周期；若支持数据集少于 2 个，则判定 26 仍属待验证相关而非结论。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-20T23:52 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://scitechdaily.com/does-the-sun-have-a-secret-companion-a-controversial-theory-could-explain-earths-mass-extinctions" rel="noopener noreferrer"&gt;https://scitechdaily.com/does-the-sun-have-a-secret-companion-a-controversial-theory-could-explain-earths-mass-extinctions&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

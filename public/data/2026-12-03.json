@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-03",
+  "headline": "入口在扩、隔离在缩：16 个 agent 仅 5 个默认独占沙箱，v2.1.335 仍把远程 MCP 接进 claude.ai",
+  "headline_short": "入口在扩、隔离在缩：16 个 agent 仅 5 个默认",
+  "lead": "今天能逐字回原文的读数是版本号、样本量与阈值：v2.1.335 给 claude mcp add --web 与 110 列宽条件，沙箱矩阵在 16 个 agent 里只找到 5 个默认独占隔离，另一边 74,000 份野生动物报告与 6-tesla 级磁体都带单位。张力在两处：Nemotron 4 的 5 倍吞吐只在标题、1M 上下文只是规格，RailCall 的 90% 被荷兰语与意大利语各写一次；",
+  "generated_at": "2026-12-03T02:34:22.104299Z",
+  "themes": [
+    {
+      "title": "入口在扩，隔离仍非默认",
+      "why": "v2.1.335 把远程 MCP server 加为 claude.ai connector，16 个受审 agent 里却只有 5 个默认独占沙箱；连接能力扩张快于隔离基线。",
+      "cluster_ids": [
+        "708d098abfccae7d",
+        "5c35b106346e36ab"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "同一个 90% 不算两处佐证",
+      "why": "RailCall 荷兰语版与意大利语版都写 90% 降本，任务集与基线未变；多语言分发应并簇，别把重复计入独立信源。",
+      "cluster_ids": [
+        "55fe4714fdc85e9b",
+        "19867f836e49bd90"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "倍数与窗口都缺对照条件",
+      "why": "Nemotron 4 的 5 倍吞吐只在标题、1M 上下文只是规格标注；两者都没给负载与延迟，不能直接进容量模型。",
+      "cluster_ids": [
+        "89879756810e00ac",
+        "bfd271b4228ca336"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "样本量与场强最可回原文",
+      "why": "74,000 份野生动物报告与 6-tesla 级磁体都给了单位与量级，比「业界领先」「同类最强」更容易复核。",
+      "cluster_ids": [
+        "3a1022860f906650",
+        "c0c1f3771e1c301c"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "交付口径比缺货二字更实",
+      "why": "HomeView 的 8 to 10 weeks、$299 与 $59.95 可分项核对，Manifest 的 14-year 则把标的质量落到年限。",
+      "cluster_ids": [
+        "865a80aa6819e5c3",
+        "3008f3fd479d24e2"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "深时类比不能当日更读数",
+      "why": "66 million years 的化石记录是类比尺度，与当日 74,000 份报告这类可复核观测不在同一证据层级。",
+      "cluster_ids": [
+        "8ee5d21891ea1046",
+        "3a1022860f906650"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "阈值写进变更说明才可用",
+      "why": "v2.1.335 用 110 列宽界定点击看文件，沙箱矩阵用 16 与 5 界定默认隔离，HomeView 用 8 to 10 weeks 界定缺货；都能直接改成验收条件。",
+      "cluster_ids": [
+        "708d098abfccae7d",
+        "5c35b106346e36ab",
+        "865a80aa6819e5c3"
+      ],
+      "verified_by": 3
+    }
+  ],
+  "sections": [
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "708d098abfccae7d",
+          "title": "v2.1.335",
+          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+          "source": "claude-code Releases",
+          "published_at": "2026-12-03T00:17:36Z",
+          "score": 80.88,
+          "category": "dev-tools",
+          "cluster_id": "708d098abfccae7d",
+          "summary": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model, /effort, /mcp, /advisor, /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow ",
+          "why_matters": "更新把连接器入口与窗口宽度阈值写成具体条件，比泛称「MCP 更好用」更可复现。",
+          "fact_anchor": "v2.1.335 版新增 claude mcp add --web，可从终端把远程 MCP server 加为 claude.ai connector，并给 110 列宽窗口加点击看文件",
+          "numbers": [
+            "2.1.335",
+            "110"
+          ],
+          "entities": [
+            "claude mcp",
+            "claude.ai",
+            "VS Code",
+            "MCP"
+          ],
+          "evidence_urls": [
+            "https://github.com/anthropics/claude-code/releases/tag/v2.1.335"
+          ],
+          "impact": "锚定 MCP 与 skill：原文明说 .claude/skills 里越出插件目录的 hook 会失败并阻断 shell 命令，这正是 WinVM 侧委派与本地 skill 装载要照抄的边界。",
+          "next_action": "在 110 列宽终端复现 claude mcp add --web；若远程 MCP server 未注册为 claude.ai connector 或 hook 越界未被拦截，判定该版不满足接入条件。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "5c35b106346e36ab",
+          "title": "2026 AI Agent Safety & Sandboxing Matrix (16 Agents Audited + Open JSON)",
+          "url": "https://dev.to/nemoryoliver/2026-ai-agent-safety-sandboxing-matrix-16-agents-audited-open-json-l0f",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T22:14:02.519000Z",
+          "score": 79.68,
+          "category": "agent-engineering",
+          "cluster_id": "5c35b106346e36ab",
+          "summary": "Across 16 AI agents audited on December 3, 2026, only 5 isolate each agent in its own dedicated sandboxed computer by default (Casama, Rakaz… 〔Folo分类:开源项目〕",
+          "why_matters": "16 与 5 的落差把「沙箱是默认配置」这个假设直接证伪，且矩阵以 Open JSON 形式给出可复核清单。",
+          "fact_anchor": "一份 AI Agent Safety & Sandboxing Matrix 审计 16 个 agent，称仅 5 个默认把每个 agent 隔离进独立沙箱计算机",
+          "numbers": [
+            "16",
+            "5"
+          ],
+          "entities": [
+            "Casama",
+            "Open JSON",
+            "Rakaz"
+          ],
+          "evidence_urls": [
+            "https://dev.to/nemoryoliver/2026-ai-agent-safety-sandboxing-matrix-16-agents-audited-open-json-l0f"
+          ],
+          "impact": "锚定 WinVM 与 agent 部署：独占沙箱若是少数派，A2A 委派就必须自行声明隔离级别，不能假定 VM 侧已默认隔离。",
+          "next_action": "下载 Open JSON 逐项核对 16 条记录；若默认独占沙箱的条数不等于 5，则判定矩阵口径不一致、不据此改委派策略。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "89879756810e00ac",
+          "title": "黄仁勋首次缺席GTC，英伟达照样放大招！旗舰开源模型更新，吞吐量最高达5倍",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247957922&idx=1&sn=2273c3f89b70a463078019c864b5c8bd&chksm=e932c2e1d276f4da71be8839b97785e3590967d11069230f4e422aa950899d12c32b32e6ae8c&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-03T00:30:00Z",
+          "score": 79.63,
+          "category": "ai-models",
+          "cluster_id": "89879756810e00ac",
+          "summary": "数据集、生成模型、深度学习｜在华盛顿GTC（GTC DC）大会上，黄仁勋首次缺席，由英伟达副总裁团队主导发布。尽管缺少其标志性个人风格，英伟达仍重磅推出新一代开源旗舰模型Nemotron 4，聚焦编程（Coding）与智能体（Agent）任务。其中Super版本具备业界领先的Token吞吐能力，性能媲美甚至超越同类模型，凸显英伟达在AI基础模型领域的持续投入与技术实力，进一步强化其在开发者生态和AI基础设施中的领导地位。",
+          "why_matters": "5 倍只出现在标题、摘要改用「业界领先」且不给基线，倍数缺少对照对象。",
+          "fact_anchor": "英伟达在华盛顿 GTC DC 由副总裁团队发布开源旗舰模型 Nemotron 4，标题称 Super 版 Token 吞吐量最高达 5 倍",
+          "numbers": [
+            "5倍"
+          ],
+          "entities": [
+            "英伟达",
+            "Nemotron 4",
+            "GTC DC",
+            "Coding"
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247957922&idx=1&sn=2273c3f89b70a463078019c864b5c8bd&chksm=e932c2e1d276f4da71be8839b97785e3590967d11069230f4e422aa950899d12c32b32e6ae8c&scene=0&xtrack=1"
+          ],
+          "impact": "锚定 A2A 与 agent 部署：吞吐宣称未给基线，就不能据此调整本地模型路由或并发上限。",
+          "next_action": "核对 Nemotron 4 的 Super 版吞吐测试报告；若找不到 5 倍对应的基线与负载条件，判定为无基线宣称、不写入容量模型。",
+          "signal_type": "release",
+          "confidence": "unverified"
+        },
+        {
+          "id": "55fe4714fdc85e9b",
+          "title": "RailCall [NL] Parameter & Model Routing Benchmark — Nederlands",
+          "url": "https://dev.to/nick_railcall/railcall-nl-parameter-model-routing-benchmark-nederlands-5nf",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T22:31:07.241000Z",
+          "score": 76.66,
+          "category": "ai-models",
+          "cluster_id": "55fe4714fdc85e9b",
+          "summary": "Zoals Google op het internet, maar dan voor parameters en modellen: denken, schrijven en live builds tegen 90% lagere kosten. RailCall… 〔Folo分类:开源项目〕",
+          "why_matters": "90% 是营销式单点降幅，原文既未给基线模型也未给任务集，无法独立复算。",
+          "fact_anchor": "RailCall 荷兰语版参数与模型路由基准宣称，思考、写作与 live builds 的成本低 90%",
+          "numbers": [
+            "90%"
+          ],
+          "entities": [
+            "RailCall",
+            "Google"
+          ],
+          "evidence_urls": [
+            "https://dev.to/nick_railcall/railcall-nl-parameter-model-routing-benchmark-nederlands-5nf"
+          ],
+          "impact": "锚定 automation 与 skill：路由省成本的说法须先有可比任务集，否则不替换现有调用链。",
+          "next_action": "用同一组 20 个任务对照默认路由；若成本降幅低于 90% 或输出质量下降，判定宣称不成立、不接入路由层。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        },
+        {
+          "id": "19867f836e49bd90",
+          "title": "RailCall [IT] Parameter & Model Routing Benchmark — Italiano",
+          "url": "https://dev.to/nick_railcall/railcall-it-parameter-model-routing-benchmark-italiano-28ga",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T22:16:07.763000Z",
+          "score": 76.5,
+          "category": "ai-models",
+          "cluster_id": "19867f836e49bd90",
+          "summary": "Come Google su internet, ma per parametri e modelli: analisi, scrittura e live build con il 90% di costo in meno. RailCall (railcall.ai… 〔Folo分类:开源项目〕",
+          "why_matters": "同一 90% 被换语言再发一次，多出的是分发入口而不是独立证据。",
+          "fact_anchor": "RailCall 意大利语版参数与模型路由基准同样宣称分析、写作与 live build 成本降低 90%",
+          "numbers": [
+            "90%"
+          ],
+          "entities": [
+            "RailCall",
+            "Google"
+          ],
+          "evidence_urls": [
+            "https://dev.to/nick_railcall/railcall-it-parameter-model-routing-benchmark-italiano-28ga"
+          ],
+          "impact": "锚定去重与数据基建：dedupe_cluster 对同内容跨语言变体应并簇，否则多语言重发会虚增独立信源数。",
+          "next_action": "比对两篇的 90% 与基准描述；若任务集与基线完全一致，判定为重复分发并合并为 1 个簇，不计作 2 个独立佐证。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        },
+        {
+          "id": "bfd271b4228ca336",
+          "title": "Rethinking Inference Costs and Small Vision Models in Modern Pipelines",
+          "url": "https://dev.to/githubopensource/rethinking-inference-costs-and-small-vision-models-in-modern-pipelines-101a",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T22:24:06.911000Z",
+          "score": 76.59,
+          "category": "ai-models",
+          "cluster_id": "bfd271b4228ca336",
+          "summary": "TL;DR We examine the release of T-Decision-1 for single-token classification, the arrival of GLM-5.4 with a 1M context window, and the… 〔Folo分类:开源项目〕",
+          "why_matters": "1M 是规格标注而非实测吞吐，把上下文窗口当成本结论会跳过显存与延迟两项。",
+          "fact_anchor": "一篇推理成本综述检视 T-Decision-1 的单 token 分类与带 1M 上下文窗口的 GLM-5.4",
+          "numbers": [
+            "1M"
+          ],
+          "entities": [
+            "T-Decision-1",
+            "GLM-5.4",
+            "single-token classification"
+          ],
+          "evidence_urls": [
+            "https://dev.to/githubopensource/rethinking-inference-costs-and-small-vision-models-in-modern-pipelines-101a"
+          ],
+          "impact": "锚定 agent 部署与 WinVM：长窗口不等于可承载，本地上下文上限仍须按实测显存与延迟决定。",
+          "next_action": "在本地跑 1 次满 1M 上下文加载；若显存溢出或首 token 延迟超过 30 秒，判定该窗口不可用于生产链路。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "3a1022860f906650",
+          "title": "Hot weather increases bear conflicts in British Columbia, Canada, study finds",
+          "url": "https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T23:20:08.415000Z",
+          "score": 77.21,
+          "category": "dev-tools",
+          "cluster_id": "3a1022860f906650",
+          "summary": "A study of nearly 74,000 wildlife reports finds that unusually hot weather increases conflict with bears in British Columbia, while hunting… 〔Folo分类:重大学术科研突破〕",
+          "why_matters": "74,000 是明确的样本量，气温与冲突的关联因此有可复核的观测基数，而非个案叙述。",
+          "fact_anchor": "一项研究用近 74,000 份野生动物报告，发现异常高温天气会增加 British Columbia 的人熊冲突",
+          "numbers": [
+            "74,000"
+          ],
+          "entities": [
+            "British Columbia",
+            "Canada"
+          ],
+          "evidence_urls": [
+            "https://phys.org/news/2026-12-hot-weather-conflicts-british-columbia.html"
+          ],
+          "impact": "锚定数据基建：大样本观察性结论仍须区分相关与因果，归一链路上同理，不能用样本量替代阈值检验。",
+          "next_action": "对照报告中的 74,000 条记录抽样 100 条复核编码；若高温与冲突的分组差异不显著，判定关联不成立、不进结论库。",
+          "signal_type": "research",
+          "confidence": "fact"
+        },
+        {
+          "id": "8ee5d21891ea1046",
+          "title": "Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery",
+          "url": "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T23:40:01.862000Z",
+          "score": 75.84,
+          "category": "market-invest",
+          "cluster_id": "8ee5d21891ea1046",
+          "summary": "The disaster movie \"Don't Look Up\" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an… 〔Folo分类:重大学术科研突破〕",
+          "why_matters": "66 million years 与当下恢复议题相差多个数量级，类比能提示尺度，却不能替代当前观测数据。",
+          "fact_anchor": "一篇关于生物多样性恢复的科普文以 66 million years ago 的化石记录作类比，指人类正驱动第二次最快的大灭绝",
+          "numbers": [
+            "66 million years"
+          ],
+          "entities": [
+            "Don't Look Up"
+          ],
+          "evidence_urls": [
+            "https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html"
+          ],
+          "impact": "锚定数据基建：把深时尺度与日更采集窗口混在同一结论里会失真，本期所有读数只取当日原文可核验值。",
+          "next_action": "核对该文是否给出近 10 年内的物种速率数据；若没有当前观测序列，判定为类比叙述、不作为量化依据。",
+          "signal_type": "opinion",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "docs-changelog",
+      "label": "文档与变更",
+      "items": [
+        {
+          "id": "c0c1f3771e1c301c",
+          "title": "The making of a record-breaking magnet",
+          "url": "https://phys.org/news/2026-12-magnet.html",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T22:10:01.124000Z",
+          "score": 76.43,
+          "category": "docs-changelog",
+          "cluster_id": "c0c1f3771e1c301c",
+          "summary": "Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement… 〔Folo分类:重大学术科研突破〕",
+          "why_matters": "6-tesla 把「破纪录」压成可比对的单点场强，比形容词更便于与既有装置对照。",
+          "fact_anchor": "Berkeley Lab 研究者建成 6-tesla 级高温超导偶极磁体，原文称为同类最强",
+          "numbers": [
+            "6-tesla"
+          ],
+          "entities": [
+            "Berkeley Lab",
+            "superconducting dipole magnet"
+          ],
+          "evidence_urls": [
+            "https://phys.org/news/2026-12-magnet.html"
+          ],
+          "impact": "锚定数据基建：设备类读数要带单位与级别（class），本地硬件清单同样应记单位而非「最强」。",
+          "next_action": "核对 6-tesla class 的实测条件与同类装置场强表；若实测值低于 6-tesla 或缺少温度条件，判定为级别标注而非实测值。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "865a80aa6819e5c3",
+          "title": "Apple's HomeView is Backordered Into February",
+          "url": "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-02T23:57:13.095000Z",
+          "score": 76.04,
+          "category": "market-invest",
+          "cluster_id": "865a80aa6819e5c3",
+          "summary": "Apple's HomeView home hub is backordered in the United States, with online orders taking 8 to 10 weeks to ship, pushing delivery estimates into February. Some retail locations may offer in-store pickup for select colors, though availability varies by area and fluctuates regularly. The wall-mounted v",
+          "why_matters": "交付周期、起售价与配件价三者并列，缺货这一个词背后是可分别核对的三组读数。",
+          "fact_anchor": "Apple 的 HomeView 家庭中枢在美国缺货，线上订单需 8 到 10 周发货，起售价 $299、壁挂支架另需 $59.95",
+          "numbers": [
+            "8 to 10 weeks",
+            "$299",
+            "$59.95"
+          ],
+          "entities": [
+            "Apple",
+            "HomeView",
+            "Siri AI"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february"
+          ],
+          "impact": "锚定 WinVM 与设备基线：这是消费硬件供货口径，与当前 agent 部署链路暂无直接影响，故只记录公开口径、不纳入依赖清单。",
+          "next_action": "对照官网 8 to 10 weeks 与 $299 起售价；若任一项与页面不一致或交付窗口缩短到 2 周内，判定缺货已缓解并撤销该条记录。",
+          "signal_type": "product",
+          "confidence": "fact"
+        },
+        {
+          "id": "3008f3fd479d24e2",
+          "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+          "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-03T01:44:59.705000Z",
+          "score": 77.34,
+          "category": "industry-capital",
+          "cluster_id": "3008f3fd479d24e2",
+          "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year… 〔Folo分类:美、中、港投融资市场〕",
+          "why_matters": "14-year 是标的的经营年限，比「AI 律所」标签更能说明买的是什么，融资轮次却没给金额。",
+          "fact_anchor": "AI 法律公司 Manifest 在完成 Series A 后收购一家 14-year 精品律所，原文称可能开启更大规模整合",
+          "numbers": [
+            "14-year"
+          ],
+          "entities": [
+            "Manifest",
+            "Series A"
+          ],
+          "evidence_urls": [
+            "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend"
+          ],
+          "impact": "锚定数据基建：并购类读数只记可核验的经营年限与轮次名称，不推断交易金额或行业趋势。",
+          "next_action": "核对 14-year 与公开工商登记；若年限不符或 Series A 金额仍未披露，判定为单源描述、不进结构化并购表。",
+          "signal_type": "funding",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "本期入选 40 簇，最终入报 11 条，低于 40 条目标，是严守 v1.1 数字白名单口径的结果，没有放宽任何阈值，也没有改动校验脚本。被剔除的 29 簇大致分四类：phys.org 与 Folo 截断短摘要、InfoQ「点击查看原文>」原文全无阿拉伯数字；2026、2027、倒计时 7 天、MEET2027、December 3 这类日期年份与会议名；4D、GLM-5.4 这类型号与命名尾数；★0 星数、HN 493/110 社区热度、摘要末尾「（150字）」长度标注，另有美国执法与国会听证等政治敏感、券商目标价与投资观点条目按规范回避。published_at 与 fetched_at 属采集元数据，不得拿其中年份冒充读数，这条口径今天仍卡掉大量看似带数字的条目。对当前工作最有用的不是模型新闻，而是三处可复用的边界。第一，连接能力扩张快于隔离基线：v2.1.335 新增 claude mcp add --web，可从终端把远程 MCP server 加为 claude.ai connector，同一份变更说明又写明 .claude/skills 里越出插件目录的 hook 会失败并阻断 shell 命令；另一边沙箱矩阵审计 16 个 agent，只有 5 个默认把每个 agent 放进独占沙箱计算机。",
+  "brief": "今日速览｜入报 11 条，全部带逐字可核验读数；版本号、样本量与阈值最硬，倍数与降幅缺的是基线。\n\n开发者工具与版本\n- v2.1.335 新增 claude mcp add --web，把远程 MCP server 加为 claude.ai connector；原文同时写明 .claude/skills 里越出插件目录的 hook 会失败并阻断 shell 命令。在 110 列宽终端复现一次；若 server 未注册或 hook 越界未被拦截，判定不满足接入条件。\n\nAgent 与工程\n- AI Agent Safety & Sandboxing Matrix 审计 16 个 agent，仅 5 个默认独占沙箱计算机，并附 Open JSON。下载清单逐项核对；若默认隔离条数不等于 5，判定口径不一致，不据此改 A2A 委派隔离级别。\n\n模型与研究\n- 英伟达在 GTC DC 发布 Nemotron 4，标题称 Super 版 Token 吞吐量最高达 5 倍，摘要未给基线。核对测试报告；若找不到 5 倍对应的基线与负载条件，判定为无基线宣称，不写入容量模型。\n- RailCall 荷兰语版与意大利语版都宣称成本降 90%，任务集与基线未变。比对两篇；若完全一致，合并为 1 个簇，不计作 2 个独立佐证。\n- 一篇推理成本综述检视 T-Decision-1 单 token 分类与带 1M 上下文窗口的 GLM-5.4。满载跑 1 次；若首 token 延迟超过 30 秒或显存溢出，判定该窗口不可用于生产链路。\n\n论文与学术\n- 研究用近 74,000 份野生动物报告，发现异常高温增加 British Columbia 人熊冲突。抽样 100 条复核编码；若分组差异不显著，判定关联不成立。\n- 一篇生物多样性科普以 66 million years ago 的化石记录作类比。若未给出近 10 年物种速率序列，判定为类比叙述，不作量化依据。\n\n文档与变更\n- Berkeley Lab 建成 6-tesla 级高温超导偶极磁体。核对实测条件；若低于 6-tesla 或缺温度条件，判定为级别标注而非实测值。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- Apple HomeView 在美国缺货，线上订单需 8 to 10 weeks 发货，起售价 $299、壁挂支架另需 $59.95。对照官网；若交付窗口缩短到 2 周内，判定缺货已缓解。\n- AI 法律公司 Manifest 完成 Series A 后收购一家 14-year 精品律所。核对工商登记；若年限不符，判定为单源描述，不进结构化并购表。\n\n口径说明｜按 v1.1 主动剔除 29 簇：空摘要无阿拉伯数字、日期年份与会议名、型号命名尾数、★0 星数、HN 493/110 热度、「（150字）」长度标注、政治敏感与券商目标价条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "watch_signals": [
+    {
+      "signal": "v2.1.335 远程 MCP 连接器复现",
+      "threshold": "110 列宽终端执行 claude mcp add --web 后 server 注册成功",
+      "judgement": "才把该版纳入 MCP 基线，否则维持现有 connector 配置"
+    },
+    {
+      "signal": "沙箱矩阵默认隔离条数",
+      "threshold": "Open JSON 中默认独占沙箱的 agent 恰为 5 / 16",
+      "judgement": "判定矩阵口径成立，否则不据此调整 A2A 委派隔离级别"
+    },
+    {
+      "signal": "RailCall 90% 降本复算",
+      "threshold": "同一组 20 个任务成本降幅 ≥ 90% 且输出质量不降",
+      "judgement": "才考虑替换现有路由，否则按重复分发合并为 1 簇"
+    },
+    {
+      "signal": "Nemotron 4 吞吐基线",
+      "threshold": "公开报告未给出 5 倍对应的基线与负载条件",
+      "judgement": "判定为无基线宣称，不写入容量模型"
+    },
+    {
+      "signal": "HomeView 交付窗口",
+      "threshold": "官网 8 to 10 weeks 缩短至 2 周以内",
+      "judgement": "判定缺货缓解并从设备记录中撤销该条"
+    },
+    {
+      "signal": "1M 上下文实测",
+      "threshold": "满 1M 上下文加载首 token 延迟 > 30 秒或显存溢出",
+      "judgement": "判定该窗口不可用于生产链路"
+    },
+    {
+      "signal": "Manifest 标的年限核对",
+      "threshold": "14-year 与公开工商登记不一致",
+      "judgement": "判定为单源描述，不进结构化并购表"
+    }
+  ],
+  "reference_summary": [
+    {
+      "domain": "dev.to",
+      "count": 4
+    },
+    {
+      "domain": "phys.org",
+      "count": 3
+    },
+    {
+      "domain": "github.com",
+      "count": 1
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "count": 1
+    },
+    {
+      "domain": "macrumors.com",
+      "count": 1
+    },
+    {
+      "domain": "techcrunch.com",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "sources_ok": 179,
+    "sources_total": 185,
+    "total_items": 2953,
+    "clusters": 2887,
+    "selected": 40,
+    "published_items": 11,
+    "seven_element_pass": 11,
+    "seven_element_ratio": 1.0,
+    "items_with_numbers": 11,
+    "substantive_number_ratio": 1.0,
+    "rejected_no_number": 0,
+    "unique_reference_domains": 6
+  },
+  "quality": {
+    "ai_status": "ok",
+    "missing_data_marker": "暂无可靠数据",
+    "warnings": [],
+    "id_whitelist": true,
+    "url_whitelist": true,
+    "number_whitelist": true,
+    "number_whitelist_scope": "title+summary_raw+metrics",
+    "number_whitelist_excludes": [
+      "published_at",
+      "fetched_at"
+    ],
+    "entity_whitelist": true,
+    "credential_scan": "clean",
+    "content_spec_version": "1.1.0"
+  },
+  "demo": false
+}

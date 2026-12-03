@@ -5,10 +5,40 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-01T22:56:28.404455Z</ns0:updated>
+  <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:3008f3fd479d24e2</ns0:id>
+    <ns0:title>[产业与资本] AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend" />
+    <ns0:published>2026-12-03T01:44:59.705000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year… 〔Folo分类:美、中、港投融资市场〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AI 法律公司 Manifest 在完成 Series A 后收购一家 14-year 精品律所，原文称可能开启更大规模整合&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：14-year · 相关方：Manifest / Series A&lt;/p&gt;&lt;p&gt;AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year… 〔Folo分类:美、中、港投融资市场〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;14-year 是标的的经营年限，比「AI 律所」标签更能说明买的是什么，融资轮次却没给金额。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：并购类读数只记可核验的经营年限与轮次名称，不推断交易金额或行业趋势。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 14-year 与公开工商登记；若年限不符或 Series A 金额仍未披露，判定为单源描述、不进结构化并购表。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-03T01:44 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:865a80aa6819e5c3</ns0:id>
+    <ns0:title>[产业与资本] Apple's HomeView is Backordered Into February</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february" />
+    <ns0:published>2026-12-02T23:57:13.095000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="market-invest" label="产业与资本" />
+    <ns0:summary type="text">Apple's HomeView home hub is backordered in the United States, with online orders taking 8 to 10 weeks to ship, pushing delivery estimates into February. Some retail locations may offer in-store pickup for select colors, though availability varies by area and fluctuates regularly. The wall-mounted v</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 的 HomeView 家庭中枢在美国缺货，线上订单需 8 到 10 周发货，起售价 $299、壁挂支架另需 $59.95&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：8 to 10 weeks / $299 / $59.95 · 相关方：Apple / HomeView / Siri AI&lt;/p&gt;&lt;p&gt;Apple&amp;#x27;s HomeView home hub is backordered in the United States, with online orders taking 8 to 10 weeks to ship, pushing delivery estimates into February. Some retail locations may offer in-store pickup for select colors, though availability varies by area and fluctuates regularly. The wall-mounted v&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;交付周期、起售价与配件价三者并列，缺货这一个词背后是可分别核对的三组读数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与设备基线：这是消费硬件供货口径，与当前 agent 部署链路暂无直接影响，故只记录公开口径、不纳入依赖清单。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照官网 8 to 10 weeks 与 $299 起售价；若任一项与页面不一致或交付窗口缩短到 2 周内，判定缺货已缓解并撤销该条记录。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T23:57 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/12/02/apples-homeview-is-backordered-into-february&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-03:8ee5d21891ea1046</ns0:id>
+    <ns0:title>[论文与学术] Humans are driving Earth's second‑fastest mass extinction—but could become greatest force for biodiversity recovery</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html" />
+    <ns0:published>2026-12-02T23:40:01.862000Z</ns0:published>
+    <ns0:updated>2026-12-03T02:34:22.104299Z</ns0:updated>
+    <ns0:category term="market-invest" label="论文与学术" />
+    <ns0:summary type="text">The disaster movie "Don't Look Up" is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇关于生物多样性恢复的科普文以 66 million years ago 的化石记录作类比，指人类正驱动第二次最快的大灭绝&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：66 million years · 相关方：Don&amp;#x27;t Look Up&lt;/p&gt;&lt;p&gt;The disaster movie &amp;quot;Don&amp;#x27;t Look Up&amp;quot; is based on a catastrophe that has happened before. The fossil record shows that 66 million years ago, an… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;66 million years 与当下恢复议题相差多个数量级，类比能提示尺度，却不能替代当前观测数据。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：把深时尺度与日更采集窗口混在同一结论里会失真，本期所有读数只取当日原文可核验值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对该文是否给出近 10 年内的物种速率数据；若没有当前观测序列，判定为类比叙述、不作为量化依据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-02T23:40 UTC · 归类：market-invest&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-humans-earth-secondfastest-mass-extinction.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-02:72e9c0241374da7e</ns0:id>
     <ns0:title>[产业与资本] AI data startup Eon raises $250M at $7B valuation</ns0:title>
