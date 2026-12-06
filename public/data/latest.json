@@ -1,202 +1,139 @@
 {
-  "date": "2026-12-04",
-  "headline": "17 个新 connector 与 0.39-second 延迟都能回原文，5,650 台引擎与 ~90% 降本却缺基线",
-  "headline_short": "17 个新 connector 与 0.39-secon",
-  "lead": "今天能逐字回原文的读数是 17 个新增 connector、0.39-second 延迟与版本号 0.40.20：GitHub Copilot 用 GitHub 验证的 MCP server 把可连服务扩到 30 多个。张力在两处：RailCall 的 5,650 台引擎与 ~90% 降本、Amazon Ergo 的 1.1 万亿参数都只有单源宣称、不给基线；而 $499 与 $549 的差价反倒能分项核对。",
-  "generated_at": "2026-12-03T23:01:00.633682Z",
+  "date": "2026-12-06",
+  "headline": "0.2a0 与 0.40.22 的版本号、166 Tokens/Second 的吞吐都能逐字回原文，25bp 与 100万美元却各自附条件",
+  "headline_short": "0.2a0 与 0.40.22 的版本号、166 Tok",
+  "lead": "今天能逐字回原文的读数是 16-Tool MCP Server、0.2a0、0.40.22 与 22 到 166 Tokens/Second：工具数、版本号、吞吐单位都有边界。张力在两处：华泰证券的 25bp 至 4.00%—4.25% 是研报「预计」，克雷研究所的 100万美元奖金附「先验证正确性与归属权」；而 $199、4.5-inch 与 3.8 反倒能分项核对。数字越具体，越要先看清它是实测、规则还是预测。",
+  "generated_at": "2026-12-06T04:30:04.943964Z",
   "themes": [
     {
-      "title": "连接入口涨到 30，延迟要单独计量",
-      "why": "GitHub Copilot 一次新增 17 个 connector、加入已有 30 多个服务，Ai2 与 Google 那边则把语音延迟写成 0.39-second；入口数量与响应时延是两套指标。",
+      "title": "版本号能回原文，路径要单记",
+      "why": "datasette-llm 0.2a0 把 datasette llm 子命令与 $PATH 条件并列，v0.40.22 的清单则给 0.40.21 到 0.40.22 的区间；两者都提示版本号之外还要记安装与变更边界。",
       "cluster_ids": [
-        "2f4e54ac26fb8f34",
-        "ac93b757b14f453d"
+        "a388511cbc444454",
+        "77f6fbbca2f24c4c"
       ],
       "verified_by": 2
     },
     {
-      "title": "版本号与秒级延迟最可回原文",
-      "why": "ollama v0.40.20 给出 4B、8B 与上一版 0.40.19，Gemini 4 Live 给出 0.39-second；都是能逐字核对的单点量值。",
+      "title": "吞吐读数带单位才可比",
+      "why": "本地引擎从 22 到 166 Tokens/Second 的 125B 模型读数，与 v0.40.22 里的 280-token 预算，都把量值绑上单位或预算边界；缺了单位，数字无法跨硬件对照。",
       "cluster_ids": [
-        "55be81fcfc8dd386",
-        "ac93b757b14f453d"
+        "b08f5619e346fc50",
+        "77f6fbbca2f24c4c"
       ],
       "verified_by": 2
     },
     {
-      "title": "价格能分项核对，估值只能整体看",
-      "why": "$499、$549、$100 差价与 12-month 保修可逐项对照官网，而 $78B 与 $48B 只有整体估值、收入口径还是公司自述。",
+      "title": "工具数量与规范版本是两类读数",
+      "why": "synthux 的 16-Tool MCP Server 与 WCAG 2.2 是工具数和规范版本，datasette-llm 0.2a0 又是软件版本；同叫「数字」，核验方式并不相同。",
       "cluster_ids": [
-        "7c0d1b722dd711ee",
-        "b8496102640471a4"
+        "d3eaad7d0286edd3",
+        "a388511cbc444454"
       ],
       "verified_by": 2
     },
     {
-      "title": "大数缺基线，宣称就落不了地",
-      "why": "RailCall 的 5,650 台引擎与 ~90% 降本、Amazon Ergo 的 1.1 万亿参数与 1 美元/3 美元定价，都只有单源、不给独立佐证或测试基线。",
+      "title": "规格能分项核对，预测只能整体看",
+      "why": "$199、4.5-inch、3.8 可逐项对照产品页，而 25bp 至 4.00%—4.25% 是研报的「预计」，只能整体陈述、不能拆成既成事实。",
       "cluster_ids": [
-        "f60a034839a9df89",
-        "99cb5b27fae6c4be"
+        "7fd0a0499aebe6d9",
+        "929142c654f161b7"
       ],
       "verified_by": 2
     },
     {
-      "title": "计数与单位让规模可复核",
-      "why": "206,387 份年度回顾、120 次发射、3,000-mile 与 4,800-kilometer 双单位，都把规模写成可分项核对的量。",
+      "title": "规则声明比结果宣称更可核验",
+      "why": "100万美元奖金附「先验证正确性与归属权」，25bp 加息则附「12 月 10 日公布」的核对点；有条件、有时点的声明比无边界的断言更可用。",
       "cluster_ids": [
-        "4028464abfc1f66a",
-        "24db88872f96ce2d",
-        "224ade126457be63"
-      ],
-      "verified_by": 3
-    },
-    {
-      "title": "比例给了上限才算可证伪",
-      "why": "hot Jupiters 的 40% 明写 up to，是带边界的估计；~90% 降本则既无任务集也无基线，无法复算。",
-      "cluster_ids": [
-        "03a45b5d70b86fba",
-        "f60a034839a9df89"
+        "045d21c7afc32cf3",
+        "929142c654f161b7"
       ],
       "verified_by": 2
     },
     {
-      "title": "21 年是读数，社区热度不是",
-      "why": "Linux 漏洞的 21-year-old 与 Git Wrapped 的 206,387 都能回原文；同簇 HN 的 48/14 只是热度，被排除在读数之外。",
+      "title": "单源自述要标 unverified",
+      "why": "22 到 166 的吞吐是个人实测自述、无独立佐证，100万美元奖金的表态也只有单源转述；两处都先标 unverified 再决定是否进入结论库。",
       "cluster_ids": [
-        "175842816abc81fc-c",
-        "4028464abfc1f66a"
+        "b08f5619e346fc50",
+        "045d21c7afc32cf3"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "最硬的读数仍是版本号与量值",
+      "why": "0.2a0、0.40.22 这类版本号与 $199、4.5-inch 这类带单位量值最容易逐字回原文；它们撑起了今天全部可核验读数。",
+      "cluster_ids": [
+        "a388511cbc444454",
+        "7fd0a0499aebe6d9"
       ],
       "verified_by": 2
     }
   ],
   "sections": [
     {
-      "key": "dev-tools",
-      "label": "开发者工具与版本",
-      "items": [
-        {
-          "id": "ac93b757b14f453d",
-          "title": "Visual Web Agents, Low-Latency Voice Runtimes, and Open World Models",
-          "url": "https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T22:23:50.369000Z",
-          "score": 79.18,
-          "category": "dev-tools",
-          "cluster_id": "ac93b757b14f453d",
-          "summary": "TL;DR Ai2 released the MolmoWeb 2 and DR Tulu 2 open agent families, while Google dropped Gemini 4 Live with a 0.39-second latency. Sber… 〔Folo分类:开源项目〕",
-          "why_matters": "0.39-second 把低延迟压成单点量值，比「低延迟运行时」这类形容词更便于复测。",
-          "fact_anchor": "Ai2 发布 MolmoWeb 2 与 DR Tulu 2 开放 agent 家族，Google 的 Gemini 4 Live 语音延迟为 0.39-second",
-          "numbers": [
-            "0.39-second"
-          ],
-          "entities": [
-            "Ai2",
-            "MolmoWeb 2",
-            "Google",
-            "Gemini 4 Live"
-          ],
-          "evidence_urls": [
-            "https://dev.to/githubopensource/visual-web-agents-low-latency-voice-runtimes-and-open-world-models-4pb8"
-          ],
-          "impact": "锚定 MCP 与 A2A 委派：语音运行时的延迟要单独计量，不能从模型家族名称推断 agent 响应上限。",
-          "next_action": "本地复测语音首响应；若延迟高于 0.39 秒或摘要未给负载条件，判定该读数不可用于容量模型。",
-          "signal_type": "release",
-          "confidence": "fact"
-        },
-        {
-          "id": "55be81fcfc8dd386",
-          "title": "v0.40.20",
-          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
-          "source": "ollama Releases",
-          "published_at": "2026-12-03T21:19:55Z",
-          "score": 77.28,
-          "category": "dev-tools",
-          "cluster_id": "55be81fcfc8dd386",
-          "summary": "Medgemma 2 Medgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows. ollama run medgemma2 Molmo 3 Molmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial understanding, with support f",
-          "why_matters": "版本号、模型规模与平台限制三者并列，比「新模型上线」更能定位可复现的变更范围。",
-          "fact_anchor": "ollama v0.40.20 加入 Medgemma 2 与 Ai2 的 Molmo 3（4B、8B 两种规模），并注明 Molmo 3 当前只支持 Apple silicon",
-          "numbers": [
-            "0.40.20",
-            "4B",
-            "8B",
-            "0.40.19"
-          ],
-          "entities": [
-            "Medgemma 2",
-            "Molmo 3",
-            "Ai2",
-            "Apple silicon"
-          ],
-          "evidence_urls": [
-            "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3"
-          ],
-          "impact": "锚定 agent 部署与 WinVM：Apple silicon 限定说明本地模型清单必须记平台，不能只记模型名与规模。",
-          "next_action": "本地对 4B 与 8B 各跑 1 次 ollama run molmo3；若任一规模启动失败或平台不符，判定该版不进本地基线。",
-          "signal_type": "release",
-          "confidence": "fact"
-        },
-        {
-          "id": "4028464abfc1f66a",
-          "title": "Like Spotify Wrapped, but for GitHub ⚡️",
-          "url": "https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T22:21:34.275000Z",
-          "score": 77.55,
-          "category": "dev-tools",
-          "cluster_id": "4028464abfc1f66a",
-          "summary": "Every December I ship Git Wrapped: Spotify Wrapped, but for your GitHub year. Last season people made 206,387 of them. This year I threw the… 〔Folo分类:开源项目〕",
-          "why_matters": "206,387 是明确的生成计数，把「很多人用」换成可回原文核对的单点规模。",
-          "fact_anchor": "Git Wrapped 作者称上一季用户生成了 206,387 份 GitHub 年度回顾，今年改版后重新发布",
-          "numbers": [
-            "206,387"
-          ],
-          "entities": [
-            "Git Wrapped",
-            "Spotify Wrapped",
-            "GitHub"
-          ],
-          "evidence_urls": [
-            "https://dev.to/gabrielpineda/like-spotify-wrapped-but-for-github-450m"
-          ],
-          "impact": "锚定 automation：日更类产物同样该留可核对的生成计数，便于判断改版是否影响产量。",
-          "next_action": "对照项目页的历史计数；若查不到 206,387 的出处的统计窗口，判定为单季自述、不进趋势对比。",
-          "signal_type": "product",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
       "key": "agent-engineering",
       "label": "Agent 与工程",
       "items": [
         {
-          "id": "2f4e54ac26fb8f34",
-          "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-          "source": "GitHub Changelog",
-          "published_at": "2026-12-03T20:05:47Z",
-          "score": 78.91,
+          "id": "d3eaad7d0286edd3",
+          "title": "Open-sourcing synthux: AI UX & WCAG 2.2 Audits in Chrome (Local AI + 16-Tool MCP Server)",
+          "url": "https://dev.to/synthux/open-sourcing-synthux-ai-ux-wcag-22-audits-in-chrome-local-ai-16-tool-mcp-server-1hci",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-05T20:40:11.649000Z",
+          "score": 78.96,
           "category": "agent-engineering",
-          "cluster_id": "2f4e54ac26fb8f34",
-          "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Bl",
-          "why_matters": "17 与 30 给出增量与存量，且明写验证主体与预览状态，比泛称「生态扩展」更可核对。",
-          "fact_anchor": "GitHub Copilot 新增 17 个 connector，均为 GitHub 验证的 MCP server，公开预览并加入已有 30 多个服务",
+          "cluster_id": "d3eaad7d0286edd3",
+          "summary": "Lighthouse and axe-core are great at catching deterministic DOM and contrast bugs, while real UX blockers—a forced account creation wall at… 〔Folo分类:开源项目〕",
+          "why_matters": "16-Tool 把 MCP server 的能力写成可计数的工具数，比「本地 AI 审计」这类形容词更便于复现。",
+          "fact_anchor": "synthux 开源 AI UX 与 WCAG 2.2 审计方案，在 Chrome 里以本地 AI 搭配 16-Tool MCP Server 检查 Lighthouse 与 axe-core 抓不到的 UX 阻断",
           "numbers": [
-            "17",
-            "30"
+            "16-Tool",
+            "2.2"
           ],
           "entities": [
-            "GitHub Copilot",
-            "Azure DevOps",
-            "Trello",
-            "MCP servers"
+            "synthux",
+            "WCAG 2.2",
+            "MCP Server",
+            "Lighthouse",
+            "axe-core",
+            "Chrome"
           ],
           "evidence_urls": [
-            "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot"
+            "https://dev.to/synthux/open-sourcing-synthux-ai-ux-wcag-22-audits-in-chrome-local-ai-16-tool-mcp-server-1hci"
           ],
-          "impact": "锚定 MCP 与 skill：connector 白名单应把「可连接」「已验证」「公开预览」分成三个字段，别把预览写成生产可用。",
-          "next_action": "在公开预览中列出这 17 个 connector；若任一非 GitHub-verified MCP server 或缺预览标识，判定该批不进生产白名单。",
+          "impact": "锚定 MCP 与 skill：connector 与工具清单应记可核验的工具数与所依据的规范版本，别把工具数和 WCAG 版本混成一句能力描述。",
+          "next_action": "列出这 16 个 MCP 工具并各跑 1 次审计；若任一工具无法调用或 WCAG 2.2 条款对不上，判定该方案不进本地基线。",
+          "signal_type": "release",
+          "confidence": "fact"
+        },
+        {
+          "id": "a388511cbc444454",
+          "title": "datasette-llm 0.2a0",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-llm",
+          "source": "Simon Willison's Weblog",
+          "published_at": "2026-12-05T23:12:52Z",
+          "score": 77.49,
+          "category": "agent-engineering",
+          "cluster_id": "a388511cbc444454",
+          "summary": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like t",
+          "why_matters": "0.2a0 与 $PATH 的具体条件并列，能定位「装了插件却调不到命令」的成因，不是笼统的兼容性说明。",
+          "fact_anchor": "datasette-llm 0.2a0 发布，新增 datasette llm 子命令把标准 LLM 命令带进 Datasette，并说明 Homebrew 或 uv 安装时原先不在 $PATH 的问题",
+          "numbers": [
+            "0.2a0"
+          ],
+          "entities": [
+            "datasette-llm",
+            "Datasette Agent",
+            "LLM",
+            "Homebrew",
+            "Datasette",
+            "openai"
+          ],
+          "evidence_urls": [
+            "https://simonwillison.net/2026/Dec/5/datasette-llm"
+          ],
+          "impact": "锚定 skill 与 agent 部署：CLI 子命令的可用性取决于安装路径，WinVM 侧工具清单必须记安装方式，不能只记版本号。",
+          "next_action": "用 uv tool install 装好后跑 datasette llm --help；若 0.2a0 下命令不在 $PATH 或返回非 0，判定该安装方式不进自动化脚本。",
           "signal_type": "release",
           "confidence": "fact"
         }
@@ -207,35 +144,74 @@
       "label": "模型与研究",
       "items": [
         {
-          "id": "99cb5b27fae6c4be",
-          "title": "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数",
-          "url": "https://www.oschina.net/news/504039/amazon-ergo",
+          "id": "b08f5619e346fc50",
+          "title": "Optimizing Local AI Engines for Your Hardware: From 22 to 166 Tokens/Second on a 125B Coding Model",
+          "url": "https://dev.to/illusiondev/optimizing-local-ai-engines-for-your-hardware-from-22-to-166-tokenssecond-on-a-125b-coding-model-5ei4",
           "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T09:27:54.940000Z",
-          "score": 74.66,
+          "published_at": "2026-12-05T21:33:02.250000Z",
+          "score": 74.87,
           "category": "ai-models",
-          "cluster_id": "99cb5b27fae6c4be",
-          "summary": "亚马逊发布其首个开放权重模型“Amazon Ergo”——拥有 1.1 万亿参数，专为长时程任务设计。主打两个数字：每百万 token 输入 1 美元、输出 3 美元，以及每秒 400 个以上输出 token。 Amazon Ergo 由亚马逊前沿模型研究团队（FMR）开发… 〔Folo分类:开源项目〕",
-          "why_matters": "参数、定价与吞吐三组读数都很具体，却只有单源、未给官方模型卡或独立佐证。",
-          "fact_anchor": "一篇中文资讯称亚马逊发布首个开放权重模型 Amazon Ergo，1.1 万亿参数，每百万 token 输入 1 美元、输出 3 美元，每秒 400 个以上输出 token",
+          "cluster_id": "b08f5619e346fc50",
+          "summary": "I use AI coding assistants all day. Cloud services work, but they cost money every month, they interrupt flow with rate limits, and they… 〔Folo分类:开源项目〕",
+          "why_matters": "22 与 166 给出优化前后两个端点，且带 Tokens/Second 单位和 125B 模型规模，比「速度大幅提升」可复测。",
+          "fact_anchor": "一篇实践文称把本地 AI 引擎在特定硬件上从 22 提到 166 Tokens/Second，对象是 125B 编码模型",
           "numbers": [
-            "1.1 万亿",
-            "1 美元",
-            "3 美元",
-            "400"
+            "22",
+            "166",
+            "125B"
           ],
           "entities": [
-            "Amazon Ergo",
-            "FMR",
-            "亚马逊"
+            "AI coding assistants",
+            "Cloud services",
+            "Coding Model",
+            "Tokens/Second"
           ],
           "evidence_urls": [
-            "https://www.oschina.net/news/504039/amazon-ergo"
+            "https://dev.to/illusiondev/optimizing-local-ai-engines-for-your-hardware-from-22-to-166-tokenssecond-on-a-125b-coding-model-5ei4"
           ],
-          "impact": "锚定 agent 部署与 automation：单源规格不能替换本地路由，先按 unverified 记录再决定是否接入。",
-          "next_action": "核对官方模型卡；若查不到 1.1 万亿参数与 1 美元/3 美元定价，判定为单源宣称，不写入模型路由表。",
-          "signal_type": "release",
+          "impact": "锚定 WinVM 与 agent 部署：本地推理吞吐要同时记模型规模与单位，否则跨硬件的 166 这个数字无法与既有基线对照。",
+          "next_action": "在同一 125B 模型上复测；若吞吐低于 166 Tokens/Second 或摘要未给硬件与量化配置，判定该读数不可用于容量模型。",
+          "signal_type": "tutorial",
           "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "77f6fbbca2f24c4c",
+          "title": "v0.40.22",
+          "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+          "source": "ollama Releases",
+          "published_at": "2026-12-05T16:41:42Z",
+          "score": 72.74,
+          "category": "docs-changelog",
+          "cluster_id": "77f6fbbca2f24c4c",
+          "summary": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by",
+          "why_matters": "0.40.21 到 0.40.22 的区间与 280-token 预算给出可逐项回查的变更边界，不是「性能优化」这类汇总措辞。",
+          "fact_anchor": "v0.40.22-rc0 的变更清单列出 renderers 只暴露 Qwen4 推理档位、Inkling 2 Mini 在 Metal 提速、EmbeddingGemma 2 图像给 280-token 预算",
+          "numbers": [
+            "0.40.22",
+            "0.40.21",
+            "280-token"
+          ],
+          "entities": [
+            "Qwen4",
+            "Inkling 2 Mini",
+            "Metal",
+            "EmbeddingGemma 2",
+            "mlxrunner",
+            "renderers"
+          ],
+          "evidence_urls": [
+            "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0"
+          ],
+          "impact": "锚定 agent 部署与数据基建：版本差异要落到具体 PR 与 token 预算，本地模型基线的升级说明不能只写版本号。",
+          "next_action": "对照 v0.40.21...v0.40.22-rc0 的 Full Changelog；若 280-token 预算或 Inkling 2 Mini 改动查不到，判定该清单为单源转述。",
+          "signal_type": "release",
+          "confidence": "fact"
         }
       ]
     },
@@ -244,314 +220,186 @@
       "label": "产业与资本",
       "items": [
         {
-          "id": "7c0d1b722dd711ee",
-          "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
-          "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+          "id": "7fd0a0499aebe6d9",
+          "title": "This $199 titanium ruler packs a vernier, a protractor, and a conversion chart into a 4.5-inch fold",
+          "url": "https://www.yankodesign.com/2026/12/05/this-199-titanium-ruler-packs-a-vernier-a-protractor-and-a-conversion-chart-into-a-4-5-inch-fold",
           "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T20:13:23.770000Z",
-          "score": 77.6,
-          "category": "dev-tools",
-          "cluster_id": "7c0d1b722dd711ee",
-          "summary": "Sony is accepting preorders for refurbished PlayStation 5 Slim consoles ahead of a December 18 release. The digital edition costs $499 with a red controller, while the disc version costs $549 with a black controller. Both are $100 cheaper than new models and include a 12-month Sony warranty. They ma",
-          "why_matters": "两个售价、差价与保修期分项列出，「翻新更划算」因此可以逐项回原文核对。",
-          "fact_anchor": "Sony 开放翻新 PlayStation 5 Slim 预购，数字版 $499、光驱版 $549，均比新机便宜 $100 并含 12-month 保修",
+          "published_at": "2026-12-06T02:45:45.394000Z",
+          "score": 76.69,
+          "category": "market-invest",
+          "cluster_id": "7fd0a0499aebe6d9",
+          "summary": "EyeQ has spent the last couple of years making things that refuse to stay one size. Its Lumink fountain pen shrinks to 3.8 inches for your… 〔Folo分类:新奇产品〕",
+          "why_matters": "$199、4.5-inch 与 3.8 三个量值分项列出，「便携但贵」因此可以逐项回原文核对。",
+          "fact_anchor": "EyeQ 推出 $199 钛合金折叠尺，4.5-inch 折长内集成游标、量角器与换算表；同品牌 Lumink 钢笔可缩到 3.8 inches",
           "numbers": [
-            "$499",
-            "$549",
-            "$100",
-            "12-month"
+            "$199",
+            "4.5-inch",
+            "3.8"
           ],
           "entities": [
-            "Sony",
-            "PlayStation 5 Slim"
+            "EyeQ",
+            "Lumink",
+            "vernier",
+            "protractor",
+            "titanium ruler"
           ],
           "evidence_urls": [
-            "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders"
+            "https://www.yankodesign.com/2026/12/05/this-199-titanium-ruler-packs-a-vernier-a-protractor-and-a-conversion-chart-into-a-4-5-inch-fold"
           ],
-          "impact": "锚定 WinVM 与设备基线：这是消费硬件供货口径，与当前 agent 部署链路暂无直接影响，故只记公开读数、不纳入依赖清单。",
-          "next_action": "对照官网 $499、$549 与 12-month 保修；若任一项不符或差价小于 $100，判定该条价格记录失效。",
+          "impact": "锚定 WinVM 与设备基线：这是消费硬件规格，与当前 agent 部署链路暂无直接影响，故只记公开读数、不纳入依赖清单。",
+          "next_action": "对照产品页的 $199、4.5-inch 与 3.8 inches；若任一项不符或缺单位，判定该条规格记录失效。",
           "signal_type": "product",
           "confidence": "fact"
         },
         {
-          "id": "24db88872f96ce2d",
-          "title": "Rocket megadeal: Amazon buys 120 launches on Blue Origin's powerful New Glenn",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T20:00:00.121000Z",
-          "score": 77.44,
-          "category": "docs-changelog",
-          "cluster_id": "24db88872f96ce2d",
-          "summary": "Two of Jeff Bezos' companies just signed a record-breaking rocket deal. Amazon just ordered 120 launches of… 〔Folo分类:高新科技应用〕",
-          "why_matters": "120 是订单次数而非金额，把「megadeal」压成可核对的量，交易金额仍未披露。",
-          "fact_anchor": "Amazon 向 Blue Origin 的 New Glenn 下单 120 次发射，原文称为破纪录的火箭交易",
-          "numbers": [
-            "120"
-          ],
-          "entities": [
-            "Amazon",
-            "Blue Origin",
-            "New Glenn",
-            "Jeff Bezos"
-          ],
-          "evidence_urls": [
-            "https://www.space.com/space-exploration/launches-spacecraft/rocket-megadeal-amazon-buys-120-launches-on-blue-origins-powerful-new-glenn"
-          ],
-          "impact": "锚定数据基建：大额交易只记可核验的次数与主体，不推断未披露金额或排期。",
-          "next_action": "核对官方公告中的 120 次口径；若次数或运载型号与原文不符，判定为单源转述、不进结构化交易表。",
-          "signal_type": "funding",
-          "confidence": "fact"
-        },
-        {
-          "id": "b8496102640471a4",
-          "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T21:43:28.294000Z",
-          "score": 77.07,
+          "id": "929142c654f161b7",
+          "title": "华泰证券12月FOMC前瞻：预计将加息25bp",
+          "url": "https://www.36kr.com/newsflashes/4100088986584322",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-06T01:58:35Z",
+          "score": 72.31,
           "category": "industry-capital",
-          "cluster_id": "b8496102640471a4",
-          "summary": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate… 〔Folo分类:美、中、港投融资市场〕",
-          "why_matters": "两个估值与间隔月数都可回原文，但收入口径是「公司自述」，与估值不在同一证据层级。",
-          "fact_anchor": "Cognition 在达到 $48B 估值 3 months 后升至 $78B，原文称年度化收入运行率由公司自述",
+          "cluster_id": "929142c654f161b7",
+          "summary": "36氪获悉，华泰证券研报表示，北京时间12月10日（周四）凌晨美联储将公布12月议息会议决定，考虑到经济基本面不弱、核心通胀粘性超预期、美联储委员普遍更鹰，华泰证券预计会议将加息25bp至4.00%—4.25%。同时，预计在新的经济预测摘要SEP中，美联储将下调增长、上调通胀预测，小幅上调失业率；预计点阵图显示2027年由维持利率不变转为至少加息1次，释放鹰派加息信号。向前看，基准情形下预计美联储于2027年1月下旬加息1次，后续利率路径取决于AI融资和流动性风险。若高利率下新云厂商信用风险爆发，可能倒逼美联储转向宽松。",
+          "why_matters": "25bp 与 4.00%—4.25% 是带单位的明确区间，可回研报原文核对；但全文写的是「预计」，不是已发生的数据。",
+          "fact_anchor": "36氪转述华泰证券研报，预计 12 月议息会议加息 25bp 至 4.00%—4.25%，并称点阵图与 SEP 将调整增长、通胀与失业率预测",
           "numbers": [
-            "$78B",
-            "$48B",
-            "3 months"
+            "25bp",
+            "4.00%",
+            "4.25%"
           ],
           "entities": [
-            "Cognition"
+            "华泰证券",
+            "美联储",
+            "SEP",
+            "点阵图",
+            "36氪"
           ],
           "evidence_urls": [
-            "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b"
+            "https://www.36kr.com/newsflashes/4100088986584322"
           ],
-          "impact": "锚定数据基建：此类条目只作公开数据陈述，不生成投资判断；收入自述需与独立披露分开存放。",
-          "next_action": "核对 $78B 与 $48B 的公开披露日期；若找不到独立出处，判定为公司自述并标注 unverified，不进结论库。",
+          "impact": "锚定数据基建：预测值须与实测值分字段存放，自动化链路不得把研报的「预计」写成结论；此处仅作公开数据陈述。",
+          "next_action": "核对 12 月 10 日公布的决议；若实际区间不等于 4.00%—4.25% 或加息幅度非 25bp，判定该预测未兑现并留痕。",
           "signal_type": "market-data",
-          "confidence": "fact"
+          "confidence": "unverified"
         }
       ]
     },
     {
-      "key": "research-papers",
-      "label": "论文与学术",
+      "key": "deep-read",
+      "label": "深度长文",
       "items": [
         {
-          "id": "03a45b5d70b86fba",
-          "title": "Milky Way's gravity is quietly making 'hot Jupiters,' study finds",
-          "url": "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T18:10:02.451000Z",
-          "score": 74.62,
-          "category": "research-papers",
-          "cluster_id": "03a45b5d70b86fba",
-          "summary": "The gentle gravitational pull of the galaxy on widely separated pairs of stars could explain up to 40% of \"hot Jupiters\" and some of the… 〔Folo分类:重大学术科研突破〕",
-          "why_matters": "40% 带「up to」上限，是明确的可证伪比例，而非「部分成因」这类无边界表述。",
-          "fact_anchor": "一项研究称银河系引力对相距较远双星的作用，最多可解释 40% 的 hot Jupiters 成因",
+          "id": "045d21c7afc32cf3",
+          "title": "克雷数学研究所：糟了，当初也妹说这100万难题大奖必须发给人啊",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247967634&idx=2&sn=c61b8ba5d33796d8a2bf25ea2d721e59&chksm=e9ca1b1c149cdb0370189be0e790d307831bda0e23685740776907a6e94e3a2a6b26c30d1ae1&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-06T03:30:00Z",
+          "score": 78.83,
+          "category": "deep-read",
+          "cluster_id": "045d21c7afc32cf3",
+          "summary": "扩散模型、生成模型、深度学习｜克雷数学研究所所长Martin Bridson表示，若黎曼猜想被确证解决，100万美元奖金将如期发放，但需先严格验证证明的正确性与归属权。尽管Claude等AI参与引发关注，Bridson坦言对此感到失落，认为这削弱了传统数学中“孤胆英雄”式突破的人文魅力。研究所强调严谨性优先，不因技术手段改变奖励原则，但AI介入正挑战数学发现的传统范式。（150字）",
+          "why_matters": "100万美元是规则里的明确金额，且附「先验证再发放」的条件，比「AI 冲击数学界」这类感慨可核验。",
+          "fact_anchor": "克雷数学研究所所长 Martin Bridson 表示，若黎曼猜想被确证解决，100万美元奖金仍如期发放，但需先验证证明正确性与归属权",
           "numbers": [
-            "40%"
+            "100万",
+            "100万美元"
           ],
           "entities": [
-            "Milky Way",
-            "hot Jupiters"
+            "克雷数学研究所",
+            "Martin Bridson",
+            "黎曼猜想",
+            "Claude"
           ],
           "evidence_urls": [
-            "https://phys.org/news/2026-12-milky-gravity-quietly-hot-jupiters.html"
+            "https://mp.weixin.qq.com/s?__biz=MzIzNjc1NzUzMw%3D%3D&mid=2247967634&idx=2&sn=c61b8ba5d33796d8a2bf25ea2d721e59&chksm=e9ca1b1c149cdb0370189be0e790d307831bda0e23685740776907a6e94e3a2a6b26c30d1ae1&scene=0&xtrack=1"
           ],
-          "impact": "锚定数据基建：比例结论必须带上界与样本口径，日更采集里的占比统计同理。",
-          "next_action": "查论文是否给出 40% 对应的样本量与置信区间；若缺任一，判定为上限估计、不进结论库。",
-          "signal_type": "research",
-          "confidence": "fact"
-        },
-        {
-          "id": "224ade126457be63",
-          "title": "Monarch butterfly migration patterns reveal overwintering and breeding on Mississippi coast",
-          "url": "https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T19:50:01.447000Z",
-          "score": 75.73,
-          "category": "docs-changelog",
-          "cluster_id": "224ade126457be63",
-          "summary": "Every fall, millions of eastern monarchs pass through the Mississippi coast on their 3,000-mile (4,800-kilometer) migratory journey to… 〔Folo分类:重大学术科研突破〕",
-          "why_matters": "同一距离给英里与公里两种单位，比「数千公里」更便于与既有观测序列对照。",
-          "fact_anchor": "一项研究发现帝王蝶每年沿 Mississippi coast 完成 3,000-mile（4,800-kilometer）迁徙并在当地越冬与繁殖",
-          "numbers": [
-            "3,000-mile",
-            "4,800-kilometer"
-          ],
-          "entities": [
-            "Mississippi coast",
-            "eastern monarchs"
-          ],
-          "evidence_urls": [
-            "https://phys.org/news/2026-12-monarch-butterfly-migration-patterns-reveal.html"
-          ],
-          "impact": "锚定数据基建：量值必须带单位，单位换算可交叉校验，归一链路不该只存裸数字。",
-          "next_action": "换算核对 3,000-mile 与 4,800-kilometer 是否一致；若偏差超过 5%，判定单位标注有误、不采用该读数。",
-          "signal_type": "research",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "security-governance",
-      "label": "安全与治理",
-      "items": [
-        {
-          "id": "f60a034839a9df89",
-          "title": "Why Single-Model $200/mo Cloud AI Loses to a 20-Model Composer Flywheel, 5,650 $0 Verified Engines & Zero-Permission Browser Control",
-          "url": "https://dev.to/nick_railcall/why-single-model-200mo-cloud-ai-loses-to-a-20-model-composer-flywheel-5650-0-verified-engines-1ghl",
-          "source": "Folo 订阅池基线（人工筛选信源）",
-          "published_at": "2026-12-03T21:46:49.720000Z",
-          "score": 78.72,
-          "category": "security-governance",
-          "cluster_id": "f60a034839a9df89",
-          "summary": "Paying $200/month per flat single-model cloud AI seat breaks down in two places on real production engineering: you overpay by ~90% on the… 〔Folo分类:开源项目〕",
-          "why_matters": "5,650 与 ~90% 都没有任务集、基线或引擎清单，数字越具体越需要独立证据。",
-          "fact_anchor": "一篇推广文以 $200/mo 单模型席位对比 20-Model Composer Flywheel，称有 5,650 台验证引擎与 ~90% 超额支出",
-          "numbers": [
-            "$200/mo",
-            "20-Model",
-            "5,650",
-            "~90%"
-          ],
-          "entities": [
-            "Cloud AI",
-            "Composer Flywheel",
-            "Verified Engines"
-          ],
-          "evidence_urls": [
-            "https://dev.to/nick_railcall/why-single-model-200mo-cloud-ai-loses-to-a-20-model-composer-flywheel-5650-0-verified-engines-1ghl"
-          ],
-          "impact": "锚定 automation 与 skill：营销式降本宣称不能替换现有调用链，须先标 unverified 再做同任务集复算。",
-          "next_action": "用同一组 20 个任务复算成本；若降幅低于 ~90% 或拿不到 5,650 台引擎清单，判定宣称不成立。",
+          "impact": "锚定 automation 与数据基建：先验证后放行应写进产物闸门，AI 参与的结论同样要留归属权与正确性校验，不能凭主体自动采信。",
+          "next_action": "核对研究所公告中的 100万美元发放条件；若查不到「验证正确性与归属权」的表述，判定为单源转述、不进结论库。",
           "signal_type": "opinion",
           "confidence": "unverified"
-        },
-        {
-          "id": "175842816abc81fc-c",
-          "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
-          "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
-          "source": "HN Algolia front_page (points/comments)",
-          "published_at": "2026-12-03T20:12:29Z",
-          "score": 72.11,
-          "category": "community",
-          "cluster_id": "175842816abc81fc-c",
-          "summary": "",
-          "why_matters": "21-year-old 是漏洞存续年限，可回标题核对；同簇的 48/14 只是社区热度，不该当读数。",
-          "fact_anchor": "一个存在 21-year-old 的 Linux 漏洞被报道可让攻击者绕过防火墙规则，摘要为空且仅有标题与社区指标",
-          "numbers": [
-            "21-year-old"
-          ],
-          "entities": [
-            "Linux"
-          ],
-          "evidence_urls": [
-            "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules",
-            "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbklleU5ZUVh0YW5yeXdmdnVuRnBSVUZILWRWTkIyM1lIcWYya2dlSzExQnptYlFPLWpOaFJYb3NCVUZzY3JBZER4LVR0aS1UZUpjMC1WTXNYd01Rak9uUVRJX0Rmd2VIeThyRFMxcnpTMHZydWd3NjhWTHVEQkd3aXJPX2ZLcmVsbDVGZFltWXoybzRBYnJTOC0xcmRzYng3dUphUXdxa2MyWV9RYm9YUzdPYmQ?oc=5"
-          ],
-          "impact": "锚定 WinVM 与数据基建：安全条目的摘要缺失应显式留痕，不能靠 HN 分数补足事实层。",
-          "next_action": "核对公告中的漏洞编号与影响版本；若查不到 21-year-old 对应的引入版本，判定为标题描述、不进漏洞台账。",
-          "signal_type": "incident",
-          "confidence": "fact"
         }
       ]
     }
   ],
-  "editor_note": "入选 40 簇、入报 12 条，是严守 v1.1 数字白名单口径的结果，未放宽任何阈值，未改校验脚本。剔除 28 簇：空摘要无数字、日期年份、型号尾数、★0 星数与 HN 热度、品牌数字与「（150字）」标注等伪读数。published_at 等采集元数据不算原文，不得拿年份冒充读数；另回避政治敏感条目。三处边界对当前工作最有用。其一，连接器要带验证状态：Copilot 新增 17 个 connector、加入 30 多个服务，写明是 GitHub-verified MCP servers 且处于 public preview；A2A 委派与 WinVM 白名单应区分「可连接」「已验证」「公开预览」，别把预览写成生产可用。其二，单源宣称要标 unverified：RailCall 的 5,650 台引擎与 ~90% 降本、Amazon Ergo 的 1.1 万亿参数都只有单源、缺基线；先核对官方模型卡与 20 个任务复算，0 violations 才算通过。其三，读数要带单位：0.39-second 延迟、0.40.20 版本号、3,000-mile 距离、$499 与 $549 差价加 12-month 保修都能回原文，而 $78B 与 $48B 只是整体估值，只作公开数据陈述。单源失败时保留 data/ 中间产物，从失败步骤续跑，不清空重来。",
-  "brief": "今日速览｜入报 12 条，全部带逐字可核验读数；版本号、单位量值与分项价格最硬，营销大数缺的是基线。\n\n开发者工具与版本\n- ollama v0.40.20 加入 Medgemma 2 与 Ai2 的 Molmo 3（4B、8B 两种规模），仅支持 Apple silicon。对 4B 与 8B 各跑 1 次；若任一启动失败，判定该版不进本地基线。\n- Ai2 发布 MolmoWeb 2 与 DR Tulu 2 开放 agent 家族，Google 的 Gemini 4 Live 语音延迟为 0.39-second。本地复测首响应；若高于 0.39 秒，判定该读数不可用于容量模型。\n- Git Wrapped 作者称上一季生成 206,387 份 GitHub 年度回顾。若查不到该计数的统计窗口，判定为单季自述、不进趋势对比。\n\nAgent 与工程\n- GitHub Copilot 新增 17 个 connector，均为 GitHub 验证的 MCP server，公开预览并加入已有 30 多个服务。在预览中列出这 17 个；若任一非 verified 或缺预览标识，判定不进生产白名单。\n\n模型与研究\n- 一篇中文资讯称亚马逊发布开放权重模型 Amazon Ergo，1.1 万亿参数，每百万 token 输入 1 美元、输出 3 美元，每秒 400 个以上输出 token。核对官方模型卡；若查不到参数与定价，判定为单源宣称，不写入模型路由表。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- Sony 翻新 PlayStation 5 Slim 开放预购，数字版 $499、光驱版 $549，便宜 $100 并含 12-month 保修。对照官网；若任一项不符，判定价格记录失效。\n- Amazon 向 Blue Origin 的 New Glenn 下单 120 次发射。核对官方公告；若次数或型号不符，判定为单源转述。\n- Cognition 在达到 $48B 估值 3 months 后升至 $78B，收入口径为公司自述。若找不到独立出处，标注 unverified，不进结论库。\n\n论文与学术\n- 研究称银河系引力最多可解释 40% 的 hot Jupiters 成因。查样本量与置信区间；若缺任一，判定为上限估计。\n- 帝王蝶沿 Mississippi coast 完成 3,000-mile（4,800-kilometer）迁徙。换算核对；若偏差超过 5%，判定单位标注有误。\n\n安全与治理\n- 一篇推广文以 $200/mo 单模型席位对比 20-Model Composer Flywheel，称有 5,650 台验证引擎与 ~90% 超额支出。用同一组 20 个任务复算；若降幅低于 ~90%，判定宣称不成立。\n- 一个存在 21-year-old 的 Linux 漏洞被报道可绕过防火墙规则，摘要为空。核对公告；若查不到引入版本，判定为标题描述、不进漏洞台账。\n\n口径说明｜按 v1.1 主动剔除 28 簇：空摘要无阿拉伯数字、日期年份与会议名、型号命名尾数、★0 星数、HN 热度、1Password 品牌数字、150字长度标注、政治敏感条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "editor_note": "入选 40 簇、入报 7 条，是严守 v1.1 白名单口径、未放宽任何阈值的结果。剔除 33 簇：Comments 与「点击查看原文>」空摘要全无数字，日刊标题与 Q4 2027 属日期年份，★0 星数、Day 22/30 期号、listicle 计数、（150字）标注、媒体名与 CVE 编号里的数字都不算实质读数；另回避未证实传闻与政治敏感条目。published_at 元数据不算原文，不得拿年份冒充读数。三处边界最有用。其一，版本号要带变更边界：0.2a0 解决的是 uv 安装后命令不在 $PATH，0.40.22 清单给 0.40.21 到 0.40.22 与 280-token 预算；WinVM 工具清单应同记版本号、安装方式与变更项。其二，量值带单位、工具数可点名：16-Tool 与 WCAG 2.2 是两类读数，22 到 166 Tokens/Second 的 125B 吞吐缺硬件配置就无法复测；列出 16 个工具各跑 1 次并对同一 125B 模型复测，0 violations 才算通过。其三，预测与规则分字段：25bp 至 4.00%—4.25% 是研报预计，100万美元奖金附「先验证正确性与归属权」，两者标 unverified 并留核对时点；预测值与实测值分开存，先验证后放行。单源失败时保留 data/ 中间产物，从失败步骤续跑，不清空重来。",
+  "brief": "今日速览｜入报 7 条，全部带逐字可核验读数；版本号、工具数与带单位量值最硬，预测与规则声明各附条件。\n\nAgent 与工程\n- synthux 开源 AI UX 与 WCAG 2.2 审计方案，在 Chrome 以本地 AI 搭配 16-Tool MCP Server 补 Lighthouse 与 axe-core 的盲区。列出这 16 个工具各跑 1 次；若任一无法调用，判定不进本地基线。\n- datasette-llm 0.2a0 新增 datasette llm 子命令，把标准 LLM 命令带进 Datasette，并说明 Homebrew 或 uv 安装时原先不在 $PATH。用 uv tool install 后跑 --help；若命令不在 $PATH，判定该安装方式不进自动化脚本。\n\n模型与研究\n- 一篇实践文称本地 AI 引擎在特定硬件上从 22 提到 166 Tokens/Second，对象是 125B 编码模型。在同一 125B 模型复测；若低于 166 或缺硬件与量化配置，判定不可用于容量模型。\n\n开发者工具与版本\n- v0.40.22-rc0 的变更清单列出 renderers 只暴露 Qwen4 推理档位、Inkling 2 Mini 在 Metal 提速、EmbeddingGemma 2 图像给 280-token 预算。对照 v0.40.21...v0.40.22-rc0 的 Full Changelog；若查不到 280-token 预算，判定为单源转述。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- EyeQ 推出 $199 钛合金折叠尺，4.5-inch 折长内集成游标、量角器与换算表；同品牌 Lumink 钢笔可缩到 3.8 inches。对照产品页；若任一项不符或缺单位，判定规格记录失效。\n- 36氪转述华泰证券研报，预计 12 月议息会议加息 25bp 至 4.00%—4.25%，并称点阵图与 SEP 调整预测。核对 12 月 10 日决议；若实际区间不等于 4.00%—4.25% 或幅度非 25bp，判定预测未兑现并留痕。\n\n深度长文\n- 克雷数学研究所所长 Martin Bridson 表示，若黎曼猜想被确证解决，100万美元奖金仍如期发放，但需先验证证明正确性与归属权。核对公告；若查不到该条件，判定为单源转述、不进结论库。\n\n口径说明｜按 v1.1 主动剔除 33 簇：空摘要无阿拉伯数字、日期年份与会议名、型号命名尾数、★0 星数、课程期号与 listicle 计数、（150字）长度标注、媒体名与漏洞编号里的数字、从业年限，以及未证实传闻与敏感条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
   "watch_signals": [
     {
-      "signal": "GitHub Copilot 新增 connector 清单复现",
-      "threshold": "17 个 connector 均可列出且 30 多个服务的存量与原文一致",
-      "judgement": "才把这批 connector 纳入 MCP 基线，否则维持现有白名单"
+      "signal": "synthux 16 个 MCP 工具清单复现",
+      "threshold": "16 个工具均可列出且各跑通 1 次、WCAG 2.2 条款对齐",
+      "judgement": "才把该审计方案纳入 MCP 基线，否则维持现有白名单"
     },
     {
-      "signal": "Gemini 4 Live 语音延迟复测",
-      "threshold": "本地语音首响应延迟 ≤ 0.39 秒且给出负载条件",
-      "judgement": "判定该延迟读数可复现，否则不写入容量模型"
+      "signal": "datasette-llm 0.2a0 子命令冒烟",
+      "threshold": "uv tool install 后 datasette llm --help 返回 0 且命令在 $PATH",
+      "judgement": "判定该安装方式可进自动化脚本，否则记为路径依赖"
     },
     {
-      "signal": "ollama v0.40.20 本地冒烟",
-      "threshold": "4B 与 8B 两种规模各跑通 1 次且 0 violations",
-      "judgement": "才把该版纳入本地模型基线"
+      "signal": "本地推理吞吐复测",
+      "threshold": "同一 125B 模型吞吐 ≥ 166 Tokens/Second 且给出硬件与量化配置",
+      "judgement": "判定该读数可复现，否则不写入容量模型"
     },
     {
-      "signal": "Amazon Ergo 官方模型卡核对",
-      "threshold": "官方页面未列出 1.1 万亿参数与 1 美元/3 美元定价",
-      "judgement": "判定为单源宣称，不接入模型路由层"
+      "signal": "v0.40.22 变更清单核对",
+      "threshold": "Full Changelog 含 0.40.21 到 0.40.22 与 280-token 预算",
+      "judgement": "判定清单可回原文，否则标为单源转述"
     },
     {
-      "signal": "RailCall 降本宣称复算",
-      "threshold": "同一组 20 个任务降幅 < ~90% 或 5,650 台引擎无清单",
-      "judgement": "判定营销宣称不成立，不替换现有调用链"
+      "signal": "EyeQ 规格分项核对",
+      "threshold": "产品页 $199、4.5-inch、3.8 inches 三项均一致且带单位",
+      "judgement": "判定该条规格有效，否则撤销记录"
     },
     {
-      "signal": "PS5 翻新价格与保修核对",
-      "threshold": "官网 $499 或 $549 不符、差价 < $100 或 12-month 保修缺失",
-      "judgement": "判定该条价格记录失效并撤销"
+      "signal": "12 月议息决议兑现核对",
+      "threshold": "12 月 10 日实际区间等于 4.00%—4.25% 且加息 25bp",
+      "judgement": "判定研报预测兑现，否则留痕为未兑现的预计值"
     },
     {
-      "signal": "hot Jupiters 40% 上限定量口径",
-      "threshold": "论文未给出 40% 对应的样本量与置信区间",
-      "judgement": "判定为上限估计，不进结论库"
+      "signal": "克雷奖金发放条件核对",
+      "threshold": "官方公告含 100万美元与「验证正确性与归属权」条件",
+      "judgement": "判定规则声明可回原文，否则不进结论库"
     }
   ],
   "reference_summary": [
     {
       "domain": "dev.to",
-      "count": 3
+      "count": 2
     },
     {
-      "domain": "phys.org",
-      "count": 2
+      "domain": "simonwillison.net",
+      "count": 1
     },
     {
       "domain": "github.com",
       "count": 1
     },
     {
-      "domain": "blog.github.com",
+      "domain": "yankodesign.com",
       "count": 1
     },
     {
-      "domain": "oschina.net",
+      "domain": "36kr.com",
       "count": 1
     },
     {
-      "domain": "theverge.com",
-      "count": 1
-    },
-    {
-      "domain": "space.com",
-      "count": 1
-    },
-    {
-      "domain": "techcrunch.com",
-      "count": 1
-    },
-    {
-      "domain": "bleepingcomputer.com",
-      "count": 1
-    },
-    {
-      "domain": "news.google.com",
+      "domain": "mp.weixin.qq.com",
       "count": 1
     }
   ],
   "stats": {
     "sources_ok": 182,
     "sources_total": 185,
-    "total_items": 2883,
-    "clusters": 2790,
+    "total_items": 1113,
+    "clusters": 1049,
     "selected": 40,
-    "published_items": 12,
-    "seven_element_pass": 12,
+    "published_items": 7,
+    "seven_element_pass": 7,
     "seven_element_ratio": 1.0,
-    "items_with_numbers": 12,
+    "items_with_numbers": 7,
     "substantive_number_ratio": 1.0,
     "rejected_no_number": 0,
-    "unique_reference_domains": 10
+    "unique_reference_domains": 6
   },
   "quality": {
     "ai_status": "ok",

@@ -5,10 +5,50 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-03T23:01:00.633682Z</ns0:updated>
+  <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-06:77f6fbbca2f24c4c</ns0:id>
+    <ns0:title>[开发者工具与版本] v0.40.22</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0" />
+    <ns0:published>2026-12-05T16:41:42Z</ns0:published>
+    <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
+    <ns0:category term="docs-changelog" label="开发者工具与版本" />
+    <ns0:summary type="text">What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;v0.40.22-rc0 的变更清单列出 renderers 只暴露 Qwen4 推理档位、Inkling 2 Mini 在 Metal 提速、EmbeddingGemma 2 图像给 280-token 预算&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.40.22 / 0.40.21 / 280-token · 相关方：Qwen4 / Inkling 2 Mini / Metal / EmbeddingGemma 2 / mlxrunner / renderers&lt;/p&gt;&lt;p&gt;What&amp;#x27;s Changed renderers: advertise only Qwen4&amp;#x27;s reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the reference 280-token budget by&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;0.40.21 到 0.40.22 的区间与 280-token 预算给出可逐项回查的变更边界，不是「性能优化」这类汇总措辞。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与数据基建：版本差异要落到具体 PR 与 token 预算，本地模型基线的升级说明不能只写版本号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 v0.40.21...v0.40.22-rc0 的 Full Changelog；若 280-token 预算或 Inkling 2 Mini 改动查不到，判定该清单为单源转述。&lt;/p&gt;&lt;p&gt;来源：ollama Releases · 发布于 2026-12-05T16:41 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0" rel="noopener noreferrer"&gt;https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-06:b08f5619e346fc50</ns0:id>
+    <ns0:title>[模型与研究] Optimizing Local AI Engines for Your Hardware: From 22 to 166 Tokens/Second on a 125B Coding Model</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/illusiondev/optimizing-local-ai-engines-for-your-hardware-from-22-to-166-tokenssecond-on-a-125b-coding-model-5ei4" />
+    <ns0:published>2026-12-05T21:33:02.250000Z</ns0:published>
+    <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">I use AI coding assistants all day. Cloud services work, but they cost money every month, they interrupt flow with rate limits, and they… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇实践文称把本地 AI 引擎在特定硬件上从 22 提到 166 Tokens/Second，对象是 125B 编码模型&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：22 / 166 / 125B · 相关方：AI coding assistants / Cloud services / Coding Model / Tokens/Second&lt;/p&gt;&lt;p&gt;I use AI coding assistants all day. Cloud services work, but they cost money every month, they interrupt flow with rate limits, and they… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;22 与 166 给出优化前后两个端点，且带 Tokens/Second 单位和 125B 模型规模，比「速度大幅提升」可复测。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 WinVM 与 agent 部署：本地推理吞吐要同时记模型规模与单位，否则跨硬件的 166 这个数字无法与既有基线对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在同一 125B 模型上复测；若吞吐低于 166 Tokens/Second 或摘要未给硬件与量化配置，判定该读数不可用于容量模型。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-05T21:33 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/illusiondev/optimizing-local-ai-engines-for-your-hardware-from-22-to-166-tokenssecond-on-a-125b-coding-model-5ei4" rel="noopener noreferrer"&gt;https://dev.to/illusiondev/optimizing-local-ai-engines-for-your-hardware-from-22-to-166-tokenssecond-on-a-125b-coding-model-5ei4&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-06:a388511cbc444454</ns0:id>
+    <ns0:title>[Agent 与工程] datasette-llm 0.2a0</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Dec/5/datasette-llm" />
+    <ns0:published>2026-12-05T23:12:52Z</ns0:published>
+    <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like t</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;datasette-llm 0.2a0 发布，新增 datasette llm 子命令把标准 LLM 命令带进 Datasette，并说明 Homebrew 或 uv 安装时原先不在 $PATH 的问题&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.2a0 · 相关方：datasette-llm / Datasette Agent / LLM / Homebrew / Datasette / openai&lt;/p&gt;&lt;p&gt;Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM. datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like t&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;0.2a0 与 $PATH 的具体条件并列，能定位「装了插件却调不到命令」的成因，不是笼统的兼容性说明。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 agent 部署：CLI 子命令的可用性取决于安装路径，WinVM 侧工具清单必须记安装方式，不能只记版本号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用 uv tool install 装好后跑 datasette llm --help；若 0.2a0 下命令不在 $PATH 或返回非 0，判定该安装方式不进自动化脚本。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-12-05T23:12 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Dec/5/datasette-llm" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Dec/5/datasette-llm&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-06:d3eaad7d0286edd3</ns0:id>
+    <ns0:title>[Agent 与工程] Open-sourcing synthux: AI UX &amp; WCAG 2.2 Audits in Chrome (Local AI + 16-Tool MCP Server)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/synthux/open-sourcing-synthux-ai-ux-wcag-22-audits-in-chrome-local-ai-16-tool-mcp-server-1hci" />
+    <ns0:published>2026-12-05T20:40:11.649000Z</ns0:published>
+    <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Lighthouse and axe-core are great at catching deterministic DOM and contrast bugs, while real UX blockers—a forced account creation wall at… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;synthux 开源 AI UX 与 WCAG 2.2 审计方案，在 Chrome 里以本地 AI 搭配 16-Tool MCP Server 检查 Lighthouse 与 axe-core 抓不到的 UX 阻断&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：16-Tool / 2.2 · 相关方：synthux / WCAG 2.2 / MCP Server / Lighthouse / axe-core / Chrome&lt;/p&gt;&lt;p&gt;Lighthouse and axe-core are great at catching deterministic DOM and contrast bugs, while real UX blockers—a forced account creation wall at… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;16-Tool 把 MCP server 的能力写成可计数的工具数，比「本地 AI 审计」这类形容词更便于复现。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 skill：connector 与工具清单应记可核验的工具数与所依据的规范版本，别把工具数和 WCAG 版本混成一句能力描述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;列出这 16 个 MCP 工具并各跑 1 次审计；若任一工具无法调用或 WCAG 2.2 条款对不上，判定该方案不进本地基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-05T20:40 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/synthux/open-sourcing-synthux-ai-ux-wcag-22-audits-in-chrome-local-ai-16-tool-mcp-server-1hci" rel="noopener noreferrer"&gt;https://dev.to/synthux/open-sourcing-synthux-ai-ux-wcag-22-audits-in-chrome-local-ai-16-tool-mcp-server-1hci&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-04:224ade126457be63</ns0:id>
     <ns0:title>[论文与学术] Monarch butterfly migration patterns reveal overwintering and breeding on Mississippi coast</ns0:title>
@@ -968,45 +1008,5 @@
     <ns0:category term="research-papers" label="论文与学术" />
     <ns0:summary type="text">计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;灵肽科技复测文献报道的 107 条 AI 设计抗体结合序列，仅不足 30% 通过实验验证；另设计 116 万条纳米抗体、筛 300 余条做湿实验，其中 221 条靶向 IL-7Rα。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：107条 / 30% / 116万条 / 300余条 / 221条 · 相关方：灵肽科技 / SOTA / IL-7Rα&lt;/p&gt;&lt;p&gt;计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;第三方复现把论文里的 SOTA 成功率压到不足 30%，说明缺口在实验验证闭环，而不是模型设计得不够好。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与自动化评估是硬输入：接入前应要求第三方复现率与统一实验条件，缺任一项只记线索、不进可用基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 107 条复测序列的实验条件是否统一；若第三方通过率仍不足 30%，则判定既往结合案例可靠性存疑，不纳入评估口径。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-18T21:40 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:70cc8a0a1d314807</ns0:id>
-    <ns0:title>[开发者工具与版本] DaisyRose-27B: 1,200-task RL took Qwen3.8 from 5.6% to 12% on Terminal-Bench 4.1</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.radixark.com/blog/daisyrose-27b" />
-    <ns0:published>2026-11-18T19:39:16.047000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Comments 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;标题称 DaisyRose-27B 用 1,200 项任务的强化学习，把 Qwen3.8 在 Terminal-Bench 4.1 上的成绩从 5.6% 提到 12%，正文摘要仅为评论占位。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1,200 / 5.6% / 12% · 相关方：DaisyRose-27B / Qwen3.8 / Terminal-Bench 4.1&lt;/p&gt;&lt;p&gt;Comments 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;百分比翻倍看着亮眼，但读数是单一任务集上的结果、摘要又只有 Comments，提升幅度不能直接外推成通用能力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 评估条目是提醒：模型增益要连任务集、基线、实验条件一起记，否则 5.6% 到 12% 无法复现也无法横向比较。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按 1,200 项任务在 Terminal-Bench 4.1 复跑一次；若绝对提升低于 6 个百分点，则判定标题读数为特定配置结果，不纳入基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T19:39 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.radixark.com/blog/daisyrose-27b" rel="noopener noreferrer"&gt;https://www.radixark.com/blog/daisyrose-27b&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:8c8cbbc23a03039f</ns0:id>
-    <ns0:title>[开发者工具与版本] HomeView 27.2.1 Update Fixes Siri Bugs</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs" />
-    <ns0:published>2026-11-18T20:41:55.027000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Apple has released HomeView software version 27.2.1, which resolves critical Siri-related bugs. Key fixes include restoring Siri functionality when paired with iOS 27.3 beta devices, ensuring Siri support downloads correctly during Shared Album setup, and preventing unexpected removal from home netw</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Apple 发布 HomeView 27.2.1，摘要列出恢复与 iOS 27.3 beta 配对时的 Siri 功能、修正 Siri 支持下载、避免新增 hub 时被移出家庭网络。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：27.2.1 / 27.3 · 相关方：Apple / HomeView / Siri&lt;/p&gt;&lt;p&gt;Apple has released HomeView software version 27.2.1, which resolves critical Siri-related bugs. Key fixes include restoring Siri functionality when paired with iOS 27.3 beta devices, ensuring Siri support downloads correctly during Shared Album setup, and preventing unexpected removal from home netw&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;同一版本号在另一条摘要里被写成「未公布细节」，这里却有三项可核对的修复，信息量取决于来源而非版本本身。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对变更门禁有直接用处：同一版本的多源摘要应分条存储并标注细节完整度，不能因一个来源说无细节就判定无改动。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;逐条核对 3 项修复在官方 release notes 中是否可查；若可查项少于 2 项，则判定细节来自二手转述，降级为线索。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:41 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/11/18/homeview-27-2-1-update-fixes-siri-bugs&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:ed5f858793a7ebb2</ns0:id>
-    <ns0:title>[Agent 与工程] Submission 19 of 18 runs: the benchmark where Vow and TypeScript tied</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef" />
-    <ns0:published>2026-11-18T20:12:51.927000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The agent submitted. The judge said no. Then the agent submitted again. That was the one failed Vow submission in my November 2026 hard… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 benchmark 复盘记录了 18 次运行里出现第 19 次提交：agent 被判定否决后又提交一次，Vow 与 TypeScript 最终打平。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：19 / 18 · 相关方：Vow / TypeScript&lt;/p&gt;&lt;p&gt;The agent submitted. The judge said no. Then the agent submitted again. That was the one failed Vow submission in my November 2026 hard… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;提交次数与运行次数对不上，说明判定器的拒绝与重跑口径比模型胜负更影响结果，平局结论因此带有前提。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 agent 部署的评估链是反面样本：应把提交次数、判定拒绝、重跑留痕分字段记录，否则打平结论无法复现。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;回放该 benchmark 的 18 次运行日志；若重跑后提交次数与运行次数仍不相等，则判定判定器状态未隔离，不接入自动评测。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:12 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef" rel="noopener noreferrer"&gt;https://dev.to/jakeburwick/submission-19-of-18-runs-the-benchmark-where-vow-and-typescript-tied-27ef&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:e645e5eedf596b39</ns0:id>
-    <ns0:title>[Agent 与工程] vLLM 0.34.0, Mistral Vibe Desktop, and early critiques of GPT-6.2 Astra</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1" />
-    <ns0:published>2026-11-18T19:53:51.259000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">TL;DR vLLM 0.34.0 changes default GPU memory configurations and block sizes to optimize high-load throughput, Mistral Vibe Desktop… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;vLLM 0.34.0 改动默认 GPU 内存配置与 block size 以优化高负载吞吐，这份周报同时提到 Mistral Vibe Desktop 与对新模型的早期批评。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.34.0 · 相关方：vLLM / Mistral Vibe Desktop&lt;/p&gt;&lt;p&gt;TL;DR vLLM 0.34.0 changes default GPU memory configurations and block sizes to optimize high-load throughput, Mistral Vibe Desktop… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;默认值的改动比新功能更影响现有部署：同一份代码换个版本就可能改变显存占用与吞吐，而用户未必主动改过配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM 自托管与 provider 队列是硬提醒：升级前先固定显存与 block size 做 A/B，别让默认值隐式改变资源基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一高负载用例在旧版与 0.34.0 各跑 3 次；若新版吞吐低于旧版达到 2 次，则判定新默认配置不适用，回退为显式配置。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T19:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1" rel="noopener noreferrer"&gt;https://dev.to/githubopensource/vllm-0340-mistral-vibe-desktop-and-early-critiques-of-gpt-62-astra-kh1&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

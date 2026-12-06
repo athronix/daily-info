@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-03T23:01:00.633682Z",
+  "generated_at": "2026-12-06T04:30:04.943964Z",
   "dates": [
+    {
+      "date": "2026-12-06",
+      "headline": "0.2a0 与 0.40.22 的版本号、166 Tokens/Second 的吞吐都能逐字回原文，25bp 与 100万美元却各自附条件",
+      "lead": "今天能逐字回原文的读数是 16-Tool MCP Server、0.2a0、0.40.22 与 22 到 166 Tokens/Second：工具数、版本号、吞吐单位都有边界。张力在两处：华泰证券的 25bp 至 4.00%—4.25% 是研报「预计」，克雷研究所的 100万美元奖金附「先验证正确性与归属权」；而 $199、4.5-inch 与 3.8 反倒能分项核对。数字越具体，越要先看清它是实测、规则还是预测。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 182,
+        "sources_total": 185,
+        "total_items": 1113,
+        "clusters": 1049,
+        "selected": 40,
+        "published_items": 7,
+        "seven_element_pass": 7,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 7,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 6
+      },
+      "section_count": 5,
+      "item_count": 7,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 6
+    },
     {
       "date": "2026-12-04",
       "headline": "17 个新 connector 与 0.39-second 延迟都能回原文，5,650 台引擎与 ~90% 降本却缺基线",
