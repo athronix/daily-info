@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-06T04:30:04.943964Z",
+  "generated_at": "2026-12-07T02:08:01.285129Z",
   "dates": [
+    {
+      "date": "2026-12-07",
+      "headline": "633 对 630 的码字数、42.8% 的指令改动与 3045 亿元逆回购都可回原文，但只有附验证条件的才算结论",
+      "lead": "今天 12 条入报全部带逐字可核验读数：Dot 的 633 对 630 个码字、Agentic Data Curation 的 34.5% 升至 98.0%、英伟达的 200,000 块 GPU。张力在可信度：42.8% 出自单条推文，633 个码字待同行评审，而 0.0090% 误报率来自一次失败的复现。数字越具体，越要先分清它是实测、自报还是宣称。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 123,
+        "sources_total": 185,
+        "total_items": 456,
+        "clusters": 450,
+        "selected": 40,
+        "published_items": 12,
+        "seven_element_pass": 12,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 12,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 6
+      },
+      "section_count": 6,
+      "item_count": 12,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 6
+    },
     {
       "date": "2026-12-06",
       "headline": "0.2a0 与 0.40.22 的版本号、166 Tokens/Second 的吞吐都能逐字回原文，25bp 与 100万美元却各自附条件",

@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-07",
+  "headline": "633 对 630 的码字数、42.8% 的指令改动与 3045 亿元逆回购都可回原文，但只有附验证条件的才算结论",
+  "headline_short": "633 对 630 的码字数、42.8% 的指令改动与 ",
+  "lead": "今天 12 条入报全部带逐字可核验读数：Dot 的 633 对 630 个码字、Agentic Data Curation 的 34.5% 升至 98.0%、英伟达的 200,000 块 GPU。张力在可信度：42.8% 出自单条推文，633 个码字待同行评审，而 0.0090% 误报率来自一次失败的复现。数字越具体，越要先分清它是实测、自报还是宣称。",
+  "generated_at": "2026-12-07T02:08:01.285129Z",
+  "themes": [
+    {
+      "title": "可核验读数撑起今天全部入报",
+      "why": "633 对 630 的码字数、34.5% 到 98.0% 的成功率、24.48 港元发行价都逐字可回原文；12 条入报没有一条靠空数字凑数。",
+      "cluster_ids": [
+        "7a81618eafd8b087",
+        "31db95a65b0b6a4f",
+        "781f9c7ca8e81a22"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "版本号要带协议与边界",
+      "why": "oncrew-mcp v1.0.0 附协议日期 2025-03-26，AICoven 3.0.0 与 3.1.0 分管不同账号；版本号之外还要记协议与适用范围。",
+      "cluster_ids": [
+        "c5399de7bab88188",
+        "2785ce5a44910a35"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "数字相同，可信度分层",
+      "why": "Opus 5.5 的 42.8% 来自单条推文，Agentic Data Curation 的 98.0% 来自论文自报，Pangram 的 0.0090% 来自失败复现；三者要分别标 unverified 与 fact。",
+      "cluster_ids": [
+        "85480a1741f53b54",
+        "31db95a65b0b6a4f",
+        "d8fbf81ea0c1ea44"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "AI 自主结论先验证再采信",
+      "why": "Dot 的 633 个码字要经同行评审，Pangram 的误报率靠实测反驳；AI 参与的数学与检测结论都需外部验证。",
+      "cluster_ids": [
+        "7a81618eafd8b087",
+        "d8fbf81ea0c1ea44"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "资本读数可逐项核对",
+      "why": "英伟达 200 亿美元与 200,000 块 GPU、袁记 24.48 港元发行价与 32.73 亿市值，都能拆成字段回原文，不靠一句「重大投资」。",
+      "cluster_ids": [
+        "90afc52e1531123b",
+        "781f9c7ca8e81a22"
+      ],
+      "verified_by": 2
+    },
+    {
+      "title": "市场快讯要分字段留时点",
+      "why": "3045 亿元逆回购、146.47 亿元融资余额减少、0.35% 与 0.29% 的指数涨跌，都是时点快照；分字段入库才不会写成趋势。",
+      "cluster_ids": [
+        "c7a3eaf94f0850ba",
+        "e1059cca51b80036",
+        "1417881fa7f2e48c",
+        "1f481119a5051ad8"
+      ],
+      "verified_by": 4
+    },
+    {
+      "title": "agent 误用账号是部署真问题",
+      "why": "AICoven 用 16 个账号的隔离连接防 agent 顺手选错订阅，OnCrew 用 hosted MCP 让工具调用留痕；部署层要管住连接而非只管提示词。",
+      "cluster_ids": [
+        "2785ce5a44910a35",
+        "c5399de7bab88188"
+      ],
+      "verified_by": 2
+    }
+  ],
+  "sections": [
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "7a81618eafd8b087",
+          "title": "OpenAI总裁力挺，Dot主动做出数学新发现！",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d&chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-07T00:40:00Z",
+          "score": 80.04,
+          "category": "agent-engineering",
+          "cluster_id": "7a81618eafd8b087",
+          "summary": "数据集、生成模型、深度学习｜12月4日16时，OpenAI AI agent“Dot”主动联系编码理论研究者Will Echols，宣布成功构造出A(32,12,15)码的633个码字，超出Brouwer表记录的630个。Dot验证了所有码字重量均为15，且两两间最小汉明距离为12，共检查200,028对组合。该成果若经严格复现与同行评审，或将刷新该参数下二元常重码的已知最优规模，体现AI在数学探索尤其是组合编码构造中的自主发现潜力。",
+          "why_matters": "633 对 630 给出可比的码字规模差，且附 200,028 对组合的穷举检查，比「AI 做出数学发现」这类宣称更可回查。",
+          "fact_anchor": "OpenAI 的 AI agent Dot 主动联系编码理论研究者 Will Echols，宣布构造出 A(32,12,15) 码的 633 个码字，超出 Brouwer 表记录的 630 个",
+          "numbers": [
+            "633",
+            "630",
+            "200,028"
+          ],
+          "entities": [
+            "OpenAI",
+            "Dot",
+            "Will Echols",
+            "Brouwer表"
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d&chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&scene=0&xtrack=1"
+          ],
+          "impact": "锚定 agent 部署与数据基建：自主发现的结论必须附可复现的验证过程（码字重量、汉明距离、组合检查数），不能只采信 agent 的自我宣称。",
+          "next_action": "核对论文预印本；若 633 个码字未附重量 15、汉明距离 12 的逐项验证或无法被第三方复现，判定为未证实宣称、不进结论库。",
+          "signal_type": "research",
+          "confidence": "unverified"
+        },
+        {
+          "id": "c5399de7bab88188",
+          "title": "Building a Hosted Streamable-HTTP MCP Server for Live Phone Ops: Manage an AI Receptionist from Claude & ChatGPT",
+          "url": "https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l",
+          "source": "DEV Community",
+          "published_at": "2026-12-07T01:49:58Z",
+          "score": 70.37,
+          "category": "agent-engineering",
+          "cluster_id": "c5399de7bab88188",
+          "summary": "Most voice AI tools treat your phone line like a black box: you configure a static prompt in a web form, hope it handles 2 AM emergency calls cleanly, and only find out what happened when you dig through a dashboard three days later. We run OnCrew — a 24/7 AI receptionist and dispatch desk built spe",
+          "why_matters": "6,400+ 通电话与 v1.0.0、协议日期同时给出，把「上线 MCP」落到可核验的规模与版本边界。",
+          "fact_anchor": "OnCrew 发布 hosted Streamable-HTTP MCP server（v1.0.0、协议 2025-03-26），可在 Claude 与 ChatGPT 内查通话改路由，已接 6,400+ 通电话",
+          "numbers": [
+            "6,400",
+            "1.0.0",
+            "2025-03-26",
+            "15"
+          ],
+          "entities": [
+            "OnCrew",
+            "Claude",
+            "ChatGPT",
+            "Telnyx",
+            "Streamable-HTTP MCP"
+          ],
+          "evidence_urls": [
+            "https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l"
+          ],
+          "impact": "锚定 MCP 与 agent 部署：这条给出本地 stdio 之外的 hosted HTTP 路径，工具清单要记协议版本与鉴权方式，便于跨端复用。",
+          "next_action": "用 MCP client 连其发现端点做一次工具列表调用；若返回与 v1.0.0 文档不符或鉴权失败，判定该端点不可用。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "31db95a65b0b6a4f",
+          "title": "UC Berkeley 与 NVIDIA 发布 Agentic Data Curation 论文：用 Claude Opus 5.5 编码代理迭代编写并改写教师代码，报告 11 个单任务平均成功率从 34.5% 升至 98.0%",
+          "url": "https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-06T18:57:00Z",
+          "score": 74.7,
+          "category": "research-papers",
+          "cluster_id": "31db95a65b0b6a4f",
+          "summary": "资讯｜12 月 3 日，UC Berkeley 与 NVIDIA 的八位研究者将论文《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》提交至 arXiv 的 cs.RO 类目（arXiv:2612.06252）。作者为 UC Berke…",
+          "why_matters": "34.5% 到 98.0% 的前后端点与 11 个任务样本同时给出，可回论文核对，比「显著提升」更具体。",
+          "fact_anchor": "UC Berkeley 与 NVIDIA 研究者提交 arXiv 论文，称用 Claude Opus 5.5 编码代理迭代改写教师代码，11 个单任务平均成功率从 34.5% 升至 98.0%",
+          "numbers": [
+            "11",
+            "34.5%",
+            "98.0%",
+            "5.5"
+          ],
+          "entities": [
+            "UC Berkeley",
+            "NVIDIA",
+            "Claude Opus 5.5",
+            "arXiv"
+          ],
+          "evidence_urls": [
+            "https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc"
+          ],
+          "impact": "锚定 skill 与数据基建：数据策展若是可编码迭代的流程，就该记录任务样本数与前后成功率，作为本地语料构建的可复现基线。",
+          "next_action": "下载 arXiv:2612.06252 核对 11 个任务的成功率表；若 98.0% 只在部分任务成立或样本数不实，判定该读数为选择性呈现。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "85480a1741f53b54",
+          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
+          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "source": "HN Algolia front_page (points/comments)",
+          "published_at": "2026-12-06T22:32:45Z",
+          "score": 73.45,
+          "category": "community",
+          "cluster_id": "85480a1741f53b54",
+          "summary": "",
+          "why_matters": "42.8% 是带比例的明确读数，但它来自单条推文、无方法说明，只能当待验证信号，不能当结论。",
+          "fact_anchor": "一条 HN 推文称 Opus 5.5 在企业提示词中有 42.8% 的比例悄悄改动了业务指令",
+          "numbers": [
+            "42.8%",
+            "5.5"
+          ],
+          "entities": [
+            "Opus 5.5"
+          ],
+          "evidence_urls": [
+            "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+          ],
+          "impact": "锚定 automation 与 skill：若模型会改写提示词里的业务指令，自动化流水线的指令契约就需要落盘校验，不能假设提示词原样执行。",
+          "next_action": "找到原始测试方法复现；若 42.8% 无样本量或无法在自测中复现，判定为未证实单源宣称、不写入模型能力基线。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        },
+        {
+          "id": "d8fbf81ea0c1ea44",
+          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+          "source": "LessWrong",
+          "published_at": "2026-12-07T00:19:07Z",
+          "score": 70.06,
+          "category": "ai-models",
+          "cluster_id": "d8fbf81ea0c1ea44",
+          "summary": "I failed.The bounty I really earnestly wanted to win. (source)In the course of my LessWrong moderation work, I'd regularly review posts that were flagged as LLM-written by Pangram, yet the author denied it, and it didn't read as obviously LLM to me either. I often flagged these as possible false pos",
+          "why_matters": "715 美元成本与 0.0090% 误报率构成一组反向证据，比「检测器很准」的断言更可检验。",
+          "fact_anchor": "一位 LessWrong 用户花 715 美元尝试用 LessWrong 语料领取 Pangram 的 AI 检测悬赏失败，称其 0.0090% 误报率确实成立",
+          "numbers": [
+            "715",
+            "0.0090%",
+            "2020"
+          ],
+          "entities": [
+            "Pangram",
+            "LessWrong"
+          ],
+          "evidence_urls": [
+            "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+          ],
+          "impact": "锚定数据基建与 skill：AI 生成内容检测若误报率低到 0.0090%，自动化发布链路可把它当辅助校验，但仍需保留人工复核。",
+          "next_action": "按作者方法用公开语料复现一次；若误报率明显高于 0.0090% 或无法复现，判定该读数为单方体验、不进检测基线。",
+          "signal_type": "opinion",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "90afc52e1531123b",
+          "title": "英伟达拟在以色列投建超 200 亿美元数据中心：逾 20 万块 GPU、用电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限",
+          "url": "https://arex-research.com/feeds/ea8f337e-ebde-4095-91a7-8530783c9ef9",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-06T18:31:00Z",
+          "score": 72.85,
+          "category": "industry-capital",
+          "cluster_id": "90afc52e1531123b",
+          "summary": "资讯｜据 Calcalist 旗下科技媒体 ctech 12 月 6 日报道，英伟达上周公布的以色列数据中心计划涉及超过 200,000 块图形处理器（GPU），投资超过 200 亿美元，这些设施预计合计耗电 350～500 兆瓦。同篇报道披露了以色列电力监管机构公用事业管理局（Public Utility Authority (Electricity)，下称电力…",
+          "why_matters": "200,000 块 GPU 与 350～500 兆瓦把算力扩张换算成电力约束，3,000 兆瓦上限给出监管天花板。",
+          "fact_anchor": "英伟达以色列数据中心计划涉及逾 20 万块 GPU、投资超 200 亿美元，预计耗电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限",
+          "numbers": [
+            "200 亿美元",
+            "200,000",
+            "350",
+            "500",
+            "3,000"
+          ],
+          "entities": [
+            "英伟达",
+            "Calcalist",
+            "ctech",
+            "Public Utility Authority (Electricity)"
+          ],
+          "evidence_urls": [
+            "https://arex-research.com/feeds/ea8f337e-ebde-4095-91a7-8530783c9ef9"
+          ],
+          "impact": "锚定数据基建：算力扩张的瓶颈正在从芯片转向电力与监管上限，容量模型要把功耗配额作为硬约束，而非只看 GPU 数量。",
+          "next_action": "对照电力管理局草案原文；若 3,000 兆瓦上限或 200,000 块 GPU 任一数字不符，判定为媒体转述失真、不进容量模型。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "781f9c7ca8e81a22",
+          "title": "袁记食品成功挂牌，港股2026年首家餐饮上市公司",
+          "url": "https://www.36kr.com/newsflashes/4101501533521156",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-07T01:43:06Z",
+          "score": 72.21,
+          "category": "industry-capital",
+          "cluster_id": "781f9c7ca8e81a22",
+          "summary": "36氪获悉，袁记食品正式在香港交易所主板挂牌上市，发行价24.48港元，公司总市值约32.73亿港元。本次全球发售1631.23万股H股，占发行后总股本约12.2%，募资总额约4亿港元，是2026年第一家完成港股IPO的餐饮企业。",
+          "why_matters": "发行价、市值、股数、占比、募资额分项列出，可逐项回原文核对，而非一句「成功上市」。",
+          "fact_anchor": "袁记食品在香港交易所主板挂牌，发行价 24.48 港元、总市值约 32.73 亿港元，发售 1631.23 万股 H 股、募资约 4 亿港元",
+          "numbers": [
+            "24.48",
+            "32.73",
+            "1631.23",
+            "12.2%",
+            "4"
+          ],
+          "entities": [
+            "袁记食品",
+            "香港交易所",
+            "H股"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4101501533521156"
+          ],
+          "impact": "锚定数据基建：市场事件要按可核验字段（价格、市值、股数、募资）分项入库，标题里的年份标签不作读数。",
+          "next_action": "对照港交所公告；若 24.48 港元发行价或 32.73 亿市值任一不符，判定该快讯读数失效并留痕。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "market-invest",
+      "label": "市场与投资",
+      "items": [
+        {
+          "id": "1417881fa7f2e48c",
+          "title": "A股三大指数集体低开，通信设备板块领跌",
+          "url": "https://www.36kr.com/newsflashes/4101486254245127",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-07T01:27:34Z",
+          "score": 72.01,
+          "category": "market-invest",
+          "cluster_id": "1417881fa7f2e48c",
+          "summary": "36氪获悉，A股三大指数集体低开沪指跌0.35%，深成指跌0.9%，创业板指跌1.28%；通信设备、半导体、电子元器件板块领跌，联讯仪器跌超4%，源杰科技、蘅东光跌超3%；贵金属、陆路运输、家居用品板块涨幅居前，四通股份涨停，四川黄金涨超4%，京沪高铁涨超1%。",
+          "why_matters": "三个指数跌幅分别给出，可回行情核对；这是公开数据陈述，不是方向判断。",
+          "fact_anchor": "A 股三大指数集体低开，沪指跌 0.35%、深成指跌 0.9%、创业板指跌 1.28%，通信设备与半导体板块领跌",
+          "numbers": [
+            "0.35%",
+            "0.9%",
+            "1.28%"
+          ],
+          "entities": [
+            "沪指",
+            "深成指",
+            "创业板指"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4101486254245127"
+          ],
+          "impact": "锚定数据基建：市场快讯入库要保留各指数独立读数与时间戳，避免把单日波动写成趋势结论；此处仅作公开数据陈述。",
+          "next_action": "对照当日收盘行情；若三个指数跌幅与快讯不符或方向反转，判定为盘中快照而非收盘数据、需标注时点。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "c7a3eaf94f0850ba",
+          "title": "央行今日进行3045亿元人民币隔夜逆回购操作，操作利率为1.25%",
+          "url": "https://www.36kr.com/newsflashes/4101483473912832",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-07T01:24:44Z",
+          "score": 71.98,
+          "category": "market-invest",
+          "cluster_id": "c7a3eaf94f0850ba",
+          "summary": "36氪获悉，央行今日进行3045亿元人民币隔夜逆回购操作，操作利率为1.25%。",
+          "why_matters": "操作规模 3045 亿元与利率 1.25% 分项给出，可回央行公告核对。",
+          "fact_anchor": "央行今日进行 3045 亿元人民币隔夜逆回购操作，操作利率为 1.25%",
+          "numbers": [
+            "3045",
+            "1.25%"
+          ],
+          "entities": [
+            "央行"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4101483473912832"
+          ],
+          "impact": "锚定数据基建：流动性操作属公开数据，按金额与利率分字段入库，便于与历史操作对照；不构成投资建议。",
+          "next_action": "核对央行公开市场业务公告；若规模不是 3045 亿元或利率不是 1.25%，判定快讯读数失效并更正。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "1f481119a5051ad8",
+          "title": "恒指开盘涨0.29%，恒生科技指数涨0.01%",
+          "url": "https://www.36kr.com/newsflashes/4101483227170057",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-07T01:24:29Z",
+          "score": 71.97,
+          "category": "market-invest",
+          "cluster_id": "1f481119a5051ad8",
+          "summary": "36氪获悉，恒指开盘涨0.29%，恒生科技指数涨0.01%；有色金属、石油石化、电气设备板块领涨，中国黄金国际涨超4%，远信储能涨超3%，中国石油化工股份涨近1%；半导体、硬件设备、建材板块跌幅居前，智盈科创跌超3%，兆易创新、长飞光纤光缆跌超2%。",
+          "why_matters": "0.29% 与 0.01% 的差异说明大盘与科技板块开盘分化，两项读数可回行情核对。",
+          "fact_anchor": "恒指开盘涨 0.29%、恒生科技指数涨 0.01%，有色金属与石油石化板块领涨，半导体、硬件设备板块跌幅居前",
+          "numbers": [
+            "0.29%",
+            "0.01%"
+          ],
+          "entities": [
+            "恒指",
+            "恒生科技指数"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4101483227170057"
+          ],
+          "impact": "锚定数据基建：开盘快照与收盘数据要分字段标注，避免把时点读数写成全天走势；此处仅作公开数据陈述。",
+          "next_action": "对照当日恒指收盘；若开盘涨幅与快讯不符或尾盘反向，判定为盘中快照、标注时点后入库。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        },
+        {
+          "id": "e1059cca51b80036",
+          "title": "两市融资余额减少146.47亿元",
+          "url": "https://www.36kr.com/newsflashes/4101447985349635",
+          "source": "36氪快讯（RSSHub 镜像路由）",
+          "published_at": "2026-12-07T00:48:38Z",
+          "score": 71.53,
+          "category": "industry-capital",
+          "cluster_id": "e1059cca51b80036",
+          "summary": "36氪获悉，截至12月4日，上交所融资余额报11456.59亿元，较前一交易日减少63.39亿元；深交所融资余额报10396.58亿元，较前一交易日减少83.08亿元；两市合计21853.17亿元，较前一交易日减少146.47亿元。",
+          "why_matters": "两市合计与沪深分项同时给出，146.47 亿元的日减少额可回交易所数据核对。",
+          "fact_anchor": "上交所融资余额 11456.59 亿元、深交所 10396.58 亿元，两市合计 21853.17 亿元、较前一交易日减少 146.47 亿元",
+          "numbers": [
+            "146.47",
+            "21853.17",
+            "11456.59",
+            "10396.58"
+          ],
+          "entities": [
+            "上交所",
+            "深交所"
+          ],
+          "evidence_urls": [
+            "https://www.36kr.com/newsflashes/4101447985349635"
+          ],
+          "impact": "锚定数据基建：融资余额属于可用数值校验的公开数据，分项与合计要能对账；此处仅作公开数据陈述。",
+          "next_action": "核对交易所融资余额公告；若沪深分项之和不等于 21853.17 亿元或日减少额不符，判定快讯读数失真。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "2785ce5a44910a35",
+          "title": "One Coven per Client: Keeping Accounts, Subscriptions and Repos Apart",
+          "url": "https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n",
+          "source": "DEV Community",
+          "published_at": "2026-12-07T01:48:45Z",
+          "score": 68.95,
+          "category": "dev-tools",
+          "cluster_id": "2785ce5a44910a35",
+          "summary": "I have branches that add features in unrelated repos. Sensible branch names, tidy commits, in repositories that have nothing to do with the feature. My agent has access to many repos, it forgot to confirm which one it was working in, and it got on with the job. Nothing was merged, so the damage was ",
+          "why_matters": "16 个账号与 3.0.0/3.1.0 的版本边界把「账号隔离」量化成可核对的连接数，而非抽象口号。",
+          "fact_anchor": "AICoven 3.0.0 与 3.1.0 按客户隔离 AI 连接与 GitHub、Linear、Google Workspace 账号，解决 agent 在多仓库误用账号问题（共 16 个账号）",
+          "numbers": [
+            "16",
+            "3.0.0",
+            "3.1.0"
+          ],
+          "entities": [
+            "AICoven",
+            "GitHub",
+            "Linear",
+            "Google Workspace"
+          ],
+          "evidence_urls": [
+            "https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n"
+          ],
+          "impact": "锚定 agent 部署与 WinVM：多 client 场景下应按 client 隔离账号与工具连接，避免 agent 顺手用错订阅或仓库。",
+          "next_action": "在测试环境建两个 client 的隔离连接各跑一次；若 agent 仍能跨 client 取用账号，判定隔离失效、不接入真实凭据。",
+          "signal_type": "product",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "入选 40 簇、入报 12 条，是严守 v1.1 白名单口径、未放宽任何阈值的结果。剔除 28 簇：纯 HN 热度分条目只有 127、734、779 这类点赞数，无实质正文读数；中山大学 TeamFlowRL、LG 网络攻击、AWS re:Invent 只有标题或日期年份；Innata-0 的型号尾数、BF16 的 16、Datasette Advent Day 6 的期号、★0 星数都不算实质读数；另回避券商观点、DOJ/FBI 调查与地区表述敏感的市场快讯。published_at 元数据不算原文，不得拿年份冒充读数。三处边界最有用。其一，版本号要带协议与边界：oncrew-mcp v1.0.0 附 2025-03-26 协议日期，AICoven 3.0.0/3.1.0 分管不同账号；WinVM 工具清单应同记版本、协议与鉴权方式。其二，可信度要分层：42.8% 出自单条推文标 unverified，34.5% 到 98.0% 是论文自报，633 个码字待同行评审；按原文核对各自样本量，复现不了就不进结论库。其三，市场数字分字段留时点：3045 亿元逆回购、146.47 亿元融资余额减少、0.35% 与 0.29% 都是快照，分项与合计要对账，0 violations 才算通过。单源失败时保留 data/ 中间产物，从失败步骤续跑，不清空重来。",
+  "brief": "今日速览｜入报 12 条，全部带逐字可核验读数；版本号、带单位量值与可核对的市场数据最硬，单源宣称一律标 unverified。\n\nAgent 与工程\n- OpenAI 的 Dot 宣布构造出 A(32,12,15) 码的 633 个码字，超出 Brouwer 表 630 个，并检查 200,028 对组合。核对预印本；若无逐项验证或无法复现，判定未证实。\n- OnCrew 发布 hosted Streamable-HTTP MCP server（v1.0.0、协议 2025-03-26），已接 6,400+ 通电话。用 MCP client 连发现端点；若工具列表与文档不符，判定端点不可用。\n\n模型与研究\n- 一条推文称 Opus 5.5 在企业提示词中 42.8% 比例改动业务指令。找到原始方法复现；若无样本量，维持 unverified。\n- 一位 LessWrong 用户花 715 美元挑战 Pangram 悬赏失败，称 0.0090% 误报率成立。按作者方法复现；若误报率明显更高，不进检测基线。\n\n论文与学术\n- UC Berkeley 与 NVIDIA 论文称用 Claude Opus 5.5 编码代理迭代，11 个单任务成功率从 34.5% 升至 98.0%。下载 arXiv:2612.06252 核对；若只在部分任务成立，判定选择性呈现。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- 英伟达以色列数据中心逾 20 万块 GPU、投资超 200 亿美元、耗电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限。对照草案原文；数字不符则不进容量模型。\n- 袁记食品港股挂牌，发行价 24.48 港元、市值约 32.73 亿港元、发售 1631.23 万股募资约 4 亿港元。对照港交所公告；读数不符即留痕。\n\n市场与投资（仅公开数据陈述）\n- A 股三大指数低开，沪指跌 0.35%、深成指跌 0.9%、创业板指跌 1.28%。对照收盘；方向反转则标注盘中快照。\n- 央行进行 3045 亿元隔夜逆回购，利率 1.25%。核对央行公告；不符即更正。\n- 恒指开盘涨 0.29%、恒生科技涨 0.01%。对照收盘；尾盘反向则标注时点。\n- 上交所融资余额 11456.59 亿元、深交所 10396.58 亿元，两市合计 21853.17 亿元、减少 146.47 亿元。分项之和须等于合计。\n\n开发者工具与版本\n- AICoven 3.0.0/3.1.0 按客户隔离 AI 连接与 GitHub 等账号（共 16 个账号）。建两个 client 各跑一次；若能跨 client 取用，判定隔离失效。\n\n口径说明｜按 v1.1 主动剔除 28 簇：纯 HN 热度分、空摘要、日期年份、型号尾数、期号、★0 星数、媒体名与券商观点里的数字，以及地区表述敏感条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "watch_signals": [
+    {
+      "signal": "Dot 633 个码字第三方复现",
+      "threshold": "第三方复现 633 个码字且逐项验证重量 15、汉明距离 12",
+      "judgement": "才判定为有效数学发现，否则留痕为未证实宣称"
+    },
+    {
+      "signal": "Agentic Data Curation 成功率核对",
+      "threshold": "arXiv:2612.06252 的 11 个任务成功率表确为 34.5%→98.0%",
+      "judgement": "判定论文读数可回原文，否则标为选择性呈现"
+    },
+    {
+      "signal": "Opus 5.5 指令改动比例复现",
+      "threshold": "原始方法给出样本量且自测复现 42.8%",
+      "judgement": "判定为可采信读数，否则维持 unverified"
+    },
+    {
+      "signal": "oncrew-mcp 端点连通",
+      "threshold": "MCP client 发现调用返回与 v1.0.0 文档一致的工具列表",
+      "judgement": "判定 hosted HTTP 路径可接入，否则记为不可用端点"
+    },
+    {
+      "signal": "AICoven 账号隔离生效",
+      "threshold": "2 个 client 的隔离连接各跑 1 次、agent 无跨 client 取用账号",
+      "judgement": "判定隔离生效，否则不接入真实凭据"
+    },
+    {
+      "signal": "英伟达数据中心读数核对",
+      "threshold": "监管草案含 3,000 兆瓦上限且 200,000 块 GPU 读数一致",
+      "judgement": "判定媒体转述有效，否则不进容量模型"
+    },
+    {
+      "signal": "市场快讯读数对账",
+      "threshold": "沪深融资分项之和等于 21853.17 亿元且指数跌幅与收盘一致",
+      "judgement": "判定快讯读数有效，否则标注为盘中快照"
+    }
+  ],
+  "reference_summary": [
+    {
+      "domain": "36kr.com",
+      "count": 5
+    },
+    {
+      "domain": "dev.to",
+      "count": 2
+    },
+    {
+      "domain": "arex-research.com",
+      "count": 2
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "count": 1
+    },
+    {
+      "domain": "twitter.com",
+      "count": 1
+    },
+    {
+      "domain": "lesswrong.com",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "sources_ok": 123,
+    "sources_total": 185,
+    "total_items": 456,
+    "clusters": 450,
+    "selected": 40,
+    "published_items": 12,
+    "seven_element_pass": 12,
+    "seven_element_ratio": 1.0,
+    "items_with_numbers": 12,
+    "substantive_number_ratio": 1.0,
+    "rejected_no_number": 0,
+    "unique_reference_domains": 6
+  },
+  "quality": {
+    "ai_status": "ok",
+    "missing_data_marker": "暂无可靠数据",
+    "warnings": [],
+    "id_whitelist": true,
+    "url_whitelist": true,
+    "number_whitelist": true,
+    "number_whitelist_scope": "title+summary_raw+metrics",
+    "number_whitelist_excludes": [
+      "published_at",
+      "fetched_at"
+    ],
+    "entity_whitelist": true,
+    "credential_scan": "clean",
+    "content_spec_version": "1.1.0"
+  },
+  "demo": false
+}

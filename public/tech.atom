@@ -5,10 +5,60 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-06T04:30:04.943964Z</ns0:updated>
+  <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-07:2785ce5a44910a35</ns0:id>
+    <ns0:title>[开发者工具与版本] One Coven per Client: Keeping Accounts, Subscriptions and Repos Apart</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n" />
+    <ns0:published>2026-12-07T01:48:45Z</ns0:published>
+    <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">I have branches that add features in unrelated repos. Sensible branch names, tidy commits, in repositories that have nothing to do with the feature. My agent has access to many repos, it forgot to confirm which one it was working in, and it got on with the job. Nothing was merged, so the damage was </ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AICoven 3.0.0 与 3.1.0 按客户隔离 AI 连接与 GitHub、Linear、Google Workspace 账号，解决 agent 在多仓库误用账号问题（共 16 个账号）&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：16 / 3.0.0 / 3.1.0 · 相关方：AICoven / GitHub / Linear / Google Workspace&lt;/p&gt;&lt;p&gt;I have branches that add features in unrelated repos. Sensible branch names, tidy commits, in repositories that have nothing to do with the feature. My agent has access to many repos, it forgot to confirm which one it was working in, and it got on with the job. Nothing was merged, so the damage was &lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;16 个账号与 3.0.0/3.1.0 的版本边界把「账号隔离」量化成可核对的连接数，而非抽象口号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM：多 client 场景下应按 client 隔离账号与工具连接，避免 agent 顺手用错订阅或仓库。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在测试环境建两个 client 的隔离连接各跑一次；若 agent 仍能跨 client 取用账号，判定隔离失效、不接入真实凭据。&lt;/p&gt;&lt;p&gt;来源：DEV Community · 发布于 2026-12-07T01:48 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n" rel="noopener noreferrer"&gt;https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-07:d8fbf81ea0c1ea44</ns0:id>
+    <ns0:title>[模型与研究] I spent $715 trying to claim the Pangram bounty using the LessWrong corpus</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the" />
+    <ns0:published>2026-12-07T00:19:07Z</ns0:published>
+    <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">I failed.The bounty I really earnestly wanted to win. (source)In the course of my LessWrong moderation work, I'd regularly review posts that were flagged as LLM-written by Pangram, yet the author denied it, and it didn't read as obviously LLM to me either. I often flagged these as possible false pos</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一位 LessWrong 用户花 715 美元尝试用 LessWrong 语料领取 Pangram 的 AI 检测悬赏失败，称其 0.0090% 误报率确实成立&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：715 / 0.0090% / 2020 · 相关方：Pangram / LessWrong&lt;/p&gt;&lt;p&gt;I failed.The bounty I really earnestly wanted to win. (source)In the course of my LessWrong moderation work, I&amp;#x27;d regularly review posts that were flagged as LLM-written by Pangram, yet the author denied it, and it didn&amp;#x27;t read as obviously LLM to me either. I often flagged these as possible false pos&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;715 美元成本与 0.0090% 误报率构成一组反向证据，比「检测器很准」的断言更可检验。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建与 skill：AI 生成内容检测若误报率低到 0.0090%，自动化发布链路可把它当辅助校验，但仍需保留人工复核。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按作者方法用公开语料复现一次；若误报率明显高于 0.0090% 或无法复现，判定该读数为单方体验、不进检测基线。&lt;/p&gt;&lt;p&gt;来源：LessWrong · 发布于 2026-12-07T00:19 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the" rel="noopener noreferrer"&gt;https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-07:31db95a65b0b6a4f</ns0:id>
+    <ns0:title>[论文与学术] UC Berkeley 与 NVIDIA 发布 Agentic Data Curation 论文：用 Claude Opus 5.5 编码代理迭代编写并改写教师代码，报告 11 个单任务平均成功率从 34.5% 升至 98.0%</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc" />
+    <ns0:published>2026-12-06T18:57:00Z</ns0:published>
+    <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+    <ns0:category term="research-papers" label="论文与学术" />
+    <ns0:summary type="text">资讯｜12 月 3 日，UC Berkeley 与 NVIDIA 的八位研究者将论文《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》提交至 arXiv 的 cs.RO 类目（arXiv:2612.06252）。作者为 UC Berke…</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;UC Berkeley 与 NVIDIA 研究者提交 arXiv 论文，称用 Claude Opus 5.5 编码代理迭代改写教师代码，11 个单任务平均成功率从 34.5% 升至 98.0%&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：11 / 34.5% / 98.0% / 5.5 · 相关方：UC Berkeley / NVIDIA / Claude Opus 5.5 / arXiv&lt;/p&gt;&lt;p&gt;资讯｜12 月 3 日，UC Berkeley 与 NVIDIA 的八位研究者将论文《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》提交至 arXiv 的 cs.RO 类目（arXiv:2612.06252）。作者为 UC Berke…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;34.5% 到 98.0% 的前后端点与 11 个任务样本同时给出，可回论文核对，比「显著提升」更具体。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与数据基建：数据策展若是可编码迭代的流程，就该记录任务样本数与前后成功率，作为本地语料构建的可复现基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;下载 arXiv:2612.06252 核对 11 个任务的成功率表；若 98.0% 只在部分任务成立或样本数不实，判定该读数为选择性呈现。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-06T18:57 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-07:c5399de7bab88188</ns0:id>
+    <ns0:title>[Agent 与工程] Building a Hosted Streamable-HTTP MCP Server for Live Phone Ops: Manage an AI Receptionist from Claude &amp; ChatGPT</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l" />
+    <ns0:published>2026-12-07T01:49:58Z</ns0:published>
+    <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Most voice AI tools treat your phone line like a black box: you configure a static prompt in a web form, hope it handles 2 AM emergency calls cleanly, and only find out what happened when you dig through a dashboard three days later. We run OnCrew — a 24/7 AI receptionist and dispatch desk built spe</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;OnCrew 发布 hosted Streamable-HTTP MCP server（v1.0.0、协议 2025-03-26），可在 Claude 与 ChatGPT 内查通话改路由，已接 6,400+ 通电话&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：6,400 / 1.0.0 / 2025-03-26 / 15 · 相关方：OnCrew / Claude / ChatGPT / Telnyx / Streamable-HTTP MCP&lt;/p&gt;&lt;p&gt;Most voice AI tools treat your phone line like a black box: you configure a static prompt in a web form, hope it handles 2 AM emergency calls cleanly, and only find out what happened when you dig through a dashboard three days later. We run OnCrew — a 24/7 AI receptionist and dispatch desk built spe&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;6,400+ 通电话与 v1.0.0、协议日期同时给出，把「上线 MCP」落到可核验的规模与版本边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 agent 部署：这条给出本地 stdio 之外的 hosted HTTP 路径，工具清单要记协议版本与鉴权方式，便于跨端复用。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;用 MCP client 连其发现端点做一次工具列表调用；若返回与 v1.0.0 文档不符或鉴权失败，判定该端点不可用。&lt;/p&gt;&lt;p&gt;来源：DEV Community · 发布于 2026-12-07T01:49 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l" rel="noopener noreferrer"&gt;https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-07:7a81618eafd8b087</ns0:id>
+    <ns0:title>[Agent 与工程] OpenAI总裁力挺，Dot主动做出数学新发现！</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;mid=2652747091&amp;idx=2&amp;sn=85244804656ad9d4633259d14d5caa9d&amp;chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-12-07T00:40:00Z</ns0:published>
+    <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">数据集、生成模型、深度学习｜12月4日16时，OpenAI AI agent“Dot”主动联系编码理论研究者Will Echols，宣布成功构造出A(32,12,15)码的633个码字，超出Brouwer表记录的630个。Dot验证了所有码字重量均为15，且两两间最小汉明距离为12，共检查200,028对组合。该成果若经严格复现与同行评审，或将刷新该参数下二元常重码的已知最优规模，体现AI在数学探索尤其是组合编码构造中的自主发现潜力。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;OpenAI 的 AI agent Dot 主动联系编码理论研究者 Will Echols，宣布构造出 A(32,12,15) 码的 633 个码字，超出 Brouwer 表记录的 630 个&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：633 / 630 / 200,028 · 相关方：OpenAI / Dot / Will Echols / Brouwer表&lt;/p&gt;&lt;p&gt;数据集、生成模型、深度学习｜12月4日16时，OpenAI AI agent“Dot”主动联系编码理论研究者Will Echols，宣布成功构造出A(32,12,15)码的633个码字，超出Brouwer表记录的630个。Dot验证了所有码字重量均为15，且两两间最小汉明距离为12，共检查200,028对组合。该成果若经严格复现与同行评审，或将刷新该参数下二元常重码的已知最优规模，体现AI在数学探索尤其是组合编码构造中的自主发现潜力。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;633 对 630 给出可比的码字规模差，且附 200,028 对组合的穷举检查，比「AI 做出数学发现」这类宣称更可回查。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与数据基建：自主发现的结论必须附可复现的验证过程（码字重量、汉明距离、组合检查数），不能只采信 agent 的自我宣称。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对论文预印本；若 633 个码字未附重量 15、汉明距离 12 的逐项验证或无法被第三方复现，判定为未证实宣称、不进结论库。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-07T00:40 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;amp;mid=2652747091&amp;amp;idx=2&amp;amp;sn=85244804656ad9d4633259d14d5caa9d&amp;amp;chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;amp;mid=2652747091&amp;amp;idx=2&amp;amp;sn=85244804656ad9d4633259d14d5caa9d&amp;amp;chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-06:77f6fbbca2f24c4c</ns0:id>
     <ns0:title>[开发者工具与版本] v0.40.22</ns0:title>
@@ -958,55 +1008,5 @@
     <ns0:category term="dev-tools" label="开发者工具与版本" />
     <ns0:summary type="text">Meta hasn't denied the reporting from The Information, saying only that it will "have more to share soon" about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;TechCrunch 报道 Meta 新款 AI 可穿戴设备 Muse Charm 定价可能为 $300，Meta 只回应「很快会公布更多」未否认该数字。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$300 · 相关方：Meta / Muse Charm / The Information&lt;/p&gt;&lt;p&gt;Meta hasn&amp;#x27;t denied the reporting from The Information, saying only that it will &amp;quot;have more to share soon&amp;quot; about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$300 是媒体援引的预估价且用了 may，Meta 未确认；把它写成正式定价会变成未证实断言。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 automation 的事实层是反面样本：未确认读数必须带来源等级，标 unverified 后才进候选。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方产品页是否给出价格；若 30 天内仍无官方数字，则判定 $300 仅为媒体预估，不写入规格基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:58 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:4ba1303d2ee21d77</ns0:id>
-    <ns0:title>[开发者工具与版本] PostgreSQL 19 Released</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Nov/19/postgresql-19" />
-    <ns0:published>2026-11-19T20:43:57Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year's release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Simon Willison 记录 PostgreSQL 19 因 AI 报告的漏洞潮比往年晚两个月发布，新增 WAIT FOR LSN 让 standby 查询读到主库刚写入的数据。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：19 / 0.1 · 相关方：PostgreSQL / WAIT FOR LSN / WAL / standby&lt;/p&gt;&lt;p&gt;PostgreSQL 19 Released Most years PostgreSQL ships a new release in September, but this year&amp;#x27;s release came two months later thanks mainly to the flurry of issues that the PostgreSQL team needed to address as part of the ongoing AI-reported vulnerability apocalypse. This release was definitely worth&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;延迟两个月的原因是漏洞修复量而非功能排期；新命令把一致性从应用层下推到数据库，改的是调用契约。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 WinVM 自托管与数据基建直接相关：standby 读路径可省掉应用层等回放逻辑，但要先确认 0.1s 超时与驱动兼容性。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一读写用例在 standby 连跑 3 次；若读到旧值次数大于 0，则判定 read-your-writes 未生效，回退主库读。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-11-19T20:43 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Nov/19/postgresql-19" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Nov/19/postgresql-19&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:d664b5a459f3111e</ns0:id>
-    <ns0:title>[Agent 与工程] mjmirza/app-store-compliance</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/mjmirza/app-store-compliance" />
-    <ns0:published>2026-11-19T11:53:01.890000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">The "app-store-compliance" repository provides a tool for verifying application compliance with App Store and Google Play guidelines. It features a pre-submission guard containing 117 documented rejection patterns and fixes, privacy manifest and data safety checks, and tracking for 95 legal deadline</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;开源仓库 app-store-compliance 提供合规预提交 guard，收录 117 条拒收模式、跟踪 95 个法律期限，并带一个给 AI coding agents 的 skill。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：117 / 95 / 1,500 / 115 · 相关方：app-store-compliance / App Store / Google Play / EU AI Act / DSA / COPPA&lt;/p&gt;&lt;p&gt;The &amp;quot;app-store-compliance&amp;quot; repository provides a tool for verifying application compliance with App Store and Google Play guidelines. It features a pre-submission guard containing 117 documented rejection patterns and fixes, privacy manifest and data safety checks, and tracking for 95 legal deadline&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把合规做成可执行规则集而非文档，117 条模式可逐条回查；但规则会随平台条款过期，星数不等于覆盖率。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 agent 部署最可直接借鉴：把规则条数、期限与修复建议做成门禁数据，过期规则要有淘汰阈值。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽样 10 条拒收模式对照官方条款；若逐条命中的少于 8 条，则判定规则集过期，不接入预提交 guard。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T11:53 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/mjmirza/app-store-compliance" rel="noopener noreferrer"&gt;https://github.com/mjmirza/app-store-compliance&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:f82f652bb9cb949d</ns0:id>
-    <ns0:title>[Agent 与工程] Zero-Cost 2026 Stack: n8n Workflow Automation vs Activepieces &amp; 28 Free-Tier Tools (2026-11-19)</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe" />
-    <ns0:published>2026-11-19T20:08:23.401000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">This week's strongest builder signal—"n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 dev.to 清单文把 n8n 与 Activepieces 并列，宣称覆盖 28 个免费层工具，摘要只截取了 n8n 的开源介绍。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：28 · 相关方：n8n / Activepieces&lt;/p&gt;&lt;p&gt;This week&amp;#x27;s strongest builder signal—&amp;quot;n8n-io/n8n — Fair-code workflow automation platform with native AI capabilities. Combine visual… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;28 是作者自封的清单计数，不等于可用工具数，也不含各工具免费额度口径。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 选型是提醒：接入清单类工具前先核对免费层额度与自托管条件，别按标题数量估成本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;逐个打开清单里 28 个工具的定价页；若可核验免费额度的少于 20 个，则判定该清单不可作为选型依据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T20:08 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe" rel="noopener noreferrer"&gt;https://dev.to/rock_boy_c59c5ced86a77a4d/zero-cost-2026-stack-n8n-workflow-automation-vs-activepieces-28-free-tier-tools-2026-11-19-5bbe&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:9ba121161ad4575b</ns0:id>
-    <ns0:title>[论文与学术] Scientists Find That Mice, Not Deer, Hold a Major Clue to Lyme Disease Risk</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk" />
-    <ns0:published>2026-11-18T20:06:03.521000Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">A 35-year study reveals that mice, acorns, and unexpected environmental forces hold surprising clues to predicting Lyme disease risk. A… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一项 35 年的研究指出，预测 Lyme disease 风险的关键线索在 mice、acorns 与环境因素，而非鹿。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：35-year · 相关方：Mice / Lyme Disease / acorns&lt;/p&gt;&lt;p&gt;A 35-year study reveals that mice, acorns, and unexpected environmental forces hold surprising clues to predicting Lyme disease risk. A… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把结论挂在 35 年的观测跨度上，比只说「长期研究」更可核验，也说明预测依赖长周期数据而非单点相关。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的时序字段有借鉴：长跨度观测要显式记录时间范围，否则跨年结论与单年波动会被混为一谈。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对原文是否给出 35 年数据的逐年记录；若缺年份级明细，则判定跨度读数不可复核，只保留定性结论。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-18T20:06 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk" rel="noopener noreferrer"&gt;https://scitechdaily.com/scientists-find-that-mice-not-deer-hold-a-major-clue-to-lyme-disease-risk&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-19:339399f3d4ceae77</ns0:id>
-    <ns0:title>[论文与学术] 论文里的SOTA，实验里的问号：AI抗体设计离临床前还有多远？</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;mid=2247514998&amp;idx=1&amp;sn=55d6287421a5c415af49d477372fee5f&amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;scene=0&amp;xtrack=1" />
-    <ns0:published>2026-11-18T21:40:00Z</ns0:published>
-    <ns0:updated>2026-11-18T22:59:52.614033Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;灵肽科技复测文献报道的 107 条 AI 设计抗体结合序列，仅不足 30% 通过实验验证；另设计 116 万条纳米抗体、筛 300 余条做湿实验，其中 221 条靶向 IL-7Rα。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：107条 / 30% / 116万条 / 300余条 / 221条 · 相关方：灵肽科技 / SOTA / IL-7Rα&lt;/p&gt;&lt;p&gt;计算机科学、强化学习、生成模型｜灵肽科技复测文献报道的107条AI设计抗体结合序列，仅不足30%通过实验验证；另用多种开源AI方法设计116万条纳米抗体序列，筛选300余条开展湿实验，其中221条靶向IL-7Rα。结果揭示当前AI抗体设计成功率被严重高估，第三方复现与统一实验条件下性能显著下降，既往报告的结合案例可靠性存疑，凸显AI模型泛化性、可重复性及实验验证闭环的迫切需求。（150字）&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;第三方复现把论文里的 SOTA 成功率压到不足 30%，说明缺口在实验验证闭环，而不是模型设计得不够好。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与自动化评估是硬输入：接入前应要求第三方复现率与统一实验条件，缺任一项只记线索、不进可用基线。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 107 条复测序列的实验条件是否统一；若第三方通过率仍不足 30%，则判定既往结合案例可靠性存疑，不纳入评估口径。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-11-18T21:40 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzU2ODU3Mzc4Nw%3D%3D&amp;amp;mid=2247514998&amp;amp;idx=1&amp;amp;sn=55d6287421a5c415af49d477372fee5f&amp;amp;chksm=fdd1e6dfde63560ff9b8eff115c62fa5895416d2b2046892e4ee3514ad535456b5e32785426e&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>
