@@ -5,10 +5,20 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/invest.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+  <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:52192d6e5921fb64</ns0:id>
+    <ns0:title>[产业与资本] AI circular financing, mapped: is there an AI bubble?</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://ai-circular-economy.com/" />
+    <ns0:published>2026-12-08T00:08:07.975000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="industry-capital" label="产业与资本" />
+    <ns0:summary type="text">The material maps circular financing in AI, where chipmakers, cloud providers, and labs fund each other, creating a loop of investment. Nvidia funds AI labs, which buy compute from clouds that purchase Nvidia chips. Major examples include Anthropic's record IPO, where suppliers contributed $26 billi</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称三家央行警示结构复杂不透明&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$26 billion / $110 billion · 相关方：Nvidia / Anthropic / Federal Reserve / ECB&lt;/p&gt;&lt;p&gt;The material maps circular financing in AI, where chipmakers, cloud providers, and labs fund each other, creating a loop of investment. Nvidia funds AI labs, which buy compute from clouds that purchase Nvidia chips. Major examples include Anthropic&amp;#x27;s record IPO, where suppliers contributed $26 billi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两笔金额把「互相投资」从形容词变成可对账的条目，比泡沫判断更可回查。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建与 automation：容量规划要把关联方出资与独立需求分列，否则循环计入会高估真实算力需求；此处仅作公开数据陈述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照 3 家央行后续文件；若 $110 billion 未被列为核心风险或金额与原文不符，判定该图谱为单源整理、不进风险台账。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-08T00:08 UTC · 归类：industry-capital&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://ai-circular-economy.com/" rel="noopener noreferrer"&gt;https://ai-circular-economy.com/&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-07:e1059cca51b80036</ns0:id>
     <ns0:title>[市场与投资] 两市融资余额减少146.47亿元</ns0:title>

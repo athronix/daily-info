@@ -5,8 +5,35 @@
     "timezone": "Asia/Shanghai",
     "version": "1.0.0"
   },
-  "generated_at": "2026-12-07T02:08:01.285129Z",
+  "generated_at": "2026-12-08T02:06:40.689153Z",
   "dates": [
+    {
+      "date": "2026-12-08",
+      "headline": "今日可核验的增量集中在版本与成本：规模宣称仍欠一份可复算的账单",
+      "lead": "今日入选条目全带原文实质读数，但分量不同：Cohere 的 Nano 版是 450 million parameters，Ladybird 一周 10,000 日活、3,762 份报告，都能回查工程进度；另一端，Grok 5 的 6万亿与 10万亿参数仍属未发布宣称，agent swarm 被标出 1.23 万～32.8 万美元、调查方反花约 40 万美元。张力在此：叙事越宏大，越缺可复算的账单；能进流水线的反倒是版本号与计数。",
+      "demo": false,
+      "stats": {
+        "sources_ok": 181,
+        "sources_total": 185,
+        "total_items": 2641,
+        "clusters": 2597,
+        "selected": 40,
+        "published_items": 10,
+        "seven_element_pass": 10,
+        "seven_element_ratio": 1.0,
+        "items_with_numbers": 10,
+        "substantive_number_ratio": 1.0,
+        "rejected_no_number": 0,
+        "unique_reference_domains": 10
+      },
+      "section_count": 6,
+      "item_count": 10,
+      "ai_status": "ok",
+      "seven_element_ratio": 1.0,
+      "theme_count": 7,
+      "watch_signal_count": 7,
+      "reference_domains": 10
+    },
     {
       "date": "2026-12-07",
       "headline": "633 对 630 的码字数、42.8% 的指令改动与 3045 亿元逆回购都可回原文，但只有附验证条件的才算结论",

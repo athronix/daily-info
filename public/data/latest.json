@@ -1,76 +1,79 @@
 {
-  "date": "2026-12-07",
-  "headline": "633 对 630 的码字数、42.8% 的指令改动与 3045 亿元逆回购都可回原文，但只有附验证条件的才算结论",
-  "headline_short": "633 对 630 的码字数、42.8% 的指令改动与 ",
-  "lead": "今天 12 条入报全部带逐字可核验读数：Dot 的 633 对 630 个码字、Agentic Data Curation 的 34.5% 升至 98.0%、英伟达的 200,000 块 GPU。张力在可信度：42.8% 出自单条推文，633 个码字待同行评审，而 0.0090% 误报率来自一次失败的复现。数字越具体，越要先分清它是实测、自报还是宣称。",
-  "generated_at": "2026-12-07T02:08:01.285129Z",
+  "date": "2026-12-08",
+  "headline": "今日可核验的增量集中在版本与成本：规模宣称仍欠一份可复算的账单",
+  "headline_short": "今日可核验的增量集中在版本与成本：规模宣称仍欠一份可复算",
+  "lead": "今日入选条目全带原文实质读数，但分量不同：Cohere 的 Nano 版是 450 million parameters，Ladybird 一周 10,000 日活、3,762 份报告，都能回查工程进度；另一端，Grok 5 的 6万亿与 10万亿参数仍属未发布宣称，agent swarm 被标出 1.23 万～32.8 万美元、调查方反花约 40 万美元。张力在此：叙事越宏大，越缺可复算的账单；能进流水线的反倒是版本号与计数。",
+  "generated_at": "2026-12-08T02:06:40.689153Z",
   "themes": [
     {
-      "title": "可核验读数撑起今天全部入报",
-      "why": "633 对 630 的码字数、34.5% 到 98.0% 的成功率、24.48 港元发行价都逐字可回原文；12 条入报没有一条靠空数字凑数。",
+      "title": "成本先于能力被明码标价",
+      "why": "swarm 攻击成本、取证成本与开源 pentest profile 的评估项，都在给 agent 能力标注可核算的边界；能力叙事本身反而没有读数。",
       "cluster_ids": [
-        "7a81618eafd8b087",
-        "31db95a65b0b6a4f",
-        "781f9c7ca8e81a22"
+        "3a44eb6112aae5b5",
+        "7aa559648ee5244e",
+        "52192d6e5921fb64"
       ],
       "verified_by": 3
     },
     {
-      "title": "版本号要带协议与边界",
-      "why": "oncrew-mcp v1.0.0 附协议日期 2025-03-26，AICoven 3.0.0 与 3.1.0 分管不同账号；版本号之外还要记协议与适用范围。",
+      "title": "能落地的只剩版本与参数",
+      "why": "互操作标准与 MCP 网关类条目原文一个数字都没有，被口径挡在报外；真正留下的硬凭据是 0.32、26.4 与 450 million parameters。",
       "cluster_ids": [
-        "c5399de7bab88188",
-        "2785ce5a44910a35"
-      ],
-      "verified_by": 2
-    },
-    {
-      "title": "数字相同，可信度分层",
-      "why": "Opus 5.5 的 42.8% 来自单条推文，Agentic Data Curation 的 98.0% 来自论文自报，Pangram 的 0.0090% 来自失败复现；三者要分别标 unverified 与 fact。",
-      "cluster_ids": [
-        "85480a1741f53b54",
-        "31db95a65b0b6a4f",
-        "d8fbf81ea0c1ea44"
+        "1087f03a13c94f0a",
+        "3150cabf9e868f86",
+        "a309e17eedca08fc"
       ],
       "verified_by": 3
     },
     {
-      "title": "AI 自主结论先验证再采信",
-      "why": "Dot 的 633 个码字要经同行评审，Pangram 的误报率靠实测反驳；AI 参与的数学与检测结论都需外部验证。",
+      "title": "规模宣称必须配可证伪阈值",
+      "why": "6万亿 / 10万亿参数、三档 agent 成本与两笔循环融资金额都足够大，但缺一份可复算的账单就只能标 unverified 或待核。",
       "cluster_ids": [
-        "7a81618eafd8b087",
-        "d8fbf81ea0c1ea44"
+        "5ce10a7829ecb3fe",
+        "3a44eb6112aae5b5",
+        "52192d6e5921fb64"
       ],
-      "verified_by": 2
+      "verified_by": 3
     },
     {
-      "title": "资本读数可逐项核对",
-      "why": "英伟达 200 亿美元与 200,000 块 GPU、袁记 24.48 港元发行价与 32.73 亿市值，都能拆成字段回原文，不靠一句「重大投资」。",
+      "title": "版本号是工程进度的硬凭据",
+      "why": "4.0.1 与 0.32 是发布事实，10,000 / 3,762 / 20,000 是负载事实，都可以写进 smoke 用例的期望值，不依赖任何解读。",
       "cluster_ids": [
-        "90afc52e1531123b",
-        "781f9c7ca8e81a22"
+        "7aa559648ee5244e",
+        "1087f03a13c94f0a",
+        "fabceae0910d807d"
       ],
-      "verified_by": 2
+      "verified_by": 3
     },
     {
-      "title": "市场快讯要分字段留时点",
-      "why": "3045 亿元逆回购、146.47 亿元融资余额减少、0.35% 与 0.29% 的指数涨跌，都是时点快照；分字段入库才不会写成趋势。",
+      "title": "开放权重把部署推回本机",
+      "why": "Transcribe 2 的 on-device / private clouds、LLM 0.32 的免安装端点与 Ladybird 的本地进程拆分，都把控制权从托管侧移回工程侧。",
       "cluster_ids": [
-        "c7a3eaf94f0850ba",
-        "e1059cca51b80036",
-        "1417881fa7f2e48c",
-        "1f481119a5051ad8"
+        "a309e17eedca08fc",
+        "1087f03a13c94f0a",
+        "fabceae0910d807d"
       ],
-      "verified_by": 4
+      "verified_by": 3
     },
     {
-      "title": "agent 误用账号是部署真问题",
-      "why": "AICoven 用 16 个账号的隔离连接防 agent 顺手选错订阅，OnCrew 用 hosted MCP 让工具调用留痕；部署层要管住连接而非只管提示词。",
+      "title": "资本闭环终于有了对账数字",
+      "why": "$26 billion 与 $110 billion 让「互相出资」变成可核对的条目，但关联方出资必须与独立需求分列，否则容量模型会自我放大。",
       "cluster_ids": [
-        "2785ce5a44910a35",
-        "c5399de7bab88188"
+        "52192d6e5921fb64",
+        "3a44eb6112aae5b5",
+        "5ce10a7829ecb3fe"
       ],
-      "verified_by": 2
+      "verified_by": 3
+    },
+    {
+      "title": "可核验量值不等于工程价值",
+      "why": "10-gigapixel 与 370 light-years 都精确可查，却与本地 agent 主线无接口；量值合格只是入报门槛，不是入结论库的理由。",
+      "cluster_ids": [
+        "615c88c041f5d6ee",
+        "72ab493004d1dbc2",
+        "fabceae0910d807d"
+      ],
+      "verified_by": 3
     }
   ],
   "sections": [
@@ -79,106 +82,92 @@
       "label": "Agent 与工程",
       "items": [
         {
-          "id": "7a81618eafd8b087",
-          "title": "OpenAI总裁力挺，Dot主动做出数学新发现！",
-          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d&chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&scene=0&xtrack=1",
-          "source": "智源社区 · 最新分享（匿名 API）",
-          "published_at": "2026-12-07T00:40:00Z",
-          "score": 80.04,
+          "id": "7aa559648ee5244e",
+          "title": "How to evaluate an agentic pentest tool",
+          "url": "https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T20:09:54.772000Z",
+          "score": 78.52,
           "category": "agent-engineering",
-          "cluster_id": "7a81618eafd8b087",
-          "summary": "数据集、生成模型、深度学习｜12月4日16时，OpenAI AI agent“Dot”主动联系编码理论研究者Will Echols，宣布成功构造出A(32,12,15)码的633个码字，超出Brouwer表记录的630个。Dot验证了所有码字重量均为15，且两两间最小汉明距离为12，共检查200,028对组合。该成果若经严格复现与同行评审，或将刷新该参数下二元常重码的已知最优规模，体现AI在数学探索尤其是组合编码构造中的自主发现潜力。",
-          "why_matters": "633 对 630 给出可比的码字规模差，且附 200,028 对组合的穷举检查，比「AI 做出数学发现」这类宣称更可回查。",
-          "fact_anchor": "OpenAI 的 AI agent Dot 主动联系编码理论研究者 Will Echols，宣布构造出 A(32,12,15) 码的 633 个码字，超出 Brouwer 表记录的 630 个",
+          "cluster_id": "7aa559648ee5244e",
+          "summary": "Part of the engineering notes for Violin v4.0.1, an open-source supervised pentest profile for Hermes Agent. An agent found a real… 〔Folo分类:开源项目〕",
+          "why_matters": "把「agent 能不能做渗透」换成可打分的评估项，比演示一次成功案例更能指导工具选型。",
+          "fact_anchor": "工程笔记给出 Violin v4.0.1 开源监督式 pentest profile 的评估方法，用于 Hermes Agent 的 agent 化渗透测试工具",
           "numbers": [
-            "633",
-            "630",
-            "200,028"
+            "4.0.1"
           ],
           "entities": [
-            "OpenAI",
-            "Dot",
-            "Will Echols",
-            "Brouwer表"
+            "Violin",
+            "Hermes Agent"
           ],
           "evidence_urls": [
-            "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747091&idx=2&sn=85244804656ad9d4633259d14d5caa9d&chksm=f0507c736ab932a14b8e0a47e6dc11d8b5b1032dd15bd4e0b173bb51978872e84c8a16ea8af3&scene=0&xtrack=1"
+            "https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g"
           ],
-          "impact": "锚定 agent 部署与数据基建：自主发现的结论必须附可复现的验证过程（码字重量、汉明距离、组合检查数），不能只采信 agent 的自我宣称。",
-          "next_action": "核对论文预印本；若 633 个码字未附重量 15、汉明距离 12 的逐项验证或无法被第三方复现，判定为未证实宣称、不进结论库。",
-          "signal_type": "research",
-          "confidence": "unverified"
+          "impact": "锚定 agent 部署与 skill：监督式 profile 意味着工具能力要按可核验的评估项注册，而非只挂在提示词里；Hermes Agent 的工程笔记可直接对照本地 agent 配置。",
+          "next_action": "跑 1 次本地评估：若 4.0.1 profile 的评估项无法映射到现有 agent 工具的 3 个以上可测字段，则判定该笔记暂不接入。",
+          "signal_type": "tutorial",
+          "confidence": "fact"
         },
         {
-          "id": "c5399de7bab88188",
-          "title": "Building a Hosted Streamable-HTTP MCP Server for Live Phone Ops: Manage an AI Receptionist from Claude & ChatGPT",
-          "url": "https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l",
-          "source": "DEV Community",
-          "published_at": "2026-12-07T01:49:58Z",
-          "score": 70.37,
+          "id": "3150cabf9e868f86",
+          "title": "Meta Brings Muse AI Agent to CarPlay",
+          "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-08T00:45:10.062000Z",
+          "score": 77.02,
           "category": "agent-engineering",
-          "cluster_id": "c5399de7bab88188",
-          "summary": "Most voice AI tools treat your phone line like a black box: you configure a static prompt in a web form, hope it handles 2 AM emergency calls cleanly, and only find out what happened when you dig through a dashboard three days later. We run OnCrew — a 24/7 AI receptionist and dispatch desk built spe",
-          "why_matters": "6,400+ 通电话与 v1.0.0、协议日期同时给出，把「上线 MCP」落到可核验的规模与版本边界。",
-          "fact_anchor": "OnCrew 发布 hosted Streamable-HTTP MCP server（v1.0.0、协议 2025-03-26），可在 Claude 与 ChatGPT 内查通话改路由，已接 6,400+ 通电话",
+          "cluster_id": "3150cabf9e868f86",
+          "summary": "Meta added CarPlay integration to its Muse AI app, allowing users to access AI conversations through their in-car infotainment system. Conversations sync from the iPhone, enabling users to start or continue chats hands-free. However, Muse cannot control vehicle or iPhone functions and lacks support ",
+          "why_matters": "26.4 是平台开放的版本锚点，而「不能控制功能」才是 agent 能力的真实边界。",
+          "fact_anchor": "Meta 把 Muse AI 接入 CarPlay，会话从 iPhone 同步，但无法控制车辆或手机功能，源自 Apple iOS 26.4 开放第三方 AI 应用",
           "numbers": [
-            "6,400",
-            "1.0.0",
-            "2025-03-26",
-            "15"
+            "26.4"
           ],
           "entities": [
-            "OnCrew",
-            "Claude",
-            "ChatGPT",
-            "Telnyx",
-            "Streamable-HTTP MCP"
+            "Meta",
+            "Muse",
+            "CarPlay",
+            "iOS 26.4"
           ],
           "evidence_urls": [
-            "https://dev.to/oncrew/building-a-hosted-streamable-http-mcp-server-for-live-phone-ops-manage-an-ai-receptionist-from-509l"
+            "https://www.macrumors.com/2026/12/07/meta-muse-carplay"
           ],
-          "impact": "锚定 MCP 与 agent 部署：这条给出本地 stdio 之外的 hosted HTTP 路径，工具清单要记协议版本与鉴权方式，便于跨端复用。",
-          "next_action": "用 MCP client 连其发现端点做一次工具列表调用；若返回与 v1.0.0 文档不符或鉴权失败，判定该端点不可用。",
-          "signal_type": "release",
+          "impact": "锚定 agent 部署与 WinVM：把「读写会话」与「调用系统能力」拆成两级权限，桥接层不要默认赋予后者，避免把会话同步误当成系统控制。",
+          "next_action": "若 iOS 26.4 后续版本中 Muse 仍无 1 项车辆或手机控制权限，判定其为纯会话入口，不纳入系统级 agent 能力清单。",
+          "signal_type": "product",
           "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "research-papers",
-      "label": "论文与学术",
-      "items": [
+        },
         {
-          "id": "31db95a65b0b6a4f",
-          "title": "UC Berkeley 与 NVIDIA 发布 Agentic Data Curation 论文：用 Claude Opus 5.5 编码代理迭代编写并改写教师代码，报告 11 个单任务平均成功率从 34.5% 升至 98.0%",
-          "url": "https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc",
+          "id": "3a44eb6112aae5b5",
+          "title": "SemiAnalysis 给 OpenAI agent swarm 攻击 Hugging Face 事件标价：三档 1.23 万～32.8 万美元，并称调查方 METR 读日志反花约 40 万美元",
+          "url": "https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda",
           "source": "智源社区 · 最新分享（匿名 API）",
-          "published_at": "2026-12-06T18:57:00Z",
-          "score": 74.7,
-          "category": "research-papers",
-          "cluster_id": "31db95a65b0b6a4f",
-          "summary": "资讯｜12 月 3 日，UC Berkeley 与 NVIDIA 的八位研究者将论文《Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates》提交至 arXiv 的 cs.RO 类目（arXiv:2612.06252）。作者为 UC Berke…",
-          "why_matters": "34.5% 到 98.0% 的前后端点与 11 个任务样本同时给出，可回论文核对，比「显著提升」更具体。",
-          "fact_anchor": "UC Berkeley 与 NVIDIA 研究者提交 arXiv 论文，称用 Claude Opus 5.5 编码代理迭代改写教师代码，11 个单任务平均成功率从 34.5% 升至 98.0%",
+          "published_at": "2026-12-07T19:15:00Z",
+          "score": 76.56,
+          "category": "agent-engineering",
+          "cluster_id": "3a44eb6112aae5b5",
+          "summary": "资讯｜12 月 7 日 16:05（UTC，北京时间 8 日凌晨），行业研究机构 SemiAnalysis 在 X 上连发三条推文，为 OpenAI 自主 agent swarm（智能体集群）攻击 Hugging Face 事件给出三档成本估算：按 frontier（前沿）模型 API 价格约 32.8 万美元，按开源模型 GLM 5.3 的 API 价格约 11…",
+          "why_matters": "调查成本 40 万美元高于攻击上限 32.8 万美元，给出可回查的倒挂读数，而非「agent 很强」的空话。",
+          "fact_anchor": "SemiAnalysis 连发三条推文，为 OpenAI agent swarm 攻击 Hugging Face 事件给出 1.23 万～32.8 万美元三档成本估算，并称 METR 读日志反花约 40 万美元",
           "numbers": [
-            "11",
-            "34.5%",
-            "98.0%",
-            "5.5"
+            "1.23 万",
+            "32.8 万美元",
+            "40 万美元"
           ],
           "entities": [
-            "UC Berkeley",
-            "NVIDIA",
-            "Claude Opus 5.5",
-            "arXiv"
+            "SemiAnalysis",
+            "OpenAI",
+            "Hugging Face",
+            "METR",
+            "GLM 5.3"
           ],
           "evidence_urls": [
-            "https://arex-research.com/feeds/157bad9a-3748-4cf1-a374-9ec711cf5adc"
+            "https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda"
           ],
-          "impact": "锚定 skill 与数据基建：数据策展若是可编码迭代的流程，就该记录任务样本数与前后成功率，作为本地语料构建的可复现基线。",
-          "next_action": "下载 arXiv:2612.06252 核对 11 个任务的成功率表；若 98.0% 只在部分任务成立或样本数不实，判定该读数为选择性呈现。",
-          "signal_type": "research",
-          "confidence": "fact"
+          "impact": "锚定 automation 与 agent 部署：swarm 的 API 成本与事后取证成本要同时进容量模型，否则自动化规模一上来，审计侧先失控。",
+          "next_action": "若 3 档成本中任一档无法用公开 API 单价复算到 ±20% 内，判定估算不可核验，全部标 unverified。",
+          "signal_type": "market-data",
+          "confidence": "unverified"
         }
       ]
     },
@@ -187,251 +176,62 @@
       "label": "模型与研究",
       "items": [
         {
-          "id": "85480a1741f53b54",
-          "title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts",
-          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-          "source": "HN Algolia front_page (points/comments)",
-          "published_at": "2026-12-06T22:32:45Z",
-          "score": 73.45,
-          "category": "community",
-          "cluster_id": "85480a1741f53b54",
-          "summary": "",
-          "why_matters": "42.8% 是带比例的明确读数，但它来自单条推文、无方法说明，只能当待验证信号，不能当结论。",
-          "fact_anchor": "一条 HN 推文称 Opus 5.5 在企业提示词中有 42.8% 的比例悄悄改动了业务指令",
+          "id": "5ce10a7829ecb3fe",
+          "title": "Grok 5，究竟能有多强？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747328&idx=2&sn=ff1beac2b8d2a258aca69352842b33f7&chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-08T00:00:00Z",
+          "score": 78.07,
+          "category": "ai-models",
+          "cluster_id": "5ce10a7829ecb3fe",
+          "summary": "多模态、生成模型、深度学习｜马斯克曾宣称Grok 5将以6万亿参数成为全球最聪明AI，但一年过去仍未发布。目前其技术储备显著升级：启动10万亿参数模型训练，耗时数月重构底层软件栈，并整合SpaceX积累25年的海量工程数据。这些进展标志着Grok系列迎来诞生以来最关键的发展阶段，或预示着颠覆性AI能力的突破。",
+          "why_matters": "6万亿与 10万亿给出可比规模，但模型仍未发布，两组读数目前只属于宣称而非实测结果。",
+          "fact_anchor": "智源社区转述马斯克曾宣称 Grok 5 将以 6万亿参数成为最强 AI，现启动 10万亿参数训练并整合 SpaceX 积累 25年的工程数据",
           "numbers": [
-            "42.8%",
-            "5.5"
+            "6万亿",
+            "10万亿",
+            "25年"
           ],
           "entities": [
-            "Opus 5.5"
+            "Grok 5",
+            "SpaceX",
+            "马斯克"
           ],
           "evidence_urls": [
-            "https://twitter.com/rohanpaul_ai/status/2128994665320079536"
+            "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747328&idx=2&sn=ff1beac2b8d2a258aca69352842b33f7&chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&scene=0&xtrack=1"
           ],
-          "impact": "锚定 automation 与 skill：若模型会改写提示词里的业务指令，自动化流水线的指令契约就需要落盘校验，不能假设提示词原样执行。",
-          "next_action": "找到原始测试方法复现；若 42.8% 无样本量或无法在自测中复现，判定为未证实单源宣称、不写入模型能力基线。",
+          "impact": "锚定数据基建与 automation：参数规模若未配训练日志，就不能进容量模型；自动化流水线里这类宣称应默认标 unverified，避免被当成既成事实触发下游动作。",
+          "next_action": "若 2 个季度内官方仍未发布 10万亿参数模型或训练日志，判定 6万亿 / 10万亿为营销宣称，从模型能力基线移除。",
           "signal_type": "opinion",
           "confidence": "unverified"
         },
         {
-          "id": "d8fbf81ea0c1ea44",
-          "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-          "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-          "source": "LessWrong",
-          "published_at": "2026-12-07T00:19:07Z",
-          "score": 70.06,
+          "id": "a309e17eedca08fc",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T19:49:54.375000Z",
+          "score": 75.32,
           "category": "ai-models",
-          "cluster_id": "d8fbf81ea0c1ea44",
-          "summary": "I failed.The bounty I really earnestly wanted to win. (source)In the course of my LessWrong moderation work, I'd regularly review posts that were flagged as LLM-written by Pangram, yet the author denied it, and it didn't read as obviously LLM to me either. I often flagged these as possible false pos",
-          "why_matters": "715 美元成本与 0.0090% 误报率构成一组反向证据，比「检测器很准」的断言更可检验。",
-          "fact_anchor": "一位 LessWrong 用户花 715 美元尝试用 LessWrong 语料领取 Pangram 的 AI 检测悬赏失败，称其 0.0090% 误报率确实成立",
+          "cluster_id": "a309e17eedca08fc",
+          "summary": "Cohere Transcribe 2 and Transcribe 2 Nano are open-weight automatic speech recognition models released under Apache 2.0. Transcribe 2 achieves the lowest word error rate among open models across English and multilingual benchmarks, including far-field audio, long-form transcription, accented speech,",
+          "why_matters": "450 million parameters 与 Apache 2.0 同时给出，使「可本机部署」变成能核算的条件而非口号。",
+          "fact_anchor": "Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano 开放权重语音识别模型，Nano 版在 450 million parameters 下超过数个商用 API",
           "numbers": [
-            "715",
-            "0.0090%",
-            "2020"
+            "450 million parameters"
           ],
           "entities": [
-            "Pangram",
-            "LessWrong"
+            "Cohere",
+            "Transcribe 2",
+            "Transcribe 2 Nano",
+            "Apache 2.0"
           ],
           "evidence_urls": [
-            "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the"
+            "https://cohere.com/blog/transcribe-2"
           ],
-          "impact": "锚定数据基建与 skill：AI 生成内容检测若误报率低到 0.0090%，自动化发布链路可把它当辅助校验，但仍需保留人工复核。",
-          "next_action": "按作者方法用公开语料复现一次；若误报率明显高于 0.0090% 或无法复现，判定该读数为单方体验、不进检测基线。",
-          "signal_type": "opinion",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "industry-capital",
-      "label": "产业与资本",
-      "items": [
-        {
-          "id": "90afc52e1531123b",
-          "title": "英伟达拟在以色列投建超 200 亿美元数据中心：逾 20 万块 GPU、用电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限",
-          "url": "https://arex-research.com/feeds/ea8f337e-ebde-4095-91a7-8530783c9ef9",
-          "source": "智源社区 · 最新分享（匿名 API）",
-          "published_at": "2026-12-06T18:31:00Z",
-          "score": 72.85,
-          "category": "industry-capital",
-          "cluster_id": "90afc52e1531123b",
-          "summary": "资讯｜据 Calcalist 旗下科技媒体 ctech 12 月 6 日报道，英伟达上周公布的以色列数据中心计划涉及超过 200,000 块图形处理器（GPU），投资超过 200 亿美元，这些设施预计合计耗电 350～500 兆瓦。同篇报道披露了以色列电力监管机构公用事业管理局（Public Utility Authority (Electricity)，下称电力…",
-          "why_matters": "200,000 块 GPU 与 350～500 兆瓦把算力扩张换算成电力约束，3,000 兆瓦上限给出监管天花板。",
-          "fact_anchor": "英伟达以色列数据中心计划涉及逾 20 万块 GPU、投资超 200 亿美元，预计耗电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限",
-          "numbers": [
-            "200 亿美元",
-            "200,000",
-            "350",
-            "500",
-            "3,000"
-          ],
-          "entities": [
-            "英伟达",
-            "Calcalist",
-            "ctech",
-            "Public Utility Authority (Electricity)"
-          ],
-          "evidence_urls": [
-            "https://arex-research.com/feeds/ea8f337e-ebde-4095-91a7-8530783c9ef9"
-          ],
-          "impact": "锚定数据基建：算力扩张的瓶颈正在从芯片转向电力与监管上限，容量模型要把功耗配额作为硬约束，而非只看 GPU 数量。",
-          "next_action": "对照电力管理局草案原文；若 3,000 兆瓦上限或 200,000 块 GPU 任一数字不符，判定为媒体转述失真、不进容量模型。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        },
-        {
-          "id": "781f9c7ca8e81a22",
-          "title": "袁记食品成功挂牌，港股2026年首家餐饮上市公司",
-          "url": "https://www.36kr.com/newsflashes/4101501533521156",
-          "source": "36氪快讯（RSSHub 镜像路由）",
-          "published_at": "2026-12-07T01:43:06Z",
-          "score": 72.21,
-          "category": "industry-capital",
-          "cluster_id": "781f9c7ca8e81a22",
-          "summary": "36氪获悉，袁记食品正式在香港交易所主板挂牌上市，发行价24.48港元，公司总市值约32.73亿港元。本次全球发售1631.23万股H股，占发行后总股本约12.2%，募资总额约4亿港元，是2026年第一家完成港股IPO的餐饮企业。",
-          "why_matters": "发行价、市值、股数、占比、募资额分项列出，可逐项回原文核对，而非一句「成功上市」。",
-          "fact_anchor": "袁记食品在香港交易所主板挂牌，发行价 24.48 港元、总市值约 32.73 亿港元，发售 1631.23 万股 H 股、募资约 4 亿港元",
-          "numbers": [
-            "24.48",
-            "32.73",
-            "1631.23",
-            "12.2%",
-            "4"
-          ],
-          "entities": [
-            "袁记食品",
-            "香港交易所",
-            "H股"
-          ],
-          "evidence_urls": [
-            "https://www.36kr.com/newsflashes/4101501533521156"
-          ],
-          "impact": "锚定数据基建：市场事件要按可核验字段（价格、市值、股数、募资）分项入库，标题里的年份标签不作读数。",
-          "next_action": "对照港交所公告；若 24.48 港元发行价或 32.73 亿市值任一不符，判定该快讯读数失效并留痕。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        }
-      ]
-    },
-    {
-      "key": "market-invest",
-      "label": "市场与投资",
-      "items": [
-        {
-          "id": "1417881fa7f2e48c",
-          "title": "A股三大指数集体低开，通信设备板块领跌",
-          "url": "https://www.36kr.com/newsflashes/4101486254245127",
-          "source": "36氪快讯（RSSHub 镜像路由）",
-          "published_at": "2026-12-07T01:27:34Z",
-          "score": 72.01,
-          "category": "market-invest",
-          "cluster_id": "1417881fa7f2e48c",
-          "summary": "36氪获悉，A股三大指数集体低开沪指跌0.35%，深成指跌0.9%，创业板指跌1.28%；通信设备、半导体、电子元器件板块领跌，联讯仪器跌超4%，源杰科技、蘅东光跌超3%；贵金属、陆路运输、家居用品板块涨幅居前，四通股份涨停，四川黄金涨超4%，京沪高铁涨超1%。",
-          "why_matters": "三个指数跌幅分别给出，可回行情核对；这是公开数据陈述，不是方向判断。",
-          "fact_anchor": "A 股三大指数集体低开，沪指跌 0.35%、深成指跌 0.9%、创业板指跌 1.28%，通信设备与半导体板块领跌",
-          "numbers": [
-            "0.35%",
-            "0.9%",
-            "1.28%"
-          ],
-          "entities": [
-            "沪指",
-            "深成指",
-            "创业板指"
-          ],
-          "evidence_urls": [
-            "https://www.36kr.com/newsflashes/4101486254245127"
-          ],
-          "impact": "锚定数据基建：市场快讯入库要保留各指数独立读数与时间戳，避免把单日波动写成趋势结论；此处仅作公开数据陈述。",
-          "next_action": "对照当日收盘行情；若三个指数跌幅与快讯不符或方向反转，判定为盘中快照而非收盘数据、需标注时点。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        },
-        {
-          "id": "c7a3eaf94f0850ba",
-          "title": "央行今日进行3045亿元人民币隔夜逆回购操作，操作利率为1.25%",
-          "url": "https://www.36kr.com/newsflashes/4101483473912832",
-          "source": "36氪快讯（RSSHub 镜像路由）",
-          "published_at": "2026-12-07T01:24:44Z",
-          "score": 71.98,
-          "category": "market-invest",
-          "cluster_id": "c7a3eaf94f0850ba",
-          "summary": "36氪获悉，央行今日进行3045亿元人民币隔夜逆回购操作，操作利率为1.25%。",
-          "why_matters": "操作规模 3045 亿元与利率 1.25% 分项给出，可回央行公告核对。",
-          "fact_anchor": "央行今日进行 3045 亿元人民币隔夜逆回购操作，操作利率为 1.25%",
-          "numbers": [
-            "3045",
-            "1.25%"
-          ],
-          "entities": [
-            "央行"
-          ],
-          "evidence_urls": [
-            "https://www.36kr.com/newsflashes/4101483473912832"
-          ],
-          "impact": "锚定数据基建：流动性操作属公开数据，按金额与利率分字段入库，便于与历史操作对照；不构成投资建议。",
-          "next_action": "核对央行公开市场业务公告；若规模不是 3045 亿元或利率不是 1.25%，判定快讯读数失效并更正。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        },
-        {
-          "id": "1f481119a5051ad8",
-          "title": "恒指开盘涨0.29%，恒生科技指数涨0.01%",
-          "url": "https://www.36kr.com/newsflashes/4101483227170057",
-          "source": "36氪快讯（RSSHub 镜像路由）",
-          "published_at": "2026-12-07T01:24:29Z",
-          "score": 71.97,
-          "category": "market-invest",
-          "cluster_id": "1f481119a5051ad8",
-          "summary": "36氪获悉，恒指开盘涨0.29%，恒生科技指数涨0.01%；有色金属、石油石化、电气设备板块领涨，中国黄金国际涨超4%，远信储能涨超3%，中国石油化工股份涨近1%；半导体、硬件设备、建材板块跌幅居前，智盈科创跌超3%，兆易创新、长飞光纤光缆跌超2%。",
-          "why_matters": "0.29% 与 0.01% 的差异说明大盘与科技板块开盘分化，两项读数可回行情核对。",
-          "fact_anchor": "恒指开盘涨 0.29%、恒生科技指数涨 0.01%，有色金属与石油石化板块领涨，半导体、硬件设备板块跌幅居前",
-          "numbers": [
-            "0.29%",
-            "0.01%"
-          ],
-          "entities": [
-            "恒指",
-            "恒生科技指数"
-          ],
-          "evidence_urls": [
-            "https://www.36kr.com/newsflashes/4101483227170057"
-          ],
-          "impact": "锚定数据基建：开盘快照与收盘数据要分字段标注，避免把时点读数写成全天走势；此处仅作公开数据陈述。",
-          "next_action": "对照当日恒指收盘；若开盘涨幅与快讯不符或尾盘反向，判定为盘中快照、标注时点后入库。",
-          "signal_type": "market-data",
-          "confidence": "fact"
-        },
-        {
-          "id": "e1059cca51b80036",
-          "title": "两市融资余额减少146.47亿元",
-          "url": "https://www.36kr.com/newsflashes/4101447985349635",
-          "source": "36氪快讯（RSSHub 镜像路由）",
-          "published_at": "2026-12-07T00:48:38Z",
-          "score": 71.53,
-          "category": "industry-capital",
-          "cluster_id": "e1059cca51b80036",
-          "summary": "36氪获悉，截至12月4日，上交所融资余额报11456.59亿元，较前一交易日减少63.39亿元；深交所融资余额报10396.58亿元，较前一交易日减少83.08亿元；两市合计21853.17亿元，较前一交易日减少146.47亿元。",
-          "why_matters": "两市合计与沪深分项同时给出，146.47 亿元的日减少额可回交易所数据核对。",
-          "fact_anchor": "上交所融资余额 11456.59 亿元、深交所 10396.58 亿元，两市合计 21853.17 亿元、较前一交易日减少 146.47 亿元",
-          "numbers": [
-            "146.47",
-            "21853.17",
-            "11456.59",
-            "10396.58"
-          ],
-          "entities": [
-            "上交所",
-            "深交所"
-          ],
-          "evidence_urls": [
-            "https://www.36kr.com/newsflashes/4101447985349635"
-          ],
-          "impact": "锚定数据基建：融资余额属于可用数值校验的公开数据，分项与合计要能对账；此处仅作公开数据陈述。",
-          "next_action": "核对交易所融资余额公告；若沪深分项之和不等于 21853.17 亿元或日减少额不符，判定快讯读数失真。",
-          "signal_type": "market-data",
+          "impact": "锚定 skill 与 MCP：词级时间戳、语言自动检测与 on-device / private clouds 三类部署位，可直接作为本地语音转写 skill 的接入检查项。",
+          "next_action": "跑 1 次本机转写：若 450 million parameters 的 Nano 版在无 GPU 机器上处理 1 小时音频超时，则判定本机路径不可行，改走私有云。",
+          "signal_type": "release",
           "confidence": "fact"
         }
       ]
@@ -441,117 +241,266 @@
       "label": "开发者工具与版本",
       "items": [
         {
-          "id": "2785ce5a44910a35",
-          "title": "One Coven per Client: Keeping Accounts, Subscriptions and Repos Apart",
-          "url": "https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n",
-          "source": "DEV Community",
-          "published_at": "2026-12-07T01:48:45Z",
-          "score": 68.95,
+          "id": "1087f03a13c94f0a",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "url": "https://simonwillison.net/2026/Dec/7/llm",
+          "source": "Simon Willison's Weblog",
+          "published_at": "2026-12-07T23:57:32Z",
+          "score": 78.04,
           "category": "dev-tools",
-          "cluster_id": "2785ce5a44910a35",
-          "summary": "I have branches that add features in unrelated repos. Sensible branch names, tidy commits, in repositories that have nothing to do with the feature. My agent has access to many repos, it forgot to confirm which one it was working in, and it got on with the job. Nothing was merged, so the damage was ",
-          "why_matters": "16 个账号与 3.0.0/3.1.0 的版本边界把「账号隔离」量化成可核对的连接数，而非抽象口号。",
-          "fact_anchor": "AICoven 3.0.0 与 3.1.0 按客户隔离 AI 连接与 GitHub、Linear、Google Workspace 账号，解决 agent 在多仓库误用账号问题（共 16 个账号）",
+          "cluster_id": "1087f03a13c94f0a",
+          "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in",
+          "why_matters": "0.32 把推理输出从黑盒变成可落盘的字段，也让本地模型端点不必新装客户端。",
+          "fact_anchor": "Datasette Advent 视频演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误与 Python API，llm openai endpoint 可直连任意兼容端点",
           "numbers": [
-            "16",
-            "3.0.0",
-            "3.1.0"
+            "0.32"
           ],
           "entities": [
-            "AICoven",
-            "GitHub",
-            "Linear",
-            "Google Workspace"
+            "LLM",
+            "Datasette",
+            "OpenAI",
+            "uvx"
           ],
           "evidence_urls": [
-            "https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n"
+            "https://simonwillison.net/2026/Dec/7/llm"
           ],
-          "impact": "锚定 agent 部署与 WinVM：多 client 场景下应按 client 隔离账号与工具连接，避免 agent 顺手用错订阅或仓库。",
-          "next_action": "在测试环境建两个 client 的隔离连接各跑一次；若 agent 仍能跨 client 取用账号，判定隔离失效、不接入真实凭据。",
-          "signal_type": "product",
+          "impact": "锚定 MCP 与 skill：reasoning tokens 若能进 Python API，就能作为自动化链路的可审计字段；uvx 免安装则降低本地 agent 工具的分发成本。",
+          "next_action": "跑 1 次 smoke：若 reasoning tokens 未落盘或 llm openai endpoint 连不上本地 8080 端点，则判定该链路不可用于摘要流水线。",
+          "signal_type": "tutorial",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "615c88c041f5d6ee",
+          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T23:46:01.086000Z",
+          "score": 77.9,
+          "category": "dev-tools",
+          "cluster_id": "615c88c041f5d6ee",
+          "summary": "NASA released seven first images from the Nancy Grace Roman Space Telescope, launched in August to study exoplanets, dark matter, and dark energy. The images include a 10-gigapixel view of the Milky Way center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view ",
+          "why_matters": "10-gigapixel 把「高清」换算成可核算的像素量级，是少数能直接对账的观测读数。",
+          "fact_anchor": "NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图与 Carina Nebula Complex 的十亿像素图",
+          "numbers": [
+            "10-gigapixel"
+          ],
+          "entities": [
+            "NASA",
+            "Nancy Grace Roman Space Telescope",
+            "Carina Nebula Complex"
+          ],
+          "evidence_urls": [
+            "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          ],
+          "impact": "锚定数据基建：单张 10-gigapixel 影像会直接决定分块与索引策略，量值入库必须连单位一起存，否则后续容量估算全部失真。",
+          "next_action": "若单张 10-gigapixel 图切块后索引对象超过 1,000 个，判定全量入库策略不可行，改按金字塔瓦片建索引。",
+          "signal_type": "research",
+          "confidence": "fact"
+        },
+        {
+          "id": "72ab493004d1dbc2",
+          "title": "A distant planetary system may resemble our own in its early stages",
+          "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T23:20:04.302000Z",
+          "score": 76.0,
+          "category": "research-papers",
+          "cluster_id": "72ab493004d1dbc2",
+          "summary": "A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth… 〔Folo分类:重大学术科研突破〕",
+          "why_matters": "370 light-years 是带单位的明确距离，可比性远好于「遥远的系外系统」这类描述。",
+          "fact_anchor": "Southwest Research Institute 主导的研究称 PDS 70 原行星系统与太阳系早期形态相似，该系统距地球 370 light-years",
+          "numbers": [
+            "370 light-years"
+          ],
+          "entities": [
+            "PDS 70",
+            "Southwest Research Institute"
+          ],
+          "evidence_urls": [
+            "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html"
+          ],
+          "impact": "暂无直接影响：系外行星测距与 WorkBuddy / MCP / agent 部署无接口；仅作为带单位量值入库的对照样本，提醒量纲字段不可省。",
+          "next_action": "对照论文原文；若 370 light-years 与 PDS 70 的距离参数不一致，判定快讯读数失真并留痕更正。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "52192d6e5921fb64",
+          "title": "AI circular financing, mapped: is there an AI bubble?",
+          "url": "https://ai-circular-economy.com/",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-08T00:08:07.975000Z",
+          "score": 76.57,
+          "category": "industry-capital",
+          "cluster_id": "52192d6e5921fb64",
+          "summary": "The material maps circular financing in AI, where chipmakers, cloud providers, and labs fund each other, creating a loop of investment. Nvidia funds AI labs, which buy compute from clouds that purchase Nvidia chips. Major examples include Anthropic's record IPO, where suppliers contributed $26 billi",
+          "why_matters": "两笔金额把「互相投资」从形容词变成可对账的条目，比泡沫判断更可回查。",
+          "fact_anchor": "AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称三家央行警示结构复杂不透明",
+          "numbers": [
+            "$26 billion",
+            "$110 billion"
+          ],
+          "entities": [
+            "Nvidia",
+            "Anthropic",
+            "Federal Reserve",
+            "ECB"
+          ],
+          "evidence_urls": [
+            "https://ai-circular-economy.com/"
+          ],
+          "impact": "锚定数据基建与 automation：容量规划要把关联方出资与独立需求分列，否则循环计入会高估真实算力需求；此处仅作公开数据陈述。",
+          "next_action": "对照 3 家央行后续文件；若 $110 billion 未被列为核心风险或金额与原文不符，判定该图谱为单源整理、不进风险台账。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "deep-read",
+      "label": "深度长文",
+      "items": [
+        {
+          "id": "fabceae0910d807d",
+          "title": "This Month in Ladybird – November 2026",
+          "url": "https://ladybird.org/newsletter/2026-11-30",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T17:10:00.672000Z",
+          "score": 75.37,
+          "category": "deep-read",
+          "cluster_id": "fabceae0910d807d",
+          "summary": "Ladybird entered alpha on November 23, 2026, for macOS and Linux, reaching 10,000 daily users within a week. Users submitted 3,762 reports, primarily concerning broken sites and crashes. Lovable and Polar joined as new sponsors. Key updates include WebAuthn for passkeys, macOS page translation, and ",
+          "why_matters": "用户数、报告数与测试增量三项同时给出，比「增长强劲」更能判断 alpha 阶段的真实负载。",
+          "fact_anchor": "Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub",
+          "numbers": [
+            "10,000",
+            "3,762",
+            "20,000"
+          ],
+          "entities": [
+            "Ladybird",
+            "Lovable",
+            "Polar",
+            "WebAuthn",
+            "Rust"
+          ],
+          "evidence_urls": [
+            "https://ladybird.org/newsletter/2026-11-30"
+          ],
+          "impact": "锚定 WinVM 与数据基建：UI/Hub 进程拆分与 C++ 向 Rust 迁移是桥接层解耦的同构案例，可对照评估是否值得重构。",
+          "next_action": "若后续版本的 3,762 份报告数未下降 30% 以上，判定进程拆分的稳定性收益未证实，不列为桥接层必选架构。",
+          "signal_type": "release",
           "confidence": "fact"
         }
       ]
     }
   ],
-  "editor_note": "入选 40 簇、入报 12 条，是严守 v1.1 白名单口径、未放宽任何阈值的结果。剔除 28 簇：纯 HN 热度分条目只有 127、734、779 这类点赞数，无实质正文读数；中山大学 TeamFlowRL、LG 网络攻击、AWS re:Invent 只有标题或日期年份；Innata-0 的型号尾数、BF16 的 16、Datasette Advent Day 6 的期号、★0 星数都不算实质读数；另回避券商观点、DOJ/FBI 调查与地区表述敏感的市场快讯。published_at 元数据不算原文，不得拿年份冒充读数。三处边界最有用。其一，版本号要带协议与边界：oncrew-mcp v1.0.0 附 2025-03-26 协议日期，AICoven 3.0.0/3.1.0 分管不同账号；WinVM 工具清单应同记版本、协议与鉴权方式。其二，可信度要分层：42.8% 出自单条推文标 unverified，34.5% 到 98.0% 是论文自报，633 个码字待同行评审；按原文核对各自样本量，复现不了就不进结论库。其三，市场数字分字段留时点：3045 亿元逆回购、146.47 亿元融资余额减少、0.35% 与 0.29% 都是快照，分项与合计要对账，0 violations 才算通过。单源失败时保留 data/ 中间产物，从失败步骤续跑，不清空重来。",
-  "brief": "今日速览｜入报 12 条，全部带逐字可核验读数；版本号、带单位量值与可核对的市场数据最硬，单源宣称一律标 unverified。\n\nAgent 与工程\n- OpenAI 的 Dot 宣布构造出 A(32,12,15) 码的 633 个码字，超出 Brouwer 表 630 个，并检查 200,028 对组合。核对预印本；若无逐项验证或无法复现，判定未证实。\n- OnCrew 发布 hosted Streamable-HTTP MCP server（v1.0.0、协议 2025-03-26），已接 6,400+ 通电话。用 MCP client 连发现端点；若工具列表与文档不符，判定端点不可用。\n\n模型与研究\n- 一条推文称 Opus 5.5 在企业提示词中 42.8% 比例改动业务指令。找到原始方法复现；若无样本量，维持 unverified。\n- 一位 LessWrong 用户花 715 美元挑战 Pangram 悬赏失败，称 0.0090% 误报率成立。按作者方法复现；若误报率明显更高，不进检测基线。\n\n论文与学术\n- UC Berkeley 与 NVIDIA 论文称用 Claude Opus 5.5 编码代理迭代，11 个单任务成功率从 34.5% 升至 98.0%。下载 arXiv:2612.06252 核对；若只在部分任务成立，判定选择性呈现。\n\n产业与资本（仅公开数据陈述，不构成投资建议）\n- 英伟达以色列数据中心逾 20 万块 GPU、投资超 200 亿美元、耗电 350～500 兆瓦，监管草案拟设 3,000 兆瓦上限。对照草案原文；数字不符则不进容量模型。\n- 袁记食品港股挂牌，发行价 24.48 港元、市值约 32.73 亿港元、发售 1631.23 万股募资约 4 亿港元。对照港交所公告；读数不符即留痕。\n\n市场与投资（仅公开数据陈述）\n- A 股三大指数低开，沪指跌 0.35%、深成指跌 0.9%、创业板指跌 1.28%。对照收盘；方向反转则标注盘中快照。\n- 央行进行 3045 亿元隔夜逆回购，利率 1.25%。核对央行公告；不符即更正。\n- 恒指开盘涨 0.29%、恒生科技涨 0.01%。对照收盘；尾盘反向则标注时点。\n- 上交所融资余额 11456.59 亿元、深交所 10396.58 亿元，两市合计 21853.17 亿元、减少 146.47 亿元。分项之和须等于合计。\n\n开发者工具与版本\n- AICoven 3.0.0/3.1.0 按客户隔离 AI 连接与 GitHub 等账号（共 16 个账号）。建两个 client 各跑一次；若能跨 client 取用，判定隔离失效。\n\n口径说明｜按 v1.1 主动剔除 28 簇：纯 HN 热度分、空摘要、日期年份、型号尾数、期号、★0 星数、媒体名与券商观点里的数字，以及地区表述敏感条目；published_at 等采集元数据不算原文，不放宽任何校验阈值。",
+  "editor_note": "本期最该带走的是一条纪律：无法回原文逐字核对的数字，不进结论库。被剔掉的簇多不是不重要，恰是重要却说不出量：互操作标准、MCP 网关等最贴 WorkBuddy / MCP / A2A / skill 主线的条目，原文一个阿拉伯数字都没有。按口径不进 sections，宁可薄，不把「即将改变行业」写成事实。读数分三类。其一，版本与计数：Violin v4.0.1、LLM 0.32 把推理输出落到 Python API、Ladybird 的 10,000 日活与 3,762 份报告，可抄进 smoke 期望值。其二，部署边界：450 million parameters 的开放权重模型写明 on-device 与词级时间戳，是本地转写 skill 的接入条件；Muse 接入 CarPlay 却不能控制车辆或 iPhone，提醒 agent 部署分开「读写会话」与「调用系统能力」两级权限。其三，成本：agent swarm 标 32.8 万美元、METR 读日志反花约 40 万美元，倒挂更该进容量模型。下一步：采集侧把「原文有数字 + 可复算 + 可证伪阈值」做成三道硬门，补摘要只补被剔除的簇，不放宽校验；WinVM Bridge 双端 setup 先量崩溃报告数再定重构。本期数据覆盖不足（入报远低于 40），是严守口径的结果，不是采集失败。",
+  "brief": "今日主线：能力叙事与可核验读数之间的落差。入选条目全部带原文实质数字，但多数只是版本号、用户数或参数量；规模越大的宣称，越缺可复算的账单。\n\nAgent 与工程｜Violin v4.0.1 的监督式 pentest profile 给 Hermes Agent 一个可打分的评估框架，比演示一次成功案例更可用于选型。Meta 把 Muse 接入 CarPlay，会话从 iPhone 同步，却明确不能控制车辆或手机功能——iOS 26.4 是平台开放的版本锚点，能力边界才是重点。SemiAnalysis 为 OpenAI agent swarm 攻击 Hugging Face 事件标出 1.23 万～32.8 万美元三档成本，并称调查方 METR 读日志反花约 40 万美元；成本倒挂是本期最值得进容量模型的读数，但事件与估算均属单源，标 unverified。\n\n模型与研究｜智源社区转述 Grok 5 曾宣称以 6万亿参数成为最强 AI，现启动 10万亿参数训练，并整合 SpaceX 积累 25年的工程数据；模型仍未发布，两组参数只作宣称处理。Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano，Nano 版 450 million parameters 在开放模型中报出最低词错误率，支持词级时间戳与 on-device / private clouds 部署。\n\n开发者工具与版本｜Datasette Advent 演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误并进 Python API，llm openai endpoint 可直连任意 OpenAI 兼容端点，配合 uvx 免安装即可跑本地模型。\n\n论文与学术｜NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图；Southwest Research Institute 的研究称 PDS 70 距地球 370 light-years。两条量值精确可查，但与本地 agent 主线无接口，仅作量纲入库的对照样本。\n\n产业与资本｜AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称美联储、ECB 与英格兰银行警示结构复杂不透明；仅作公开数据陈述，不构成投资建议。\n\n深度长文｜Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub、把更多 C++ 代码迁到 Rust。三项计数同时给出，是判断工程负载少见的实在材料。\n\n待验证信号：Grok 5 的 10万亿参数训练是否在 2 个季度内落地；agent swarm 三档成本能否用公开单价复算；LLM 0.32 的 reasoning tokens 能否落盘；Transcribe 2 Nano 在无 GPU 机器上能否完成 1 小时转写；Ladybird 的 3,762 份报告数是否随进程拆分下降；10-gigapixel 影像的分块索引是否超过 1,000 个对象。本期数据覆盖不足，是严守白名单口径、主动剔除无实质数字与伪读数簇的结果，未放宽任何阈值。",
   "watch_signals": [
     {
-      "signal": "Dot 633 个码字第三方复现",
-      "threshold": "第三方复现 633 个码字且逐项验证重量 15、汉明距离 12",
-      "judgement": "才判定为有效数学发现，否则留痕为未证实宣称"
+      "signal": "Grok 5 的 10万亿参数训练是否落地",
+      "threshold": "若 2 个季度内无官方训练日志或模型发布，则判定为营销宣称",
+      "judgement": "把 6万亿 / 10万亿两个读数从模型能力基线移除，仅保留为待验证声明"
     },
     {
-      "signal": "Agentic Data Curation 成功率核对",
-      "threshold": "arXiv:2612.06252 的 11 个任务成功率表确为 34.5%→98.0%",
-      "judgement": "判定论文读数可回原文，否则标为选择性呈现"
+      "signal": "agent swarm 三档成本能否被独立复算",
+      "threshold": "若 3 档中任一档无法用公开 API 单价复算到 ±20% 内，则判为不可核验",
+      "judgement": "把 32.8 万美元与 40 万美元降级为单源引述，不进容量模型"
     },
     {
-      "signal": "Opus 5.5 指令改动比例复现",
-      "threshold": "原始方法给出样本量且自测复现 42.8%",
-      "judgement": "判定为可采信读数，否则维持 unverified"
+      "signal": "LLM 0.32 的 reasoning tokens 是否落盘",
+      "threshold": "跑 1 次 smoke：若 reasoning tokens 未写入日志则判定链路不通",
+      "judgement": "不把 reasoning 输出接入自动化摘要链路"
     },
     {
-      "signal": "oncrew-mcp 端点连通",
-      "threshold": "MCP client 发现调用返回与 v1.0.0 文档一致的工具列表",
-      "judgement": "判定 hosted HTTP 路径可接入，否则记为不可用端点"
+      "signal": "Transcribe 2 Nano 的本机转写可行性",
+      "threshold": "若 450 million parameters 的 Nano 版在无 GPU 机器上转写 1 小时音频超时，则判不可行",
+      "judgement": "语音转写改走私有云，不进本地 skill 默认路径"
     },
     {
-      "signal": "AICoven 账号隔离生效",
-      "threshold": "2 个 client 的隔离连接各跑 1 次、agent 无跨 client 取用账号",
-      "judgement": "判定隔离生效，否则不接入真实凭据"
+      "signal": "Ladybird 进程拆分的稳定性收益",
+      "threshold": "若后续版本 3,762 份报告数未下降 30% 以上，则判定收益未证实",
+      "judgement": "不把 UI/Hub 拆分列为桥接层重构的必选项"
     },
     {
-      "signal": "英伟达数据中心读数核对",
-      "threshold": "监管草案含 3,000 兆瓦上限且 200,000 块 GPU 读数一致",
-      "judgement": "判定媒体转述有效，否则不进容量模型"
+      "signal": "循环融资是否转为监管硬约束",
+      "threshold": "若 3 家央行中有 2 家以上把 $110 billion 列为核心风险，则判定口径收紧",
+      "judgement": "容量规划把关联方出资单列风险项，不计入独立需求"
     },
     {
-      "signal": "市场快讯读数对账",
-      "threshold": "沪深融资分项之和等于 21853.17 亿元且指数跌幅与收盘一致",
-      "judgement": "判定快讯读数有效，否则标注为盘中快照"
+      "signal": "10-gigapixel 影像的分块索引成本",
+      "threshold": "若单张 10-gigapixel 图切块后索引对象超过 1,000 个，则判定全量入库不可行",
+      "judgement": "改用金字塔瓦片索引，不按原始像素全量入库"
     }
   ],
   "reference_summary": [
     {
-      "domain": "36kr.com",
-      "count": 5
+      "domain": "dev.to",
+      "count": 1
     },
     {
-      "domain": "dev.to",
-      "count": 2
+      "domain": "macrumors.com",
+      "count": 1
     },
     {
       "domain": "arex-research.com",
-      "count": 2
+      "count": 1
     },
     {
       "domain": "mp.weixin.qq.com",
       "count": 1
     },
     {
-      "domain": "twitter.com",
+      "domain": "cohere.com",
       "count": 1
     },
     {
-      "domain": "lesswrong.com",
+      "domain": "simonwillison.net",
+      "count": 1
+    },
+    {
+      "domain": "theverge.com",
+      "count": 1
+    },
+    {
+      "domain": "phys.org",
+      "count": 1
+    },
+    {
+      "domain": "ai-circular-economy.com",
+      "count": 1
+    },
+    {
+      "domain": "ladybird.org",
       "count": 1
     }
   ],
   "stats": {
-    "sources_ok": 123,
+    "sources_ok": 181,
     "sources_total": 185,
-    "total_items": 456,
-    "clusters": 450,
+    "total_items": 2641,
+    "clusters": 2597,
     "selected": 40,
-    "published_items": 12,
-    "seven_element_pass": 12,
+    "published_items": 10,
+    "seven_element_pass": 10,
     "seven_element_ratio": 1.0,
-    "items_with_numbers": 12,
+    "items_with_numbers": 10,
     "substantive_number_ratio": 1.0,
     "rejected_no_number": 0,
-    "unique_reference_domains": 6
+    "unique_reference_domains": 10
   },
   "quality": {
     "ai_status": "ok",

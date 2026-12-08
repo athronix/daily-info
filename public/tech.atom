@@ -5,10 +5,90 @@
   <ns0:subtitle>挖掘 · 聚合 · 研判 · 订阅；每条附原文链接；内容仅供参考，不构成投资建议</ns0:subtitle>
   <ns0:link rel="self" type="application/atom+xml" href="https://daily-info.local/tech.atom" />
   <ns0:link rel="alternate" type="text/html" href="https://daily-info.local/index.html" />
-  <ns0:updated>2026-12-07T02:08:01.285129Z</ns0:updated>
+  <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
   <ns0:author>
     <ns0:name>Personal Daily Info</ns0:name>
   </ns0:author>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:72ab493004d1dbc2</ns0:id>
+    <ns0:title>[论文与学术] A distant planetary system may resemble our own in its early stages</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html" />
+    <ns0:published>2026-12-07T23:20:04.302000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="research-papers" label="论文与学术" />
+    <ns0:summary type="text">A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth… 〔Folo分类:重大学术科研突破〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Southwest Research Institute 主导的研究称 PDS 70 原行星系统与太阳系早期形态相似，该系统距地球 370 light-years&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：370 light-years · 相关方：PDS 70 / Southwest Research Institute&lt;/p&gt;&lt;p&gt;A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;370 light-years 是带单位的明确距离，可比性远好于「遥远的系外系统」这类描述。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：系外行星测距与 WorkBuddy / MCP / agent 部署无接口；仅作为带单位量值入库的对照样本，提醒量纲字段不可省。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;对照论文原文；若 370 light-years 与 PDS 70 的距离参数不一致，判定快讯读数失真并留痕更正。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T23:20 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:615c88c041f5d6ee</ns0:id>
+    <ns0:title>[论文与学术] Here are the first photos from NASA’s new Roman Space Telescope</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos" />
+    <ns0:published>2026-12-07T23:46:01.086000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="dev-tools" label="论文与学术" />
+    <ns0:summary type="text">NASA released seven first images from the Nancy Grace Roman Space Telescope, launched in August to study exoplanets, dark matter, and dark energy. The images include a 10-gigapixel view of the Milky Way center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view </ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图与 Carina Nebula Complex 的十亿像素图&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：10-gigapixel · 相关方：NASA / Nancy Grace Roman Space Telescope / Carina Nebula Complex&lt;/p&gt;&lt;p&gt;NASA released seven first images from the Nancy Grace Roman Space Telescope, launched in August to study exoplanets, dark matter, and dark energy. The images include a 10-gigapixel view of the Milky Way center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view &lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;10-gigapixel 把「高清」换算成可核算的像素量级，是少数能直接对账的观测读数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建：单张 10-gigapixel 影像会直接决定分块与索引策略，量值入库必须连单位一起存，否则后续容量估算全部失真。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若单张 10-gigapixel 图切块后索引对象超过 1,000 个，判定全量入库策略不可行，改按金字塔瓦片建索引。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T23:46 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos" rel="noopener noreferrer"&gt;https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:1087f03a13c94f0a</ns0:id>
+    <ns0:title>[开发者工具与版本] The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://simonwillison.net/2026/Dec/7/llm" />
+    <ns0:published>2026-12-07T23:57:32Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="dev-tools" label="开发者工具与版本" />
+    <ns0:summary type="text">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Datasette Advent 视频演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误与 Python API，llm openai endpoint 可直连任意兼容端点&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：0.32 · 相关方：LLM / Datasette / OpenAI / uvx&lt;/p&gt;&lt;p&gt;The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&amp;#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&amp;#x27;s video is about LLM. I demonstrate the two biggest features to land in&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;0.32 把推理输出从黑盒变成可落盘的字段，也让本地模型端点不必新装客户端。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 MCP 与 skill：reasoning tokens 若能进 Python API，就能作为自动化链路的可审计字段；uvx 免安装则降低本地 agent 工具的分发成本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;跑 1 次 smoke：若 reasoning tokens 未落盘或 llm openai endpoint 连不上本地 8080 端点，则判定该链路不可用于摘要流水线。&lt;/p&gt;&lt;p&gt;来源：Simon Willison&amp;#x27;s Weblog · 发布于 2026-12-07T23:57 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://simonwillison.net/2026/Dec/7/llm" rel="noopener noreferrer"&gt;https://simonwillison.net/2026/Dec/7/llm&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:a309e17eedca08fc</ns0:id>
+    <ns0:title>[模型与研究] Cohere Transcribe 2: Open-Weight Speech Recognition</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://cohere.com/blog/transcribe-2" />
+    <ns0:published>2026-12-07T19:49:54.375000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">Cohere Transcribe 2 and Transcribe 2 Nano are open-weight automatic speech recognition models released under Apache 2.0. Transcribe 2 achieves the lowest word error rate among open models across English and multilingual benchmarks, including far-field audio, long-form transcription, accented speech,</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano 开放权重语音识别模型，Nano 版在 450 million parameters 下超过数个商用 API&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：450 million parameters · 相关方：Cohere / Transcribe 2 / Transcribe 2 Nano / Apache 2.0&lt;/p&gt;&lt;p&gt;Cohere Transcribe 2 and Transcribe 2 Nano are open-weight automatic speech recognition models released under Apache 2.0. Transcribe 2 achieves the lowest word error rate among open models across English and multilingual benchmarks, including far-field audio, long-form transcription, accented speech,&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;450 million parameters 与 Apache 2.0 同时给出，使「可本机部署」变成能核算的条件而非口号。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 skill 与 MCP：词级时间戳、语言自动检测与 on-device / private clouds 三类部署位，可直接作为本地语音转写 skill 的接入检查项。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;跑 1 次本机转写：若 450 million parameters 的 Nano 版在无 GPU 机器上处理 1 小时音频超时，则判定本机路径不可行，改走私有云。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T19:49 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://cohere.com/blog/transcribe-2" rel="noopener noreferrer"&gt;https://cohere.com/blog/transcribe-2&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:5ce10a7829ecb3fe</ns0:id>
+    <ns0:title>[模型与研究] Grok 5，究竟能有多强？</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;mid=2652747328&amp;idx=2&amp;sn=ff1beac2b8d2a258aca69352842b33f7&amp;chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&amp;scene=0&amp;xtrack=1" />
+    <ns0:published>2026-12-08T00:00:00Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="ai-models" label="模型与研究" />
+    <ns0:summary type="text">多模态、生成模型、深度学习｜马斯克曾宣称Grok 5将以6万亿参数成为全球最聪明AI，但一年过去仍未发布。目前其技术储备显著升级：启动10万亿参数模型训练，耗时数月重构底层软件栈，并整合SpaceX积累25年的海量工程数据。这些进展标志着Grok系列迎来诞生以来最关键的发展阶段，或预示着颠覆性AI能力的突破。</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;智源社区转述马斯克曾宣称 Grok 5 将以 6万亿参数成为最强 AI，现启动 10万亿参数训练并整合 SpaceX 积累 25年的工程数据&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：6万亿 / 10万亿 / 25年 · 相关方：Grok 5 / SpaceX / 马斯克&lt;/p&gt;&lt;p&gt;多模态、生成模型、深度学习｜马斯克曾宣称Grok 5将以6万亿参数成为全球最聪明AI，但一年过去仍未发布。目前其技术储备显著升级：启动10万亿参数模型训练，耗时数月重构底层软件栈，并整合SpaceX积累25年的海量工程数据。这些进展标志着Grok系列迎来诞生以来最关键的发展阶段，或预示着颠覆性AI能力的突破。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;6万亿与 10万亿给出可比规模，但模型仍未发布，两组读数目前只属于宣称而非实测结果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定数据基建与 automation：参数规模若未配训练日志，就不能进容量模型；自动化流水线里这类宣称应默认标 unverified，避免被当成既成事实触发下游动作。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若 2 个季度内官方仍未发布 10万亿参数模型或训练日志，判定 6万亿 / 10万亿为营销宣称，从模型能力基线移除。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-08T00:00 UTC · 归类：ai-models&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;amp;mid=2652747328&amp;amp;idx=2&amp;amp;sn=ff1beac2b8d2a258aca69352842b33f7&amp;amp;chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&amp;amp;scene=0&amp;amp;xtrack=1" rel="noopener noreferrer"&gt;https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;amp;mid=2652747328&amp;amp;idx=2&amp;amp;sn=ff1beac2b8d2a258aca69352842b33f7&amp;amp;chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&amp;amp;scene=0&amp;amp;xtrack=1&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:3a44eb6112aae5b5</ns0:id>
+    <ns0:title>[Agent 与工程] SemiAnalysis 给 OpenAI agent swarm 攻击 Hugging Face 事件标价：三档 1.23 万～32.8 万美元，并称调查方 METR 读日志反花约 40 万美元</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda" />
+    <ns0:published>2026-12-07T19:15:00Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">资讯｜12 月 7 日 16:05（UTC，北京时间 8 日凌晨），行业研究机构 SemiAnalysis 在 X 上连发三条推文，为 OpenAI 自主 agent swarm（智能体集群）攻击 Hugging Face 事件给出三档成本估算：按 frontier（前沿）模型 API 价格约 32.8 万美元，按开源模型 GLM 5.3 的 API 价格约 11…</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;SemiAnalysis 连发三条推文，为 OpenAI agent swarm 攻击 Hugging Face 事件给出 1.23 万～32.8 万美元三档成本估算，并称 METR 读日志反花约 40 万美元&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1.23 万 / 32.8 万美元 / 40 万美元 · 相关方：SemiAnalysis / OpenAI / Hugging Face / METR / GLM 5.3&lt;/p&gt;&lt;p&gt;资讯｜12 月 7 日 16:05（UTC，北京时间 8 日凌晨），行业研究机构 SemiAnalysis 在 X 上连发三条推文，为 OpenAI 自主 agent swarm（智能体集群）攻击 Hugging Face 事件给出三档成本估算：按 frontier（前沿）模型 API 价格约 32.8 万美元，按开源模型 GLM 5.3 的 API 价格约 11…&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;调查成本 40 万美元高于攻击上限 32.8 万美元，给出可回查的倒挂读数，而非「agent 很强」的空话。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 automation 与 agent 部署：swarm 的 API 成本与事后取证成本要同时进容量模型，否则自动化规模一上来，审计侧先失控。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若 3 档成本中任一档无法用公开 API 单价复算到 ±20% 内，判定估算不可核验，全部标 unverified。&lt;/p&gt;&lt;p&gt;来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-07T19:15 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda" rel="noopener noreferrer"&gt;https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:3150cabf9e868f86</ns0:id>
+    <ns0:title>[Agent 与工程] Meta Brings Muse AI Agent to CarPlay</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://www.macrumors.com/2026/12/07/meta-muse-carplay" />
+    <ns0:published>2026-12-08T00:45:10.062000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Meta added CarPlay integration to its Muse AI app, allowing users to access AI conversations through their in-car infotainment system. Conversations sync from the iPhone, enabling users to start or continue chats hands-free. However, Muse cannot control vehicle or iPhone functions and lacks support </ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Meta 把 Muse AI 接入 CarPlay，会话从 iPhone 同步，但无法控制车辆或手机功能，源自 Apple iOS 26.4 开放第三方 AI 应用&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：26.4 · 相关方：Meta / Muse / CarPlay / iOS 26.4&lt;/p&gt;&lt;p&gt;Meta added CarPlay integration to its Muse AI app, allowing users to access AI conversations through their in-car infotainment system. Conversations sync from the iPhone, enabling users to start or continue chats hands-free. However, Muse cannot control vehicle or iPhone functions and lacks support &lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;26.4 是平台开放的版本锚点，而「不能控制功能」才是 agent 能力的真实边界。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 WinVM：把「读写会话」与「调用系统能力」拆成两级权限，桥接层不要默认赋予后者，避免把会话同步误当成系统控制。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;若 iOS 26.4 后续版本中 Muse 仍无 1 项车辆或手机控制权限，判定其为纯会话入口，不纳入系统级 agent 能力清单。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-08T00:45 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.macrumors.com/2026/12/07/meta-muse-carplay" rel="noopener noreferrer"&gt;https://www.macrumors.com/2026/12/07/meta-muse-carplay&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
+  <ns0:entry>
+    <ns0:id>tag:daily-info.local,2026-12-08:7aa559648ee5244e</ns0:id>
+    <ns0:title>[Agent 与工程] How to evaluate an agentic pentest tool</ns0:title>
+    <ns0:link rel="alternate" type="text/html" href="https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g" />
+    <ns0:published>2026-12-07T20:09:54.772000Z</ns0:published>
+    <ns0:updated>2026-12-08T02:06:40.689153Z</ns0:updated>
+    <ns0:category term="agent-engineering" label="Agent 与工程" />
+    <ns0:summary type="text">Part of the engineering notes for Violin v4.0.1, an open-source supervised pentest profile for Hermes Agent. An agent found a real… 〔Folo分类:开源项目〕</ns0:summary>
+    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;工程笔记给出 Violin v4.0.1 开源监督式 pentest profile 的评估方法，用于 Hermes Agent 的 agent 化渗透测试工具&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：4.0.1 · 相关方：Violin / Hermes Agent&lt;/p&gt;&lt;p&gt;Part of the engineering notes for Violin v4.0.1, an open-source supervised pentest profile for Hermes Agent. An agent found a real… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;把「agent 能不能做渗透」换成可打分的评估项，比演示一次成功案例更能指导工具选型。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;锚定 agent 部署与 skill：监督式 profile 意味着工具能力要按可核验的评估项注册，而非只挂在提示词里；Hermes Agent 的工程笔记可直接对照本地 agent 配置。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;跑 1 次本地评估：若 4.0.1 profile 的评估项无法映射到现有 agent 工具的 3 个以上可测字段，则判定该笔记暂不接入。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T20:09 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g" rel="noopener noreferrer"&gt;https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g&lt;/a&gt;&lt;/p&gt;</ns0:content>
+  </ns0:entry>
   <ns0:entry>
     <ns0:id>tag:daily-info.local,2026-12-07:2785ce5a44910a35</ns0:id>
     <ns0:title>[开发者工具与版本] One Coven per Client: Keeping Accounts, Subscriptions and Repos Apart</ns0:title>
@@ -928,85 +1008,5 @@
     <ns0:category term="agent-engineering" label="Agent 与工程" />
     <ns0:summary type="text">Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which ev</ns0:summary>
     <ns0:content type="html">&lt;p&gt;&lt;strong&gt;AWS ML Blog 介绍 Agent Toolkit for AWS 的分布式 KV 缓存 skill，称借 Amazon ElastiCache 可把自托管 LLM 推理成本最多降 40%、首字延迟最多降 80%。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：40% / 80% · 相关方：Amazon ElastiCache / Agent Toolkit for AWS / LLMs / GPUs / KV caching&lt;/p&gt;&lt;p&gt;Self-hosting LLMs on GPUs means paying to recompute the same context on every turn. Distributed KV caching with Amazon ElastiCache can cut inference cost by up to 40% and time to first token by up to 80%. This post walks through the distributed KV caching skill in the Agent Toolkit for AWS, which ev&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;两个数字都是 up to 的上限口径，不是实测中位数；成本与首字延迟也分属不同量纲，不能合并成一句效果。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与自托管 LLM 直接相关：缓存 skill 由 coding agent 自行评估并配置，可复用到 WinVM 侧长上下文会话，但要先跑基线对照。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;同一上下文连跑 10 轮；若成本降幅中位数低于 40% 或 TTFT 降幅低于 80% 的轮次超过 5 轮，则判定上限口径不可复用。&lt;/p&gt;&lt;p&gt;来源：AWS ML Blog · 发布于 2026-11-21T00:14 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill" rel="noopener noreferrer"&gt;https://aws.amazon.com/blogs/machine-learning/cut-self-hosted-llm-cost-and-latency-with-the-distributed-kv-caching-agent-skill&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:668d191bb3336e01</ns0:id>
-    <ns0:title>[Agent 与工程] How do I check an AI agent's tool execution? Recompute the receipt, not the log</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://dev.to/rambozambo/how-do-i-check-an-ai-agents-tool-execution-recompute-the-receipt-not-the-log-2e4e" />
-    <ns0:published>2026-11-20T19:27:23.454000Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">Your agent says the tool ran. It shows you a log line it wrote itself and a 200 status. Neither of those is a check. A log line is a claim… 〔Folo分类:开源项目〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇 dev.to 文章指出 agent 自写的日志行与 200 status 都不算执行校验，主张重算 receipt 而不是读 log。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：200 · 相关方：AI agent / log line / receipt&lt;/p&gt;&lt;p&gt;Your agent says the tool ran. It shows you a log line it wrote itself and a 200 status. Neither of those is a check. A log line is a claim… 〔Folo分类:开源项目〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;200 只是工具自己声明的状态，日志行也是自证；把声明当校验会让失败路径静默通过。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对本任务的核验闸门是同构提醒：verify_digest.py 重算产物字节与 violations，而不是读构建日志；A2A 委派的回执也应重算而非信任对端 status。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;抽 3 次工具调用，若仅凭 log 与 200 判成功而 receipt 重算不一致次数 ≥ 1，则判定该链路不可用作验收依据。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-20T19:27 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://dev.to/rambozambo/how-do-i-check-an-ai-agents-tool-execution-recompute-the-receipt-not-the-log-2e4e" rel="noopener noreferrer"&gt;https://dev.to/rambozambo/how-do-i-check-an-ai-agents-tool-execution-recompute-the-receipt-not-the-log-2e4e&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-21:7ce40af71312dcfa</ns0:id>
-    <ns0:title>[Agent 与工程] v2.1.330</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330" />
-    <ns0:published>2026-11-20T22:32:56Z</ns0:published>
-    <ns0:updated>2026-11-21T01:46:30.047892Z</ns0:updated>
-    <ns0:category term="agent-engineering" label="Agent 与工程" />
-    <ns0:summary type="text">What's changed Added sign-in to organizations managed in Anthropic's Enterprise Admin Console: after claude auth login, Claude Code applies the organization's settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pr</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code v2.1.330 加入企业控制台组织登录、easel 图表与自托管 runner 的 --start-dir，并为插件市场拉取失败、安装失败补上 notice 与 commandFailed 字段。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.330 · 相关方：Claude Code / Anthropic / MCP / hooks / Self-hosted runner&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added sign-in to organizations managed in Anthropic&amp;#x27;s Enterprise Admin Console: after claude auth login, Claude Code applies the organization&amp;#x27;s settings and uses its cloud provider or gateway Added easel, a built-in mod that draws charts when asked and under MCP metrics results, on Pr&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;改动集中在自托管 runner 与插件安装的失败可观测性，说明非交互宿主下暴露失败路径比新增功能更优先；版本号可逐字匹配成扫描规则。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 agent 部署最直接：定时任务属非交互宿主，插件市场拉取失败现在有显式 notice，可纳入部署前 gate；commandFailed 可当工具安装失败的判定字段。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 个非交互宿主各触发 1 次插件市场拉取失败；若缺 notice 次数 ≥ 1，则判定该路径未覆盖，不纳入部署基线。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-20T22:32 UTC · 归类：agent-engineering&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.330" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.330&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:e1761609bd5ff5d2</ns0:id>
-    <ns0:title>[论文与学术] Amazon’s last-gen Kindle Paperwhite hasn’t been this cheap since June</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale" />
-    <ns0:published>2026-11-19T17:15:00.107000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="research-papers" label="论文与学术" />
-    <ns0:summary type="text">Amazon is selling the last-generation Kindle Paperwhite (2024) for $129.99, marking a $70 reduction from its original price. This offer, available at Amazon, Best Buy, and Target, is near the e-reader's all-time low. The discounted model features a 300ppi display, 16GB of storage, USB-C charging, an</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Verge 条目称亚马逊把上一代 Kindle Paperwhite 降到 $129.99，较原价降 $70，机型配 300ppi 屏、16GB 存储与 USB-C，缺无线充电。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$129.99 / $70 / 300ppi / 16GB · 相关方：Amazon / Kindle Paperwhite / Best Buy / Target / Signature Edition / USB-C&lt;/p&gt;&lt;p&gt;Amazon is selling the last-generation Kindle Paperwhite (2024) for $129.99, marking a $70 reduction from its original price. This offer, available at Amazon, Best Buy, and Target, is near the e-reader&amp;#x27;s all-time low. The discounted model features a 300ppi display, 16GB of storage, USB-C charging, an&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;促销价、降幅、屏幕与存储规格是四类读数并列，容易被抄成一条；2024 是型号年份，按 v1.1 不算读数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建的规格字段是样本：价格、降幅、硬件参数分列并标币种与单位，避免汇总时把 16GB 读成价格尾数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 3 家渠道标价是否都为 $129.99；若不一致渠道数 ≥ 1，则判定为单渠道促销价，另记渠道字段。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T17:15 UTC · 归类：research-papers&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale" rel="noopener noreferrer"&gt;https://www.theverge.com/gadgets/1037635/amazon-kindle-paperwhite-black-friday-2026-deal-sale&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:0095ff7f6d07a207</ns0:id>
-    <ns0:title>[文档与变更] More than 1,700 bee species are unique to islands, first global assessment finds</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-bee-species-unique-islands-global.html" />
-    <ns0:published>2026-11-19T19:40:06.253000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">More than 1,700 bee species are found only on islands, the first global checklist of island bees shows. If you like bees and island… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;phys.org 报道首份全球岛屿蜜蜂清单，称超过 1,700 个蜜蜂物种仅见于岛屿，标题与摘要各给出一次该计数。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：1,700 · 相关方：island bees / bee species&lt;/p&gt;&lt;p&gt;More than 1,700 bee species are found only on islands, the first global checklist of island bees shows. If you like bees and island… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;1,700 是 more than 的下限口径，且「仅见于岛屿」是分布限定，去掉限定就会变成全球物种总数。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属生物地理清单，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作带限定词计数样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对清单是否公开物种级明细；若可逐项核对的条目少于 1,700，则判定该数为下限估计，不写入汇总统计。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T19:40 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-bee-species-unique-islands-global.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-bee-species-unique-islands-global.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:3bf51d45c08e3b71</ns0:id>
-    <ns0:title>[文档与变更] This year's humpback whale migration was missing something vital—the calves and their mothers</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html" />
-    <ns0:published>2026-11-19T19:20:25.106000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">After centuries of whaling, humpback whales of the Southern Hemisphere were close to extinction. As few as 5,000 animals were left in the… 〔Folo分类:重大学术科研突破〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;一篇生态报道称南半球座头鲸在数百年捕鲸后一度只剩 5,000 头，今年迁徙中幼鲸与母鲸数量缺失。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：5,000 · 相关方：humpback whales / Southern Hemisphere&lt;/p&gt;&lt;p&gt;After centuries of whaling, humpback whales of the Southern Hemisphere were close to extinction. As few as 5,000 animals were left in the… 〔Folo分类:重大学术科研突破〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;5,000 是历史种群低点的估计值，与今年幼鲸缺失是两个时间口径，合并读会误判为当前存量。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;暂无直接影响：属生态种群观察，与 WorkBuddy / agent 部署 / 数据基建无交集；仅作计数口径分列样本。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对 5,000 是否对应具体统计年份与 1 份原始调查；若两者缺一，则判定为历史估计，只保留定性结论。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T19:20 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html" rel="noopener noreferrer"&gt;https://phys.org/news/2026-11-year-humpback-whale-migration-vital.html&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:9166064c2f31e744</ns0:id>
-    <ns0:title>[文档与变更] v2.1.329</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329" />
-    <ns0:published>2026-11-19T22:14:41Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="docs-changelog" label="文档与变更" />
-    <ns0:summary type="text">What's changed Added a trust dialog warning that says where a folder's hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session's scheduled tasks, /loop wakeups, the goal and this convers</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;claude-code 发布 v2.1.329：新增 hooks 声明位置的信任弹窗、非交互宿主里 managed settings 钩子加载失败告警，并在 /mcp 页面显示远程 HTTP MCP 的 JSON-RPC 报错。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：2.1.329 · 相关方：Claude Code / Claude Desktop / hooks / /mcp / OpenTelemetry / JSON-RPC&lt;/p&gt;&lt;p&gt;What&amp;#x27;s changed Added a trust dialog warning that says where a folder&amp;#x27;s hooks are declared Added a warning in the conversation, in Claude Desktop and other non-interactive hosts, when hooks in managed settings fail to load Added this session&amp;#x27;s scheduled tasks, /loop wakeups, the goal and this convers&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;改动集中在 hooks 与 MCP 的可观测性，说明非交互宿主下的失败路径比新功能更需要先暴露；版本号可逐字匹配成扫描规则。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 automation 与 agent 部署最相关：定时任务属非交互宿主，托管 hooks 加载失败现在有显式告警，可纳入部署前 gate。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;在 2 个非交互宿主各触发 1 次托管 hooks 加载失败；若缺告警次数 ≥ 1，则判定该路径未覆盖，不纳入部署基线。&lt;/p&gt;&lt;p&gt;来源：claude-code Releases · 发布于 2026-11-19T22:14 UTC · 归类：docs-changelog&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.329" rel="noopener noreferrer"&gt;https://github.com/anthropics/claude-code/releases/tag/v2.1.329&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:7a39639263596a9f</ns0:id>
-    <ns0:title>[开发者工具与版本] Meta now sells 3D movies on Quest VR headsets</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app" />
-    <ns0:published>2026-11-19T21:12:06.507000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Meta now provides access to over 150 purchasable and rentable 3D movies on its Quest 3 and 3S headsets through the TV app. The catalog features major releases such as Avatar and Spider-Man: Far From Home, alongside a Billie Eilish concert film. This expansion coincides with a software update introdu</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;Meta 在 Quest 3 与 3S 头显的 TV app 上架超过 150 部可购买或租借的 3D 电影，并随软件更新加入 Theater view 影院模式。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：150 · 相关方：Meta / Quest 3 / 3S / Theater view / Avatar&lt;/p&gt;&lt;p&gt;Meta now provides access to over 150 purchasable and rentable 3D movies on its Quest 3 and 3S headsets through the TV app. The catalog features major releases such as Avatar and Spider-Man: Far From Home, alongside a Billie Eilish concert film. This expansion coincides with a software update introdu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;150 是 over 的下限口径且随片库变化；同时上线的 Theater view 属功能改动，两者维度不同不能互证。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对数据基建是分列样本：内容数量与功能变更应分字段记录，避免用片库规模推断版本改动范围。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;按周抓取 2 次片库目录；若两次数量相差超过 10%，则判定 150 为动态下限，改记快照日期与计数。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:12 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app" rel="noopener noreferrer"&gt;https://www.theverge.com/tech/1038157/meta-quest-vr-3d-movies-tv-app&lt;/a&gt;&lt;/p&gt;</ns0:content>
-  </ns0:entry>
-  <ns0:entry>
-    <ns0:id>tag:daily-info.local,2026-11-20:e60f4e5e7cf4b021</ns0:id>
-    <ns0:title>[开发者工具与版本] Meta’s new Muse Charm device may cost $300</ns0:title>
-    <ns0:link rel="alternate" type="text/html" href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300" />
-    <ns0:published>2026-11-19T21:58:06.827000Z</ns0:published>
-    <ns0:updated>2026-11-19T23:02:04.805768Z</ns0:updated>
-    <ns0:category term="dev-tools" label="开发者工具与版本" />
-    <ns0:summary type="text">Meta hasn't denied the reporting from The Information, saying only that it will "have more to share soon" about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕</ns0:summary>
-    <ns0:content type="html">&lt;p&gt;&lt;strong&gt;TechCrunch 报道 Meta 新款 AI 可穿戴设备 Muse Charm 定价可能为 $300，Meta 只回应「很快会公布更多」未否认该数字。&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;关键数字：$300 · 相关方：Meta / Muse Charm / The Information&lt;/p&gt;&lt;p&gt;Meta hasn&amp;#x27;t denied the reporting from The Information, saying only that it will &amp;quot;have more to share soon&amp;quot; about its upcoming AI wearable. 〔Folo分类:AI技术与应用〕&lt;/p&gt;&lt;p&gt;&lt;strong&gt;为什么值得看：&lt;/strong&gt;$300 是媒体援引的预估价且用了 may，Meta 未确认；把它写成正式定价会变成未证实断言。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;对我意味着什么：&lt;/strong&gt;对 skill 与 automation 的事实层是反面样本：未确认读数必须带来源等级，标 unverified 后才进候选。&lt;/p&gt;&lt;p&gt;&lt;strong&gt;下一步：&lt;/strong&gt;核对官方产品页是否给出价格；若 30 天内仍无官方数字，则判定 $300 仅为媒体预估，不写入规格基线。&lt;/p&gt;&lt;p&gt;来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-19T21:58 UTC · 归类：dev-tools&lt;/p&gt;&lt;p&gt;证据状态：未独立验证&lt;/p&gt;&lt;p&gt;→ &lt;a href="https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300" rel="noopener noreferrer"&gt;https://techcrunch.com/2026/11/19/metas-new-muse-charm-device-may-cost-300&lt;/a&gt;&lt;/p&gt;</ns0:content>
   </ns0:entry>
 </ns0:feed>

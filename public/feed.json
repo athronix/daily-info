@@ -7,6 +7,196 @@
   "language": "zh-CN",
   "items": [
     {
+      "id": "tag:daily-info.local,2026-12-08:fabceae0910d807d",
+      "url": "https://ladybird.org/newsletter/2026-11-30",
+      "title": "This Month in Ladybird – November 2026",
+      "summary": "Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub — 用户数、报告数与测试增量三项同时给出，比「增长强劲」更能判断 alpha 阶段的真实负载。",
+      "content_html": "<p><strong>Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub</strong></p><p>关键数字：10,000 / 3,762 / 20,000 · 相关方：Ladybird / Lovable / Polar / WebAuthn / Rust</p><p>Ladybird entered alpha on November 23, 2026, for macOS and Linux, reaching 10,000 daily users within a week. Users submitted 3,762 reports, primarily concerning broken sites and crashes. Lovable and Polar joined as new sponsors. Key updates include WebAuthn for passkeys, macOS page translation, and </p><p><strong>为什么值得看：</strong>用户数、报告数与测试增量三项同时给出，比「增长强劲」更能判断 alpha 阶段的真实负载。</p><p><strong>对我意味着什么：</strong>锚定 WinVM 与数据基建：UI/Hub 进程拆分与 C++ 向 Rust 迁移是桥接层解耦的同构案例，可对照评估是否值得重构。</p><p><strong>下一步：</strong>若后续版本的 3,762 份报告数未下降 30% 以上，判定进程拆分的稳定性收益未证实，不列为桥接层必选架构。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T17:10 UTC · 归类：deep-read</p><p>→ <a href=\"https://ladybird.org/newsletter/2026-11-30\" rel=\"noopener noreferrer\">https://ladybird.org/newsletter/2026-11-30</a></p>",
+      "date_published": "2026-12-07T17:10:00.672000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "deep-read",
+        "深度长文"
+      ],
+      "_daily_info": {
+        "score": 75.37,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "fabceae0910d807d",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:52192d6e5921fb64",
+      "url": "https://ai-circular-economy.com/",
+      "title": "AI circular financing, mapped: is there an AI bubble?",
+      "summary": "AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称三家央行警示结构复杂不透明 — 两笔金额把「互相投资」从形容词变成可对账的条目，比泡沫判断更可回查。",
+      "content_html": "<p><strong>AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称三家央行警示结构复杂不透明</strong></p><p>关键数字：$26 billion / $110 billion · 相关方：Nvidia / Anthropic / Federal Reserve / ECB</p><p>The material maps circular financing in AI, where chipmakers, cloud providers, and labs fund each other, creating a loop of investment. Nvidia funds AI labs, which buy compute from clouds that purchase Nvidia chips. Major examples include Anthropic&#x27;s record IPO, where suppliers contributed $26 billi</p><p><strong>为什么值得看：</strong>两笔金额把「互相投资」从形容词变成可对账的条目，比泡沫判断更可回查。</p><p><strong>对我意味着什么：</strong>锚定数据基建与 automation：容量规划要把关联方出资与独立需求分列，否则循环计入会高估真实算力需求；此处仅作公开数据陈述。</p><p><strong>下一步：</strong>对照 3 家央行后续文件；若 $110 billion 未被列为核心风险或金额与原文不符，判定该图谱为单源整理、不进风险台账。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-08T00:08 UTC · 归类：industry-capital</p><p>→ <a href=\"https://ai-circular-economy.com/\" rel=\"noopener noreferrer\">https://ai-circular-economy.com/</a></p>",
+      "date_published": "2026-12-08T00:08:07.975000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "industry-capital",
+        "产业与资本"
+      ],
+      "_daily_info": {
+        "score": 76.57,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "52192d6e5921fb64",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:72ab493004d1dbc2",
+      "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
+      "title": "A distant planetary system may resemble our own in its early stages",
+      "summary": "Southwest Research Institute 主导的研究称 PDS 70 原行星系统与太阳系早期形态相似，该系统距地球 370 light-years — 370 light-years 是带单位的明确距离，可比性远好于「遥远的系外系统」这类描述。",
+      "content_html": "<p><strong>Southwest Research Institute 主导的研究称 PDS 70 原行星系统与太阳系早期形态相似，该系统距地球 370 light-years</strong></p><p>关键数字：370 light-years · 相关方：PDS 70 / Southwest Research Institute</p><p>A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth… 〔Folo分类:重大学术科研突破〕</p><p><strong>为什么值得看：</strong>370 light-years 是带单位的明确距离，可比性远好于「遥远的系外系统」这类描述。</p><p><strong>对我意味着什么：</strong>暂无直接影响：系外行星测距与 WorkBuddy / MCP / agent 部署无接口；仅作为带单位量值入库的对照样本，提醒量纲字段不可省。</p><p><strong>下一步：</strong>对照论文原文；若 370 light-years 与 PDS 70 的距离参数不一致，判定快讯读数失真并留痕更正。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T23:20 UTC · 归类：research-papers</p><p>→ <a href=\"https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html\" rel=\"noopener noreferrer\">https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html</a></p>",
+      "date_published": "2026-12-07T23:20:04.302000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "research-papers",
+        "论文与学术"
+      ],
+      "_daily_info": {
+        "score": 76.0,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "72ab493004d1dbc2",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:615c88c041f5d6ee",
+      "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+      "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+      "summary": "NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图与 Carina Nebula Complex 的十亿像素图 — 10-gigapixel 把「高清」换算成可核算的像素量级，是少数能直接对账的观测读数。",
+      "content_html": "<p><strong>NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图与 Carina Nebula Complex 的十亿像素图</strong></p><p>关键数字：10-gigapixel · 相关方：NASA / Nancy Grace Roman Space Telescope / Carina Nebula Complex</p><p>NASA released seven first images from the Nancy Grace Roman Space Telescope, launched in August to study exoplanets, dark matter, and dark energy. The images include a 10-gigapixel view of the Milky Way center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view </p><p><strong>为什么值得看：</strong>10-gigapixel 把「高清」换算成可核算的像素量级，是少数能直接对账的观测读数。</p><p><strong>对我意味着什么：</strong>锚定数据基建：单张 10-gigapixel 影像会直接决定分块与索引策略，量值入库必须连单位一起存，否则后续容量估算全部失真。</p><p><strong>下一步：</strong>若单张 10-gigapixel 图切块后索引对象超过 1,000 个，判定全量入库策略不可行，改按金字塔瓦片建索引。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T23:46 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos\" rel=\"noopener noreferrer\">https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos</a></p>",
+      "date_published": "2026-12-07T23:46:01.086000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "dev-tools",
+        "论文与学术"
+      ],
+      "_daily_info": {
+        "score": 77.9,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "615c88c041f5d6ee",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:1087f03a13c94f0a",
+      "url": "https://simonwillison.net/2026/Dec/7/llm",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "summary": "Datasette Advent 视频演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误与 Python API，llm openai endpoint 可直连任意兼容端点 — 0.32 把推理输出从黑盒变成可落盘的字段，也让本地模型端点不必新装客户端。",
+      "content_html": "<p><strong>Datasette Advent 视频演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误与 Python API，llm openai endpoint 可直连任意兼容端点</strong></p><p>关键数字：0.32 · 相关方：LLM / Datasette / OpenAI / uvx</p><p>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I&#x27;ve expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today&#x27;s video is about LLM. I demonstrate the two biggest features to land in</p><p><strong>为什么值得看：</strong>0.32 把推理输出从黑盒变成可落盘的字段，也让本地模型端点不必新装客户端。</p><p><strong>对我意味着什么：</strong>锚定 MCP 与 skill：reasoning tokens 若能进 Python API，就能作为自动化链路的可审计字段；uvx 免安装则降低本地 agent 工具的分发成本。</p><p><strong>下一步：</strong>跑 1 次 smoke：若 reasoning tokens 未落盘或 llm openai endpoint 连不上本地 8080 端点，则判定该链路不可用于摘要流水线。</p><p>来源：Simon Willison&#x27;s Weblog · 发布于 2026-12-07T23:57 UTC · 归类：dev-tools</p><p>→ <a href=\"https://simonwillison.net/2026/Dec/7/llm\" rel=\"noopener noreferrer\">https://simonwillison.net/2026/Dec/7/llm</a></p>",
+      "date_published": "2026-12-07T23:57:32Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "dev-tools",
+        "开发者工具与版本"
+      ],
+      "_daily_info": {
+        "score": 78.04,
+        "source": "Simon Willison's Weblog",
+        "cluster_id": "1087f03a13c94f0a",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:a309e17eedca08fc",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "summary": "Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano 开放权重语音识别模型，Nano 版在 450 million parameters 下超过数个商用 API — 450 million parameters 与 Apache 2.0 同时给出，使「可本机部署」变成能核算的条件而非口号。",
+      "content_html": "<p><strong>Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano 开放权重语音识别模型，Nano 版在 450 million parameters 下超过数个商用 API</strong></p><p>关键数字：450 million parameters · 相关方：Cohere / Transcribe 2 / Transcribe 2 Nano / Apache 2.0</p><p>Cohere Transcribe 2 and Transcribe 2 Nano are open-weight automatic speech recognition models released under Apache 2.0. Transcribe 2 achieves the lowest word error rate among open models across English and multilingual benchmarks, including far-field audio, long-form transcription, accented speech,</p><p><strong>为什么值得看：</strong>450 million parameters 与 Apache 2.0 同时给出，使「可本机部署」变成能核算的条件而非口号。</p><p><strong>对我意味着什么：</strong>锚定 skill 与 MCP：词级时间戳、语言自动检测与 on-device / private clouds 三类部署位，可直接作为本地语音转写 skill 的接入检查项。</p><p><strong>下一步：</strong>跑 1 次本机转写：若 450 million parameters 的 Nano 版在无 GPU 机器上处理 1 小时音频超时，则判定本机路径不可行，改走私有云。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T19:49 UTC · 归类：ai-models</p><p>→ <a href=\"https://cohere.com/blog/transcribe-2\" rel=\"noopener noreferrer\">https://cohere.com/blog/transcribe-2</a></p>",
+      "date_published": "2026-12-07T19:49:54.375000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "ai-models",
+        "模型与研究"
+      ],
+      "_daily_info": {
+        "score": 75.32,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "a309e17eedca08fc",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:5ce10a7829ecb3fe",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747328&idx=2&sn=ff1beac2b8d2a258aca69352842b33f7&chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&scene=0&xtrack=1",
+      "title": "Grok 5，究竟能有多强？",
+      "summary": "智源社区转述马斯克曾宣称 Grok 5 将以 6万亿参数成为最强 AI，现启动 10万亿参数训练并整合 SpaceX 积累 25年的工程数据 — 6万亿与 10万亿给出可比规模，但模型仍未发布，两组读数目前只属于宣称而非实测结果。",
+      "content_html": "<p><strong>智源社区转述马斯克曾宣称 Grok 5 将以 6万亿参数成为最强 AI，现启动 10万亿参数训练并整合 SpaceX 积累 25年的工程数据</strong></p><p>关键数字：6万亿 / 10万亿 / 25年 · 相关方：Grok 5 / SpaceX / 马斯克</p><p>多模态、生成模型、深度学习｜马斯克曾宣称Grok 5将以6万亿参数成为全球最聪明AI，但一年过去仍未发布。目前其技术储备显著升级：启动10万亿参数模型训练，耗时数月重构底层软件栈，并整合SpaceX积累25年的海量工程数据。这些进展标志着Grok系列迎来诞生以来最关键的发展阶段，或预示着颠覆性AI能力的突破。</p><p><strong>为什么值得看：</strong>6万亿与 10万亿给出可比规模，但模型仍未发布，两组读数目前只属于宣称而非实测结果。</p><p><strong>对我意味着什么：</strong>锚定数据基建与 automation：参数规模若未配训练日志，就不能进容量模型；自动化流水线里这类宣称应默认标 unverified，避免被当成既成事实触发下游动作。</p><p><strong>下一步：</strong>若 2 个季度内官方仍未发布 10万亿参数模型或训练日志，判定 6万亿 / 10万亿为营销宣称，从模型能力基线移除。</p><p>来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-08T00:00 UTC · 归类：ai-models</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;mid=2652747328&amp;idx=2&amp;sn=ff1beac2b8d2a258aca69352842b33f7&amp;chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&amp;scene=0&amp;xtrack=1\" rel=\"noopener noreferrer\">https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&amp;mid=2652747328&amp;idx=2&amp;sn=ff1beac2b8d2a258aca69352842b33f7&amp;chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&amp;scene=0&amp;xtrack=1</a></p>",
+      "date_published": "2026-12-08T00:00:00Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "ai-models",
+        "模型与研究"
+      ],
+      "_daily_info": {
+        "score": 78.07,
+        "source": "智源社区 · 最新分享（匿名 API）",
+        "cluster_id": "5ce10a7829ecb3fe",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:3a44eb6112aae5b5",
+      "url": "https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda",
+      "title": "SemiAnalysis 给 OpenAI agent swarm 攻击 Hugging Face 事件标价：三档 1.23 万～32.8 万美元，并称调查方 METR 读日志反花约 40 万美元",
+      "summary": "SemiAnalysis 连发三条推文，为 OpenAI agent swarm 攻击 Hugging Face 事件给出 1.23 万～32.8 万美元三档成本估算，并称 METR 读日志反花约 40 万美元 — 调查成本 40 万美元高于攻击上限 32.8 万美元，给出可回查的倒挂读数，而非「agent 很强」的空话。",
+      "content_html": "<p><strong>SemiAnalysis 连发三条推文，为 OpenAI agent swarm 攻击 Hugging Face 事件给出 1.23 万～32.8 万美元三档成本估算，并称 METR 读日志反花约 40 万美元</strong></p><p>关键数字：1.23 万 / 32.8 万美元 / 40 万美元 · 相关方：SemiAnalysis / OpenAI / Hugging Face / METR / GLM 5.3</p><p>资讯｜12 月 7 日 16:05（UTC，北京时间 8 日凌晨），行业研究机构 SemiAnalysis 在 X 上连发三条推文，为 OpenAI 自主 agent swarm（智能体集群）攻击 Hugging Face 事件给出三档成本估算：按 frontier（前沿）模型 API 价格约 32.8 万美元，按开源模型 GLM 5.3 的 API 价格约 11…</p><p><strong>为什么值得看：</strong>调查成本 40 万美元高于攻击上限 32.8 万美元，给出可回查的倒挂读数，而非「agent 很强」的空话。</p><p><strong>对我意味着什么：</strong>锚定 automation 与 agent 部署：swarm 的 API 成本与事后取证成本要同时进容量模型，否则自动化规模一上来，审计侧先失控。</p><p><strong>下一步：</strong>若 3 档成本中任一档无法用公开 API 单价复算到 ±20% 内，判定估算不可核验，全部标 unverified。</p><p>来源：智源社区 · 最新分享（匿名 API） · 发布于 2026-12-07T19:15 UTC · 归类：agent-engineering</p><p>证据状态：未独立验证</p><p>→ <a href=\"https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda\" rel=\"noopener noreferrer\">https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda</a></p>",
+      "date_published": "2026-12-07T19:15:00Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "agent-engineering",
+        "Agent 与工程"
+      ],
+      "_daily_info": {
+        "score": 76.56,
+        "source": "智源社区 · 最新分享（匿名 API）",
+        "cluster_id": "3a44eb6112aae5b5",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:3150cabf9e868f86",
+      "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay",
+      "title": "Meta Brings Muse AI Agent to CarPlay",
+      "summary": "Meta 把 Muse AI 接入 CarPlay，会话从 iPhone 同步，但无法控制车辆或手机功能，源自 Apple iOS 26.4 开放第三方 AI 应用 — 26.4 是平台开放的版本锚点，而「不能控制功能」才是 agent 能力的真实边界。",
+      "content_html": "<p><strong>Meta 把 Muse AI 接入 CarPlay，会话从 iPhone 同步，但无法控制车辆或手机功能，源自 Apple iOS 26.4 开放第三方 AI 应用</strong></p><p>关键数字：26.4 · 相关方：Meta / Muse / CarPlay / iOS 26.4</p><p>Meta added CarPlay integration to its Muse AI app, allowing users to access AI conversations through their in-car infotainment system. Conversations sync from the iPhone, enabling users to start or continue chats hands-free. However, Muse cannot control vehicle or iPhone functions and lacks support </p><p><strong>为什么值得看：</strong>26.4 是平台开放的版本锚点，而「不能控制功能」才是 agent 能力的真实边界。</p><p><strong>对我意味着什么：</strong>锚定 agent 部署与 WinVM：把「读写会话」与「调用系统能力」拆成两级权限，桥接层不要默认赋予后者，避免把会话同步误当成系统控制。</p><p><strong>下一步：</strong>若 iOS 26.4 后续版本中 Muse 仍无 1 项车辆或手机控制权限，判定其为纯会话入口，不纳入系统级 agent 能力清单。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-08T00:45 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://www.macrumors.com/2026/12/07/meta-muse-carplay\" rel=\"noopener noreferrer\">https://www.macrumors.com/2026/12/07/meta-muse-carplay</a></p>",
+      "date_published": "2026-12-08T00:45:10.062000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "agent-engineering",
+        "Agent 与工程"
+      ],
+      "_daily_info": {
+        "score": 77.02,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "3150cabf9e868f86",
+        "ai_status": "ok"
+      }
+    },
+    {
+      "id": "tag:daily-info.local,2026-12-08:7aa559648ee5244e",
+      "url": "https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g",
+      "title": "How to evaluate an agentic pentest tool",
+      "summary": "工程笔记给出 Violin v4.0.1 开源监督式 pentest profile 的评估方法，用于 Hermes Agent 的 agent 化渗透测试工具 — 把「agent 能不能做渗透」换成可打分的评估项，比演示一次成功案例更能指导工具选型。",
+      "content_html": "<p><strong>工程笔记给出 Violin v4.0.1 开源监督式 pentest profile 的评估方法，用于 Hermes Agent 的 agent 化渗透测试工具</strong></p><p>关键数字：4.0.1 · 相关方：Violin / Hermes Agent</p><p>Part of the engineering notes for Violin v4.0.1, an open-source supervised pentest profile for Hermes Agent. An agent found a real… 〔Folo分类:开源项目〕</p><p><strong>为什么值得看：</strong>把「agent 能不能做渗透」换成可打分的评估项，比演示一次成功案例更能指导工具选型。</p><p><strong>对我意味着什么：</strong>锚定 agent 部署与 skill：监督式 profile 意味着工具能力要按可核验的评估项注册，而非只挂在提示词里；Hermes Agent 的工程笔记可直接对照本地 agent 配置。</p><p><strong>下一步：</strong>跑 1 次本地评估：若 4.0.1 profile 的评估项无法映射到现有 agent 工具的 3 个以上可测字段，则判定该笔记暂不接入。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-12-07T20:09 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g\" rel=\"noopener noreferrer\">https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g</a></p>",
+      "date_published": "2026-12-07T20:09:54.772000Z",
+      "date_modified": "2026-12-08T02:06:40.689153Z",
+      "tags": [
+        "agent-engineering",
+        "Agent 与工程"
+      ],
+      "_daily_info": {
+        "score": 78.52,
+        "source": "Folo 订阅池基线（人工筛选信源）",
+        "cluster_id": "7aa559648ee5244e",
+        "ai_status": "ok"
+      }
+    },
+    {
       "id": "tag:daily-info.local,2026-12-07:2785ce5a44910a35",
       "url": "https://dev.to/lepapillonterrible/one-coven-per-client-keeping-accounts-subscriptions-and-repos-apart-j7n",
       "title": "One Coven per Client: Keeping Accounts, Subscriptions and Repos Apart",
@@ -1713,196 +1903,6 @@
         "score": 76.46,
         "source": "Folo 订阅池基线（人工筛选信源）",
         "cluster_id": "9fdfb6028ef485a4",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:80c5781889137f6e",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-      "title": "v0.40.19",
-      "summary": "ollama 发布 v0.40.19，变更含 inkling2 短历史加速与 conv snapshots、mlxrunner 的 Engram 缓冲压缩及 llama-server 提升。 — 0.40.19 与 0.40.18 是能逐字锁定的发布号，但清单只有 PR 编号与条目名，没给短历史加速的基准数值或回归结果。",
-      "content_html": "<p><strong>ollama 发布 v0.40.19，变更含 inkling2 短历史加速与 conv snapshots、mlxrunner 的 Engram 缓冲压缩及 llama-server 提升。</strong></p><p>关键数字：0.40.19 / 0.40.18 / 0.40.19-rc0 · 相关方：inkling2 / mlxrunner / llama-server / Engram / @pdevine</p><p>What&#x27;s Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog: v0.40.18...v0.40.19-rc0</p><p><strong>为什么值得看：</strong>0.40.19 与 0.40.18 是能逐字锁定的发布号，但清单只有 PR 编号与条目名，没给短历史加速的基准数值或回归结果。</p><p><strong>对我意味着什么：</strong>对 agent 部署的本地推理层直接相关：llama-server 提升与 Engram 缓冲压缩会改变会话恢复行为，升级前要核对现有快照格式是否被静默改写。</p><p><strong>下一步：</strong>在 2 个环境各跑 1 次会话恢复 smoke，若 0.40.18 升到 0.40.19 后 conv snapshots 解析失败 ≥ 1 次，则判定暂缓升级并固定旧版。</p><p>来源：ollama Releases · 发布于 2026-11-27T21:47 UTC · 归类：docs-changelog</p><p>→ <a href=\"https://github.com/ollama/ollama/releases/tag/v0.40.19\" rel=\"noopener noreferrer\">https://github.com/ollama/ollama/releases/tag/v0.40.19</a></p>",
-      "date_published": "2026-11-27T21:47:32Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "docs-changelog",
-        "文档与变更"
-      ],
-      "_daily_info": {
-        "score": 75.12,
-        "source": "ollama Releases",
-        "cluster_id": "80c5781889137f6e",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:e82de17fd6964e62",
-      "url": "https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html",
-      "title": "New technologies help Natural History Museum uncover 92 species in its transformed gardens",
-      "summary": "英国自然历史博物馆用新技术在其改造后的花园中记录到 92 个物种，作为伦敦城市野生动物研究的新结果。 — 92 是能逐字锁定的计数，但摘要被截断在 Among the 92 之后，没给物种名录、采样周期与鉴定方法，计数口径无法复算。",
-      "content_html": "<p><strong>英国自然历史博物馆用新技术在其改造后的花园中记录到 92 个物种，作为伦敦城市野生动物研究的新结果。</strong></p><p>关键数字：92 · 相关方：Natural History Museum / South Kensington / London</p><p>The Natural History Museum&#x27;s transformed gardens in South Kensington are revealing new insights into London&#x27;s urban wildlife. Among the 92… 〔Folo分类:重大学术科研突破〕</p><p><strong>为什么值得看：</strong>92 是能逐字锁定的计数，但摘要被截断在 Among the 92 之后，没给物种名录、采样周期与鉴定方法，计数口径无法复算。</p><p><strong>对我意味着什么：</strong>对数据基建的采集口径有借鉴：一个被截断的摘要只能留下计数、留不下维度，正是无数字诊断清单要补上游摘要的典型样本。</p><p><strong>下一步：</strong>对照博物馆清单核对 92 个物种的名录与采样窗口，若缺任一项或计数偏差 ≥ 1 个物种，则判定只留事实层、不进结论。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T00:20 UTC · 归类：docs-changelog</p><p>→ <a href=\"https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html\" rel=\"noopener noreferrer\">https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html</a></p>",
-      "date_published": "2026-11-28T00:20:07.729000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "docs-changelog",
-        "文档与变更"
-      ],
-      "_daily_info": {
-        "score": 77.95,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "e82de17fd6964e62",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:6fe4630731dae525",
-      "url": "https://www.yankodesign.com/2026/11/27/fotorgears-209-retro-camera-brings-back-the-waist-level-viewfinder-with-a-13mp-sony-sensor",
-      "title": "FotorGear’s $209 Retro Camera brings back the waist-level viewfinder with a 13MP Sony sensor",
-      "summary": "FotorGear 推出 $209 复古相机，带回腰平取景器并配 13MP Sony 传感器，此前主营 iPhone 外接镜头与手柄。 — $209 与 13MP 是带单位的定价与规格，但摘要截断在镜头与手柄处，没给传感器尺寸或实拍样张，规格无法复核。",
-      "content_html": "<p><strong>FotorGear 推出 $209 复古相机，带回腰平取景器并配 13MP Sony 传感器，此前主营 iPhone 外接镜头与手柄。</strong></p><p>关键数字：$209 / 13MP · 相关方：FotorGear / Sony / iPhone</p><p>For years, FotorGear’s whole business was convincing your iPhone it was a camera. The Hong Kong brand built clip-on lenses, grips, and a… 〔Folo分类:新奇产品〕</p><p><strong>为什么值得看：</strong>$209 与 13MP 是带单位的定价与规格，但摘要截断在镜头与手柄处，没给传感器尺寸或实拍样张，规格无法复核。</p><p><strong>对我意味着什么：</strong>对 WinVM 与 agent 部署暂无直接影响：消费硬件参数不涉及 MCP、A2A 或 skill 接口；保留作金额与规格双量纲的白名单正例。</p><p><strong>下一步：</strong>对照 2 份产品页核对 $209 与 13MP，若任一读数不一致或缺传感器尺寸 ≥ 1 项，则判定只留事实层、不进规格台账。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-28T00:30 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.yankodesign.com/2026/11/27/fotorgears-209-retro-camera-brings-back-the-waist-level-viewfinder-with-a-13mp-sony-sensor\" rel=\"noopener noreferrer\">https://www.yankodesign.com/2026/11/27/fotorgears-209-retro-camera-brings-back-the-waist-level-viewfinder-with-a-13mp-sony-sensor</a></p>",
-      "date_published": "2026-11-28T00:30:55.764000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "dev-tools",
-        "开发者工具与版本"
-      ],
-      "_daily_info": {
-        "score": 76.48,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "6fe4630731dae525",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:78335544791dd222",
-      "url": "https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale",
-      "title": "Many of our favorite Blu-ray movies are over 50 percent off for Black Friday",
-      "summary": "The Verge 汇总 Black Friday 蓝光碟促销，称多部 4K Blu-ray 标题折扣超过 50 percent，并列出 Amazon 等零售渠道。 — 50 percent 是带单位的折扣幅度，但 over 与 more than 都是下界表述，没给原价、SKU 数与统计窗口，折扣率无法复算。",
-      "content_html": "<p><strong>The Verge 汇总 Black Friday 蓝光碟促销，称多部 4K Blu-ray 标题折扣超过 50 percent，并列出 Amazon 等零售渠道。</strong></p><p>关键数字：50 percent · 相关方：Blu-ray / Amazon / Criterion</p><p>For Black Friday, numerous Blu-ray and 4K Blu-ray titles are discounted by more than 50 percent. Recommended deals include *Blade Runner 2049*, *The Lord of the Rings* trilogy, *Interstellar*, *Seven Samurai*, and *The Matrix* collection. Retailers such as Amazon, Barnes &amp; Noble, Best Buy, Criterion</p><p><strong>为什么值得看：</strong>50 percent 是带单位的折扣幅度，但 over 与 more than 都是下界表述，没给原价、SKU 数与统计窗口，折扣率无法复算。</p><p><strong>对我意味着什么：</strong>对 automation 暂无直接影响：属消费促销导购，不涉及 MCP、A2A、skill 或 WinVM 接口；仅作为带单位百分比的白名单正例保留。</p><p><strong>下一步：</strong>抽 3 个 SKU 核对标价与原价，若实际折扣与 50 percent 偏差超过 5 个百分点，则判定该幅度仅为营销下界、不进读数表。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-27T23:30 UTC · 归类：dev-tools</p><p>→ <a href=\"https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale\" rel=\"noopener noreferrer\">https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale</a></p>",
-      "date_published": "2026-11-27T23:30:00.904000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "dev-tools",
-        "开发者工具与版本"
-      ],
-      "_daily_info": {
-        "score": 77.36,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "78335544791dd222",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:8eeebe88ed523328",
-      "url": "https://dev.to/hacksgr/jpexs-free-flash-decompiler-2660-51e6",
-      "title": "JPEXS Free Flash Decompiler 26.6.0",
-      "summary": "JPEXS Free Flash Decompiler 发布 26.6.0 版，仍是 Jindra Petřík 维护的开源跨平台 Windows 工具。 — 26.6.0 是能写进依赖台账的发布号，但摘要截断在 for Windows 被省略，没给变更清单或兼容范围，升级依据不足。",
-      "content_html": "<p><strong>JPEXS Free Flash Decompiler 发布 26.6.0 版，仍是 Jindra Petřík 维护的开源跨平台 Windows 工具。</strong></p><p>关键数字：26.6.0 · 相关方：JPEXS Free Flash Decompiler / Jindra Petřík</p><p>JPEXS Free Flash Decompiler version 26.6.0 is now available. Created by Jindra Petřík, this open-source cross-platform tool for Windows… 〔Folo分类:开源项目〕</p><p><strong>为什么值得看：</strong>26.6.0 是能写进依赖台账的发布号，但摘要截断在 for Windows 被省略，没给变更清单或兼容范围，升级依据不足。</p><p><strong>对我意味着什么：</strong>对 dev-tools 版本台账相关：发布号可作为锁定键，但 skill 与 automation 若依赖该工具解析产物，缺变更清单就不能只凭版本号拉最新。</p><p><strong>下一步：</strong>对照 2 个发布源核对 26.6.0 的变更清单，若缺条目或版本号不一致 ≥ 1 处，则固定当前版本、不进自动升级白名单。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-27T23:46 UTC · 归类：dev-tools</p><p>→ <a href=\"https://dev.to/hacksgr/jpexs-free-flash-decompiler-2660-51e6\" rel=\"noopener noreferrer\">https://dev.to/hacksgr/jpexs-free-flash-decompiler-2660-51e6</a></p>",
-      "date_published": "2026-11-27T23:46:21.970000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "dev-tools",
-        "开发者工具与版本"
-      ],
-      "_daily_info": {
-        "score": 77.55,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "8eeebe88ed523328",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:8645365d203bf584",
-      "url": "https://www.macrumors.com/2026/11/27/m6-and-proled-macbook-pro-black-friday",
-      "title": "Apple's M6 and PROLED MacBook Pro Reach New Low Prices for Black Friday",
-      "summary": "MacRumors 汇总 Black Friday 的 MacBook Pro 降价：14 英寸 M6 款减 $250、16GB/1TB 配置报 $1,749，16 英寸款最多减 $327。 — 五个读数都带单位且能逐字复核，但 $250 与 $327 是降幅、$1,749 是成交价、24GB 与 48GB 是内存规格，量纲混排会读错。",
-      "content_html": "<p><strong>MacRumors 汇总 Black Friday 的 MacBook Pro 降价：14 英寸 M6 款减 $250、16GB/1TB 配置报 $1,749，16 英寸款最多减 $327。</strong></p><p>关键数字：$250 / $1,749 / $327 / 24GB / 48GB · 相关方：Apple / MacBook Pro / Amazon / PROLED</p><p>For Black Friday, Amazon offers significant discounts on Apple’s new MacBook Pro lineup. The 14-inch M6 model is available for $250 off, with the entry-level 16GB/1TB configuration priced at $1,749. Meanwhile, the 16-inch MacBook Pro featuring a PROLED XDR display receives discounts of up to $327. T</p><p><strong>为什么值得看：</strong>五个读数都带单位且能逐字复核，但 $250 与 $327 是降幅、$1,749 是成交价、24GB 与 48GB 是内存规格，量纲混排会读错。</p><p><strong>对我意味着什么：</strong>对数据基建的字段分列有借鉴：降幅、成交价与规格三类值同处一段，正是白名单校验要逐项绑定单位、禁止跨列合计的样本。</p><p><strong>下一步：</strong>抽 2 个配置核价，若 $1,749 与 $250 之和不等于原价、或 24GB 与 48GB 在 2 份页面不一致 ≥ 1 处，则判定字段错位。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-27T17:27 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://www.macrumors.com/2026/11/27/m6-and-proled-macbook-pro-black-friday\" rel=\"noopener noreferrer\">https://www.macrumors.com/2026/11/27/m6-and-proled-macbook-pro-black-friday</a></p>",
-      "date_published": "2026-11-27T17:27:01.754000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "agent-engineering",
-        "Agent 与工程"
-      ],
-      "_daily_info": {
-        "score": 73.65,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "8645365d203bf584",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-28:f15a140c90bbe9a9",
-      "url": "https://dev.to/avivgerzhue/i-scanned-48-popular-mcp-server-and-skillmd-repos-69-had-a-security-finding-35d2",
-      "title": "I scanned 48 popular MCP server and SKILL.md repos. 69% had a security finding",
-      "summary": "dev.to 作者扫描 48 个热门 MCP server 与 SKILL.md 仓库，报告 69% 存在安全发现，指向 agent 写码时把密钥带进仓库。 — 48 与 69% 是能回标题逐字核对的抽样口径，但摘要被截断，没给扫描规则、误报率与发现分级，比例无法复算。",
-      "content_html": "<p><strong>dev.to 作者扫描 48 个热门 MCP server 与 SKILL.md 仓库，报告 69% 存在安全发现，指向 agent 写码时把密钥带进仓库。</strong></p><p>关键数字：48 / 69% · 相关方：MCP server / SKILL.md / secret</p><p>AI agents write code fast and skip the boring parts, like checking whether a secret ended up in the repo. MCP servers and SKILL.md files are… 〔Folo分类:开源项目〕</p><p><strong>为什么值得看：</strong>48 与 69% 是能回标题逐字核对的抽样口径，但摘要被截断，没给扫描规则、误报率与发现分级，比例无法复算。</p><p><strong>对我意味着什么：</strong>直接命中 skill 与 MCP 部署面：若自建 SKILL.md 仓库沿用同一生成流程，密钥入库风险就是可复现的，应把凭据扫描提到提交前闸门。</p><p><strong>下一步：</strong>复扫 48 个仓库，若可复现的安全发现少于 33 个或误报超过 5 个，则判定 69% 口径不成立、不进 skill 仓库的准入基线。</p><p>来源：Folo 订阅池基线（人工筛选信源） · 发布于 2026-11-27T22:50 UTC · 归类：agent-engineering</p><p>→ <a href=\"https://dev.to/avivgerzhue/i-scanned-48-popular-mcp-server-and-skillmd-repos-69-had-a-security-finding-35d2\" rel=\"noopener noreferrer\">https://dev.to/avivgerzhue/i-scanned-48-popular-mcp-server-and-skillmd-repos-69-had-a-security-finding-35d2</a></p>",
-      "date_published": "2026-11-27T22:50:53.388000Z",
-      "date_modified": "2026-11-28T02:36:46.200180Z",
-      "tags": [
-        "agent-engineering",
-        "Agent 与工程"
-      ],
-      "_daily_info": {
-        "score": 79.92,
-        "source": "Folo 订阅池基线（人工筛选信源）",
-        "cluster_id": "f15a140c90bbe9a9",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-27:102960ba67d82f48",
-      "url": "https://www.36kr.com/newsflashes/4087290979383682",
-      "title": "两市融资余额减少156.93亿元",
-      "summary": "36氪披露截至 11 月 26 日两市融资余额：上交所报 11010.7亿元、深交所报 9975.21亿元、合计 20985.91亿元，较前一交易日减少 156.93亿元。 — 五个读数都带单位且能逐字复核，但摘要只给单日变动，没有成交额或余额占比，无法判断这是趋势拐点还是日常噪声。",
-      "content_html": "<p><strong>36氪披露截至 11 月 26 日两市融资余额：上交所报 11010.7亿元、深交所报 9975.21亿元、合计 20985.91亿元，较前一交易日减少 156.93亿元。</strong></p><p>关键数字：156.93亿元 / 11010.7亿元 / 9975.21亿元 / 20985.91亿元 / 79.43亿元 · 相关方：36氪 / 上交所 / 深交所 / 融资余额</p><p>36氪获悉，截至11月26日，上交所融资余额报11010.7亿元，较前一交易日减少79.43亿元；深交所融资余额报9975.21亿元，较前一交易日减少77.5亿元；两市合计20985.91亿元，较前一交易日减少156.93亿元。</p><p><strong>为什么值得看：</strong>五个读数都带单位且能逐字复核，但摘要只给单日变动，没有成交额或余额占比，无法判断这是趋势拐点还是日常噪声。</p><p><strong>对我意味着什么：</strong>对唯一事实源的数值自洽检查有用：同一指标在标题、分市场与合计三处重复出现，正好可验证 digest 投影有没有把 156.93亿元 重复计数。</p><p><strong>下一步：</strong>用当日 items.csv 核对 11010.7亿元 加 9975.21亿元 是否等于 20985.91亿元、79.43亿元 加 77.5亿元 是否等于 156.93亿元，任一偏差 &gt; 0.01亿元 则判定上游字段错位。</p><p>来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-27T00:47 UTC · 归类：industry-capital</p><p>→ <a href=\"https://www.36kr.com/newsflashes/4087290979383682\" rel=\"noopener noreferrer\">https://www.36kr.com/newsflashes/4087290979383682</a></p>",
-      "date_published": "2026-11-27T00:47:23Z",
-      "date_modified": "2026-11-27T01:58:17.875356Z",
-      "tags": [
-        "industry-capital",
-        "市场与投资"
-      ],
-      "_daily_info": {
-        "score": 71.75,
-        "source": "36氪快讯（RSSHub 镜像路由）",
-        "cluster_id": "102960ba67d82f48",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-27:5234682e5c298bc1",
-      "url": "https://www.36kr.com/newsflashes/4087235380902533",
-      "title": "英国央行下调银行资本要求",
-      "summary": "英国央行完成审查后下调银行资本要求：规模最大的本土业务型银行下调 60个基点，英国主要银行整体下调 30个基点，改革获金融政策委员会支持。 — 60个基点 与 30个基点 是带量纲的监管调整，但摘要没给生效日、覆盖银行名单与资本充足率基线，无法复算释放规模。",
-      "content_html": "<p><strong>英国央行完成审查后下调银行资本要求：规模最大的本土业务型银行下调 60个基点，英国主要银行整体下调 30个基点，改革获金融政策委员会支持。</strong></p><p>关键数字：60个基点 / 30个基点 · 相关方：英国央行 / 金融政策委员会 / 新华财经</p><p>英国央行周四表示，在完成一项审查后，决定下调规模最大的本土业务型银行的资本要求。审查发现，英国本土业务占比较高的银行受到现行资本监管规则的影响尤为明显，承受的监管负担不成比例。这项改革获得英国央行金融政策委员会的支持。根据调整方案，规模最大的英国本土业务型银行的资本要求将下调60个基点，英国主要银行整体的资本要求则将下调30个基点。 （新华财经）</p><p><strong>为什么值得看：</strong>60个基点 与 30个基点 是带量纲的监管调整，但摘要没给生效日、覆盖银行名单与资本充足率基线，无法复算释放规模。</p><p><strong>对我意味着什么：</strong>对 agent 部署与自动化暂无直接影响：属境外银行监管口径变更，不涉及 MCP、A2A、skill 或 WinVM 接口；只作为带单位读数的白名单正例保留。</p><p><strong>下一步：</strong>对照 2 份披露核对 60个基点 与 30个基点 分别对应的银行范围，若定义不一致 ≥ 1 处，则判定该读数只留事实层、不进结论。</p><p>来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-27T00:40 UTC · 归类：industry-capital</p><p>→ <a href=\"https://www.36kr.com/newsflashes/4087235380902533\" rel=\"noopener noreferrer\">https://www.36kr.com/newsflashes/4087235380902533</a></p>",
-      "date_published": "2026-11-27T00:40:38Z",
-      "date_modified": "2026-11-27T01:58:17.875356Z",
-      "tags": [
-        "industry-capital",
-        "产业与资本"
-      ],
-      "_daily_info": {
-        "score": 71.67,
-        "source": "36氪快讯（RSSHub 镜像路由）",
-        "cluster_id": "5234682e5c298bc1",
-        "ai_status": "ok"
-      }
-    },
-    {
-      "id": "tag:daily-info.local,2026-11-27:443eeaddf9df4cb9",
-      "url": "https://www.36kr.com/newsflashes/4087243556665737",
-      "title": "新一代通信网建设“施工图”出炉，三大细分产业驶入发展“快车道”",
-      "summary": "工业和信息化部、国家网信办、国家发展改革委联合印发《新一代通信网建设实施方案》，以「432」框架布局四张网、三项能力、两大支撑，测算未来五年撬动约 7万亿元市场规模。 — 7万亿元 是带「据测算」前缀的规模预测，不是已发生投资额；摘要没给测算方法、分年拆解与投资主体，规模数字无法复算。",
-      "content_html": "<p><strong>工业和信息化部、国家网信办、国家发展改革委联合印发《新一代通信网建设实施方案》，以「432」框架布局四张网、三项能力、两大支撑，测算未来五年撬动约 7万亿元市场规模。</strong></p><p>关键数字：7万亿元 · 相关方：工业和信息化部 / 国家网信办 / 国家发展改革委 / 新一代通信网建设实施方案 / 卫星互联网</p><p>11月26日，工业和信息化部、国家网信办、国家发展改革委联合印发《新一代通信网建设实施方案》，以“432”框架布局四张网、三项能力、两大支撑，明确提出以5G-A/6G、万兆光网、卫星互联网为核心支撑，将新一代通信网重新定义为经济社会运行的“神经系统”。据测算，未来五年新一代通信网建设将撬动约7万亿元市场规模，成为扩大有效投资、稳定经济大盘的重要抓手。据了解，6G、低空经济、卫星直连手机等赛道被提及，有望为产业链发展打开新增长空间。（上证报）</p><p><strong>为什么值得看：</strong>7万亿元 是带「据测算」前缀的规模预测，不是已发生投资额；摘要没给测算方法、分年拆解与投资主体，规模数字无法复算。</p><p><strong>对我意味着什么：</strong>对数据基建的网络假设有间接意义：万兆光网与卫星互联网是跨机同步与远程 VM 的底层承载，但方案未给企业侧接入时点，暂不调整 WinVM Bridge 的链路预算。</p><p><strong>下一步：</strong>对照方案原文核对 7万亿元 的测算口径，若缺测算方法或分年拆解 ≥ 1 项，则判定只记录规划事实、不据此改容量规划。</p><p>来源：36氪快讯（RSSHub 镜像路由） · 发布于 2026-11-27T00:58 UTC · 归类：industry-capital</p><p>→ <a href=\"https://www.36kr.com/newsflashes/4087243556665737\" rel=\"noopener noreferrer\">https://www.36kr.com/newsflashes/4087243556665737</a></p>",
-      "date_published": "2026-11-27T00:58:49Z",
-      "date_modified": "2026-11-27T01:58:17.875356Z",
-      "tags": [
-        "industry-capital",
-        "产业与资本"
-      ],
-      "_daily_info": {
-        "score": 73.49,
-        "source": "36氪快讯（RSSHub 镜像路由）",
-        "cluster_id": "443eeaddf9df4cb9",
         "ai_status": "ok"
       }
     }

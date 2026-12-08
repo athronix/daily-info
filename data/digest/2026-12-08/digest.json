@@ -1,0 +1,522 @@
+{
+  "date": "2026-12-08",
+  "headline": "今日可核验的增量集中在版本与成本：规模宣称仍欠一份可复算的账单",
+  "headline_short": "今日可核验的增量集中在版本与成本：规模宣称仍欠一份可复算",
+  "lead": "今日入选条目全带原文实质读数，但分量不同：Cohere 的 Nano 版是 450 million parameters，Ladybird 一周 10,000 日活、3,762 份报告，都能回查工程进度；另一端，Grok 5 的 6万亿与 10万亿参数仍属未发布宣称，agent swarm 被标出 1.23 万～32.8 万美元、调查方反花约 40 万美元。张力在此：叙事越宏大，越缺可复算的账单；能进流水线的反倒是版本号与计数。",
+  "generated_at": "2026-12-08T02:06:40.689153Z",
+  "themes": [
+    {
+      "title": "成本先于能力被明码标价",
+      "why": "swarm 攻击成本、取证成本与开源 pentest profile 的评估项，都在给 agent 能力标注可核算的边界；能力叙事本身反而没有读数。",
+      "cluster_ids": [
+        "3a44eb6112aae5b5",
+        "7aa559648ee5244e",
+        "52192d6e5921fb64"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "能落地的只剩版本与参数",
+      "why": "互操作标准与 MCP 网关类条目原文一个数字都没有，被口径挡在报外；真正留下的硬凭据是 0.32、26.4 与 450 million parameters。",
+      "cluster_ids": [
+        "1087f03a13c94f0a",
+        "3150cabf9e868f86",
+        "a309e17eedca08fc"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "规模宣称必须配可证伪阈值",
+      "why": "6万亿 / 10万亿参数、三档 agent 成本与两笔循环融资金额都足够大，但缺一份可复算的账单就只能标 unverified 或待核。",
+      "cluster_ids": [
+        "5ce10a7829ecb3fe",
+        "3a44eb6112aae5b5",
+        "52192d6e5921fb64"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "版本号是工程进度的硬凭据",
+      "why": "4.0.1 与 0.32 是发布事实，10,000 / 3,762 / 20,000 是负载事实，都可以写进 smoke 用例的期望值，不依赖任何解读。",
+      "cluster_ids": [
+        "7aa559648ee5244e",
+        "1087f03a13c94f0a",
+        "fabceae0910d807d"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "开放权重把部署推回本机",
+      "why": "Transcribe 2 的 on-device / private clouds、LLM 0.32 的免安装端点与 Ladybird 的本地进程拆分，都把控制权从托管侧移回工程侧。",
+      "cluster_ids": [
+        "a309e17eedca08fc",
+        "1087f03a13c94f0a",
+        "fabceae0910d807d"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "资本闭环终于有了对账数字",
+      "why": "$26 billion 与 $110 billion 让「互相出资」变成可核对的条目，但关联方出资必须与独立需求分列，否则容量模型会自我放大。",
+      "cluster_ids": [
+        "52192d6e5921fb64",
+        "3a44eb6112aae5b5",
+        "5ce10a7829ecb3fe"
+      ],
+      "verified_by": 3
+    },
+    {
+      "title": "可核验量值不等于工程价值",
+      "why": "10-gigapixel 与 370 light-years 都精确可查，却与本地 agent 主线无接口；量值合格只是入报门槛，不是入结论库的理由。",
+      "cluster_ids": [
+        "615c88c041f5d6ee",
+        "72ab493004d1dbc2",
+        "fabceae0910d807d"
+      ],
+      "verified_by": 3
+    }
+  ],
+  "sections": [
+    {
+      "key": "agent-engineering",
+      "label": "Agent 与工程",
+      "items": [
+        {
+          "id": "7aa559648ee5244e",
+          "title": "How to evaluate an agentic pentest tool",
+          "url": "https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T20:09:54.772000Z",
+          "score": 78.52,
+          "category": "agent-engineering",
+          "cluster_id": "7aa559648ee5244e",
+          "summary": "Part of the engineering notes for Violin v4.0.1, an open-source supervised pentest profile for Hermes Agent. An agent found a real… 〔Folo分类:开源项目〕",
+          "why_matters": "把「agent 能不能做渗透」换成可打分的评估项，比演示一次成功案例更能指导工具选型。",
+          "fact_anchor": "工程笔记给出 Violin v4.0.1 开源监督式 pentest profile 的评估方法，用于 Hermes Agent 的 agent 化渗透测试工具",
+          "numbers": [
+            "4.0.1"
+          ],
+          "entities": [
+            "Violin",
+            "Hermes Agent"
+          ],
+          "evidence_urls": [
+            "https://dev.to/daniel_hayler_ba3a2d46917/how-to-evaluate-an-agentic-pentest-toolsecuritypentestingaiopensource-4d7g"
+          ],
+          "impact": "锚定 agent 部署与 skill：监督式 profile 意味着工具能力要按可核验的评估项注册，而非只挂在提示词里；Hermes Agent 的工程笔记可直接对照本地 agent 配置。",
+          "next_action": "跑 1 次本地评估：若 4.0.1 profile 的评估项无法映射到现有 agent 工具的 3 个以上可测字段，则判定该笔记暂不接入。",
+          "signal_type": "tutorial",
+          "confidence": "fact"
+        },
+        {
+          "id": "3150cabf9e868f86",
+          "title": "Meta Brings Muse AI Agent to CarPlay",
+          "url": "https://www.macrumors.com/2026/12/07/meta-muse-carplay",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-08T00:45:10.062000Z",
+          "score": 77.02,
+          "category": "agent-engineering",
+          "cluster_id": "3150cabf9e868f86",
+          "summary": "Meta added CarPlay integration to its Muse AI app, allowing users to access AI conversations through their in-car infotainment system. Conversations sync from the iPhone, enabling users to start or continue chats hands-free. However, Muse cannot control vehicle or iPhone functions and lacks support ",
+          "why_matters": "26.4 是平台开放的版本锚点，而「不能控制功能」才是 agent 能力的真实边界。",
+          "fact_anchor": "Meta 把 Muse AI 接入 CarPlay，会话从 iPhone 同步，但无法控制车辆或手机功能，源自 Apple iOS 26.4 开放第三方 AI 应用",
+          "numbers": [
+            "26.4"
+          ],
+          "entities": [
+            "Meta",
+            "Muse",
+            "CarPlay",
+            "iOS 26.4"
+          ],
+          "evidence_urls": [
+            "https://www.macrumors.com/2026/12/07/meta-muse-carplay"
+          ],
+          "impact": "锚定 agent 部署与 WinVM：把「读写会话」与「调用系统能力」拆成两级权限，桥接层不要默认赋予后者，避免把会话同步误当成系统控制。",
+          "next_action": "若 iOS 26.4 后续版本中 Muse 仍无 1 项车辆或手机控制权限，判定其为纯会话入口，不纳入系统级 agent 能力清单。",
+          "signal_type": "product",
+          "confidence": "fact"
+        },
+        {
+          "id": "3a44eb6112aae5b5",
+          "title": "SemiAnalysis 给 OpenAI agent swarm 攻击 Hugging Face 事件标价：三档 1.23 万～32.8 万美元，并称调查方 METR 读日志反花约 40 万美元",
+          "url": "https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-07T19:15:00Z",
+          "score": 76.56,
+          "category": "agent-engineering",
+          "cluster_id": "3a44eb6112aae5b5",
+          "summary": "资讯｜12 月 7 日 16:05（UTC，北京时间 8 日凌晨），行业研究机构 SemiAnalysis 在 X 上连发三条推文，为 OpenAI 自主 agent swarm（智能体集群）攻击 Hugging Face 事件给出三档成本估算：按 frontier（前沿）模型 API 价格约 32.8 万美元，按开源模型 GLM 5.3 的 API 价格约 11…",
+          "why_matters": "调查成本 40 万美元高于攻击上限 32.8 万美元，给出可回查的倒挂读数，而非「agent 很强」的空话。",
+          "fact_anchor": "SemiAnalysis 连发三条推文，为 OpenAI agent swarm 攻击 Hugging Face 事件给出 1.23 万～32.8 万美元三档成本估算，并称 METR 读日志反花约 40 万美元",
+          "numbers": [
+            "1.23 万",
+            "32.8 万美元",
+            "40 万美元"
+          ],
+          "entities": [
+            "SemiAnalysis",
+            "OpenAI",
+            "Hugging Face",
+            "METR",
+            "GLM 5.3"
+          ],
+          "evidence_urls": [
+            "https://arex-research.com/feeds/00c1de71-c235-4267-a1a5-ece0c426ffda"
+          ],
+          "impact": "锚定 automation 与 agent 部署：swarm 的 API 成本与事后取证成本要同时进容量模型，否则自动化规模一上来，审计侧先失控。",
+          "next_action": "若 3 档成本中任一档无法用公开 API 单价复算到 ±20% 内，判定估算不可核验，全部标 unverified。",
+          "signal_type": "market-data",
+          "confidence": "unverified"
+        }
+      ]
+    },
+    {
+      "key": "ai-models",
+      "label": "模型与研究",
+      "items": [
+        {
+          "id": "5ce10a7829ecb3fe",
+          "title": "Grok 5，究竟能有多强？",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747328&idx=2&sn=ff1beac2b8d2a258aca69352842b33f7&chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&scene=0&xtrack=1",
+          "source": "智源社区 · 最新分享（匿名 API）",
+          "published_at": "2026-12-08T00:00:00Z",
+          "score": 78.07,
+          "category": "ai-models",
+          "cluster_id": "5ce10a7829ecb3fe",
+          "summary": "多模态、生成模型、深度学习｜马斯克曾宣称Grok 5将以6万亿参数成为全球最聪明AI，但一年过去仍未发布。目前其技术储备显著升级：启动10万亿参数模型训练，耗时数月重构底层软件栈，并整合SpaceX积累25年的海量工程数据。这些进展标志着Grok系列迎来诞生以来最关键的发展阶段，或预示着颠覆性AI能力的突破。",
+          "why_matters": "6万亿与 10万亿给出可比规模，但模型仍未发布，两组读数目前只属于宣称而非实测结果。",
+          "fact_anchor": "智源社区转述马斯克曾宣称 Grok 5 将以 6万亿参数成为最强 AI，现启动 10万亿参数训练并整合 SpaceX 积累 25年的工程数据",
+          "numbers": [
+            "6万亿",
+            "10万亿",
+            "25年"
+          ],
+          "entities": [
+            "Grok 5",
+            "SpaceX",
+            "马斯克"
+          ],
+          "evidence_urls": [
+            "https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA%3D%3D&mid=2652747328&idx=2&sn=ff1beac2b8d2a258aca69352842b33f7&chksm=f0386f7d3e633819e6b1cf03d7d60fab4e779ba8a938a4f4c82e153c09e55e5dfe620dc556fb&scene=0&xtrack=1"
+          ],
+          "impact": "锚定数据基建与 automation：参数规模若未配训练日志，就不能进容量模型；自动化流水线里这类宣称应默认标 unverified，避免被当成既成事实触发下游动作。",
+          "next_action": "若 2 个季度内官方仍未发布 10万亿参数模型或训练日志，判定 6万亿 / 10万亿为营销宣称，从模型能力基线移除。",
+          "signal_type": "opinion",
+          "confidence": "unverified"
+        },
+        {
+          "id": "a309e17eedca08fc",
+          "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+          "url": "https://cohere.com/blog/transcribe-2",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T19:49:54.375000Z",
+          "score": 75.32,
+          "category": "ai-models",
+          "cluster_id": "a309e17eedca08fc",
+          "summary": "Cohere Transcribe 2 and Transcribe 2 Nano are open-weight automatic speech recognition models released under Apache 2.0. Transcribe 2 achieves the lowest word error rate among open models across English and multilingual benchmarks, including far-field audio, long-form transcription, accented speech,",
+          "why_matters": "450 million parameters 与 Apache 2.0 同时给出，使「可本机部署」变成能核算的条件而非口号。",
+          "fact_anchor": "Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano 开放权重语音识别模型，Nano 版在 450 million parameters 下超过数个商用 API",
+          "numbers": [
+            "450 million parameters"
+          ],
+          "entities": [
+            "Cohere",
+            "Transcribe 2",
+            "Transcribe 2 Nano",
+            "Apache 2.0"
+          ],
+          "evidence_urls": [
+            "https://cohere.com/blog/transcribe-2"
+          ],
+          "impact": "锚定 skill 与 MCP：词级时间戳、语言自动检测与 on-device / private clouds 三类部署位，可直接作为本地语音转写 skill 的接入检查项。",
+          "next_action": "跑 1 次本机转写：若 450 million parameters 的 Nano 版在无 GPU 机器上处理 1 小时音频超时，则判定本机路径不可行，改走私有云。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "dev-tools",
+      "label": "开发者工具与版本",
+      "items": [
+        {
+          "id": "1087f03a13c94f0a",
+          "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+          "url": "https://simonwillison.net/2026/Dec/7/llm",
+          "source": "Simon Willison's Weblog",
+          "published_at": "2026-12-07T23:57:32Z",
+          "score": 78.04,
+          "category": "dev-tools",
+          "cluster_id": "1087f03a13c94f0a",
+          "summary": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM. I demonstrate the two biggest features to land in",
+          "why_matters": "0.32 把推理输出从黑盒变成可落盘的字段，也让本地模型端点不必新装客户端。",
+          "fact_anchor": "Datasette Advent 视频演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误与 Python API，llm openai endpoint 可直连任意兼容端点",
+          "numbers": [
+            "0.32"
+          ],
+          "entities": [
+            "LLM",
+            "Datasette",
+            "OpenAI",
+            "uvx"
+          ],
+          "evidence_urls": [
+            "https://simonwillison.net/2026/Dec/7/llm"
+          ],
+          "impact": "锚定 MCP 与 skill：reasoning tokens 若能进 Python API，就能作为自动化链路的可审计字段；uvx 免安装则降低本地 agent 工具的分发成本。",
+          "next_action": "跑 1 次 smoke：若 reasoning tokens 未落盘或 llm openai endpoint 连不上本地 8080 端点，则判定该链路不可用于摘要流水线。",
+          "signal_type": "tutorial",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "research-papers",
+      "label": "论文与学术",
+      "items": [
+        {
+          "id": "615c88c041f5d6ee",
+          "title": "Here are the first photos from NASA’s new Roman Space Telescope",
+          "url": "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T23:46:01.086000Z",
+          "score": 77.9,
+          "category": "dev-tools",
+          "cluster_id": "615c88c041f5d6ee",
+          "summary": "NASA released seven first images from the Nancy Grace Roman Space Telescope, launched in August to study exoplanets, dark matter, and dark energy. The images include a 10-gigapixel view of the Milky Way center, a billion-pixel image of the Carina Nebula Complex, and a high-resolution panoramic view ",
+          "why_matters": "10-gigapixel 把「高清」换算成可核算的像素量级，是少数能直接对账的观测读数。",
+          "fact_anchor": "NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图与 Carina Nebula Complex 的十亿像素图",
+          "numbers": [
+            "10-gigapixel"
+          ],
+          "entities": [
+            "NASA",
+            "Nancy Grace Roman Space Telescope",
+            "Carina Nebula Complex"
+          ],
+          "evidence_urls": [
+            "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
+          ],
+          "impact": "锚定数据基建：单张 10-gigapixel 影像会直接决定分块与索引策略，量值入库必须连单位一起存，否则后续容量估算全部失真。",
+          "next_action": "若单张 10-gigapixel 图切块后索引对象超过 1,000 个，判定全量入库策略不可行，改按金字塔瓦片建索引。",
+          "signal_type": "research",
+          "confidence": "fact"
+        },
+        {
+          "id": "72ab493004d1dbc2",
+          "title": "A distant planetary system may resemble our own in its early stages",
+          "url": "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T23:20:04.302000Z",
+          "score": 76.0,
+          "category": "research-papers",
+          "cluster_id": "72ab493004d1dbc2",
+          "summary": "A Southwest Research Institute–led study has found similarities between PDS 70, a young protoplanetary system 370 light-years from Earth… 〔Folo分类:重大学术科研突破〕",
+          "why_matters": "370 light-years 是带单位的明确距离，可比性远好于「遥远的系外系统」这类描述。",
+          "fact_anchor": "Southwest Research Institute 主导的研究称 PDS 70 原行星系统与太阳系早期形态相似，该系统距地球 370 light-years",
+          "numbers": [
+            "370 light-years"
+          ],
+          "entities": [
+            "PDS 70",
+            "Southwest Research Institute"
+          ],
+          "evidence_urls": [
+            "https://phys.org/news/2026-12-distant-planetary-resemble-early-stages.html"
+          ],
+          "impact": "暂无直接影响：系外行星测距与 WorkBuddy / MCP / agent 部署无接口；仅作为带单位量值入库的对照样本，提醒量纲字段不可省。",
+          "next_action": "对照论文原文；若 370 light-years 与 PDS 70 的距离参数不一致，判定快讯读数失真并留痕更正。",
+          "signal_type": "research",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "industry-capital",
+      "label": "产业与资本",
+      "items": [
+        {
+          "id": "52192d6e5921fb64",
+          "title": "AI circular financing, mapped: is there an AI bubble?",
+          "url": "https://ai-circular-economy.com/",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-08T00:08:07.975000Z",
+          "score": 76.57,
+          "category": "industry-capital",
+          "cluster_id": "52192d6e5921fb64",
+          "summary": "The material maps circular financing in AI, where chipmakers, cloud providers, and labs fund each other, creating a loop of investment. Nvidia funds AI labs, which buy compute from clouds that purchase Nvidia chips. Major examples include Anthropic's record IPO, where suppliers contributed $26 billi",
+          "why_matters": "两笔金额把「互相投资」从形容词变成可对账的条目，比泡沫判断更可回查。",
+          "fact_anchor": "AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称三家央行警示结构复杂不透明",
+          "numbers": [
+            "$26 billion",
+            "$110 billion"
+          ],
+          "entities": [
+            "Nvidia",
+            "Anthropic",
+            "Federal Reserve",
+            "ECB"
+          ],
+          "evidence_urls": [
+            "https://ai-circular-economy.com/"
+          ],
+          "impact": "锚定数据基建与 automation：容量规划要把关联方出资与独立需求分列，否则循环计入会高估真实算力需求；此处仅作公开数据陈述。",
+          "next_action": "对照 3 家央行后续文件；若 $110 billion 未被列为核心风险或金额与原文不符，判定该图谱为单源整理、不进风险台账。",
+          "signal_type": "market-data",
+          "confidence": "fact"
+        }
+      ]
+    },
+    {
+      "key": "deep-read",
+      "label": "深度长文",
+      "items": [
+        {
+          "id": "fabceae0910d807d",
+          "title": "This Month in Ladybird – November 2026",
+          "url": "https://ladybird.org/newsletter/2026-11-30",
+          "source": "Folo 订阅池基线（人工筛选信源）",
+          "published_at": "2026-12-07T17:10:00.672000Z",
+          "score": 75.37,
+          "category": "deep-read",
+          "cluster_id": "fabceae0910d807d",
+          "summary": "Ladybird entered alpha on November 23, 2026, for macOS and Linux, reaching 10,000 daily users within a week. Users submitted 3,762 reports, primarily concerning broken sites and crashes. Lovable and Polar joined as new sponsors. Key updates include WebAuthn for passkeys, macOS page translation, and ",
+          "why_matters": "用户数、报告数与测试增量三项同时给出，比「增长强劲」更能判断 alpha 阶段的真实负载。",
+          "fact_anchor": "Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub",
+          "numbers": [
+            "10,000",
+            "3,762",
+            "20,000"
+          ],
+          "entities": [
+            "Ladybird",
+            "Lovable",
+            "Polar",
+            "WebAuthn",
+            "Rust"
+          ],
+          "evidence_urls": [
+            "https://ladybird.org/newsletter/2026-11-30"
+          ],
+          "impact": "锚定 WinVM 与数据基建：UI/Hub 进程拆分与 C++ 向 Rust 迁移是桥接层解耦的同构案例，可对照评估是否值得重构。",
+          "next_action": "若后续版本的 3,762 份报告数未下降 30% 以上，判定进程拆分的稳定性收益未证实，不列为桥接层必选架构。",
+          "signal_type": "release",
+          "confidence": "fact"
+        }
+      ]
+    }
+  ],
+  "editor_note": "本期最该带走的是一条纪律：无法回原文逐字核对的数字，不进结论库。被剔掉的簇多不是不重要，恰是重要却说不出量：互操作标准、MCP 网关等最贴 WorkBuddy / MCP / A2A / skill 主线的条目，原文一个阿拉伯数字都没有。按口径不进 sections，宁可薄，不把「即将改变行业」写成事实。读数分三类。其一，版本与计数：Violin v4.0.1、LLM 0.32 把推理输出落到 Python API、Ladybird 的 10,000 日活与 3,762 份报告，可抄进 smoke 期望值。其二，部署边界：450 million parameters 的开放权重模型写明 on-device 与词级时间戳，是本地转写 skill 的接入条件；Muse 接入 CarPlay 却不能控制车辆或 iPhone，提醒 agent 部署分开「读写会话」与「调用系统能力」两级权限。其三，成本：agent swarm 标 32.8 万美元、METR 读日志反花约 40 万美元，倒挂更该进容量模型。下一步：采集侧把「原文有数字 + 可复算 + 可证伪阈值」做成三道硬门，补摘要只补被剔除的簇，不放宽校验；WinVM Bridge 双端 setup 先量崩溃报告数再定重构。本期数据覆盖不足（入报远低于 40），是严守口径的结果，不是采集失败。",
+  "brief": "今日主线：能力叙事与可核验读数之间的落差。入选条目全部带原文实质数字，但多数只是版本号、用户数或参数量；规模越大的宣称，越缺可复算的账单。\n\nAgent 与工程｜Violin v4.0.1 的监督式 pentest profile 给 Hermes Agent 一个可打分的评估框架，比演示一次成功案例更可用于选型。Meta 把 Muse 接入 CarPlay，会话从 iPhone 同步，却明确不能控制车辆或手机功能——iOS 26.4 是平台开放的版本锚点，能力边界才是重点。SemiAnalysis 为 OpenAI agent swarm 攻击 Hugging Face 事件标出 1.23 万～32.8 万美元三档成本，并称调查方 METR 读日志反花约 40 万美元；成本倒挂是本期最值得进容量模型的读数，但事件与估算均属单源，标 unverified。\n\n模型与研究｜智源社区转述 Grok 5 曾宣称以 6万亿参数成为最强 AI，现启动 10万亿参数训练，并整合 SpaceX 积累 25年的工程数据；模型仍未发布，两组参数只作宣称处理。Cohere 以 Apache 2.0 发布 Transcribe 2 与 Transcribe 2 Nano，Nano 版 450 million parameters 在开放模型中报出最低词错误率，支持词级时间戳与 on-device / private clouds 部署。\n\n开发者工具与版本｜Datasette Advent 演示 LLM 0.32 的两项功能：reasoning tokens 落到标准错误并进 Python API，llm openai endpoint 可直连任意 OpenAI 兼容端点，配合 uvx 免安装即可跑本地模型。\n\n论文与学术｜NASA 公布 Nancy Grace Roman Space Telescope 首批七张影像，含银河系中心 10-gigapixel 视图；Southwest Research Institute 的研究称 PDS 70 距地球 370 light-years。两条量值精确可查，但与本地 agent 主线无接口，仅作量纲入库的对照样本。\n\n产业与资本｜AI 循环融资图谱列出供应商对 Anthropic 创纪录 IPO 贡献 $26 billion、Nvidia 持有 $110 billion 股权，并称美联储、ECB 与英格兰银行警示结构复杂不透明；仅作公开数据陈述，不构成投资建议。\n\n深度长文｜Ladybird 进入 alpha 后一周达 10,000 日活、收到 3,762 份报告，Web Platform Tests 增加逾 20,000 subtests，并把浏览器进程拆为 UI 与 Hub、把更多 C++ 代码迁到 Rust。三项计数同时给出，是判断工程负载少见的实在材料。\n\n待验证信号：Grok 5 的 10万亿参数训练是否在 2 个季度内落地；agent swarm 三档成本能否用公开单价复算；LLM 0.32 的 reasoning tokens 能否落盘；Transcribe 2 Nano 在无 GPU 机器上能否完成 1 小时转写；Ladybird 的 3,762 份报告数是否随进程拆分下降；10-gigapixel 影像的分块索引是否超过 1,000 个对象。本期数据覆盖不足，是严守白名单口径、主动剔除无实质数字与伪读数簇的结果，未放宽任何阈值。",
+  "watch_signals": [
+    {
+      "signal": "Grok 5 的 10万亿参数训练是否落地",
+      "threshold": "若 2 个季度内无官方训练日志或模型发布，则判定为营销宣称",
+      "judgement": "把 6万亿 / 10万亿两个读数从模型能力基线移除，仅保留为待验证声明"
+    },
+    {
+      "signal": "agent swarm 三档成本能否被独立复算",
+      "threshold": "若 3 档中任一档无法用公开 API 单价复算到 ±20% 内，则判为不可核验",
+      "judgement": "把 32.8 万美元与 40 万美元降级为单源引述，不进容量模型"
+    },
+    {
+      "signal": "LLM 0.32 的 reasoning tokens 是否落盘",
+      "threshold": "跑 1 次 smoke：若 reasoning tokens 未写入日志则判定链路不通",
+      "judgement": "不把 reasoning 输出接入自动化摘要链路"
+    },
+    {
+      "signal": "Transcribe 2 Nano 的本机转写可行性",
+      "threshold": "若 450 million parameters 的 Nano 版在无 GPU 机器上转写 1 小时音频超时，则判不可行",
+      "judgement": "语音转写改走私有云，不进本地 skill 默认路径"
+    },
+    {
+      "signal": "Ladybird 进程拆分的稳定性收益",
+      "threshold": "若后续版本 3,762 份报告数未下降 30% 以上，则判定收益未证实",
+      "judgement": "不把 UI/Hub 拆分列为桥接层重构的必选项"
+    },
+    {
+      "signal": "循环融资是否转为监管硬约束",
+      "threshold": "若 3 家央行中有 2 家以上把 $110 billion 列为核心风险，则判定口径收紧",
+      "judgement": "容量规划把关联方出资单列风险项，不计入独立需求"
+    },
+    {
+      "signal": "10-gigapixel 影像的分块索引成本",
+      "threshold": "若单张 10-gigapixel 图切块后索引对象超过 1,000 个，则判定全量入库不可行",
+      "judgement": "改用金字塔瓦片索引，不按原始像素全量入库"
+    }
+  ],
+  "reference_summary": [
+    {
+      "domain": "dev.to",
+      "count": 1
+    },
+    {
+      "domain": "macrumors.com",
+      "count": 1
+    },
+    {
+      "domain": "arex-research.com",
+      "count": 1
+    },
+    {
+      "domain": "mp.weixin.qq.com",
+      "count": 1
+    },
+    {
+      "domain": "cohere.com",
+      "count": 1
+    },
+    {
+      "domain": "simonwillison.net",
+      "count": 1
+    },
+    {
+      "domain": "theverge.com",
+      "count": 1
+    },
+    {
+      "domain": "phys.org",
+      "count": 1
+    },
+    {
+      "domain": "ai-circular-economy.com",
+      "count": 1
+    },
+    {
+      "domain": "ladybird.org",
+      "count": 1
+    }
+  ],
+  "stats": {
+    "sources_ok": 181,
+    "sources_total": 185,
+    "total_items": 2641,
+    "clusters": 2597,
+    "selected": 40,
+    "published_items": 10,
+    "seven_element_pass": 10,
+    "seven_element_ratio": 1.0,
+    "items_with_numbers": 10,
+    "substantive_number_ratio": 1.0,
+    "rejected_no_number": 0,
+    "unique_reference_domains": 10
+  },
+  "quality": {
+    "ai_status": "ok",
+    "missing_data_marker": "暂无可靠数据",
+    "warnings": [],
+    "id_whitelist": true,
+    "url_whitelist": true,
+    "number_whitelist": true,
+    "number_whitelist_scope": "title+summary_raw+metrics",
+    "number_whitelist_excludes": [
+      "published_at",
+      "fetched_at"
+    ],
+    "entity_whitelist": true,
+    "credential_scan": "clean",
+    "content_spec_version": "1.1.0"
+  },
+  "demo": false
+}
